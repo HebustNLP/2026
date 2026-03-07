@@ -1,0 +1,46 @@
+### model
+model_name_or_path: /home/sharing/disk1/disk1/llm_checkpoints/Qwen2.5-Omni-7B
+
+### method
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_target: all
+
+### dataset
+dataset_dir: ./data
+dataset: mintrec_train
+template: qwen2_omni
+cutoff_len: 1024
+overwrite_cache: true
+preprocessing_num_workers: 16
+
+### output
+output_dir: ./saves/qwen2.5_omni_mintrec_seed
+logging_steps: 50
+save_steps: 50
+plot_loss: true
+overwrite_output_dir: true
+
+### train
+per_device_train_batch_size: 2
+gradient_accumulation_steps: 8
+learning_rate: 5.0e-5
+num_train_epochs: 5.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+# bf16: true
+fp16: true
+
+### eval
+eval_dataset: mintrec_dev
+per_device_eval_batch_size: 1
+eval_strategy: "steps"
+eval_steps: 50
+
+### other
+use_audio_in_video: true
+load_best_model_at_end: true
+save_strategy: "steps"
+warmup_steps: 20
+# max_samples: 1000

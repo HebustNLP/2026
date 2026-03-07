@@ -1,0 +1,20 @@
+{
+  "name": "mir-vis-frontend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "axios": "^1.13.5",
+    "element-plus": "^2.13.2",
+    "vue": "^3.5.28"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11"
+  }
+}

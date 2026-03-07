@@ -1,0 +1,29 @@
+### model
+model_name_or_path: /home/sharing/disk1/disk1/llm_checkpoints/Qwen2.5-Omni-7B
+adapter_name_or_path: /home/Multimodal_Understand/LLaMA-Factory/saves/qwen2.5_omni_mintrec2/checkpoint-1400
+
+### method
+stage: sft
+do_predict: true
+finetuning_type: lora
+lora_target: all
+
+### dataset
+dataset_dir: ./data 
+eval_dataset: mintrec2_test
+template: qwen2_omni
+cutoff_len: 2048
+overwrite_cache: true
+preprocessing_num_workers: 16
+
+### output
+output_dir: ./saves/qwen2.5_omni_mintrec2/predict_1400
+overwrite_output_dir: true
+
+### eval
+per_device_eval_batch_size: 1
+
+### other
+predict_with_generate: true
+use_audio_in_video: true
+# max_samples: 100

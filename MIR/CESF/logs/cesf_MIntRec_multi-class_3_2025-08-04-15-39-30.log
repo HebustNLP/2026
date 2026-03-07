@@ -1,0 +1,154 @@
+2025-08-04 15:39:30,743 - ============================== Params ==============================
+2025-08-04 15:39:30,743 - logger_name: cesf_MIntRec_multi-class_3
+2025-08-04 15:39:30,743 - data_path: /home/sharing/disk1/data
+2025-08-04 15:39:30,743 - dataset: MIntRec
+2025-08-04 15:39:30,743 - video_data_path: video_data
+2025-08-04 15:39:30,743 - video_feats_path: video_feats.pkl
+2025-08-04 15:39:30,743 - audio_data_path: audio_data
+2025-08-04 15:39:30,743 - audio_feats_path: audio_feats.pkl
+2025-08-04 15:39:30,743 - desc_path: /home/Temp/CESF/data/description
+2025-08-04 15:39:30,743 - compre_desc_path: compre_desc
+2025-08-04 15:39:30,743 - text_backbone: bert-large-uncased
+2025-08-04 15:39:30,743 - method: cesf
+2025-08-04 15:39:30,743 - config_file_name: cesf_mintrec
+2025-08-04 15:39:30,743 - seed: 3
+2025-08-04 15:39:30,743 - num_workers: 8
+2025-08-04 15:39:30,743 - log_id: cesf_MIntRec_multi-class_3_2025-08-04-15-39-30
+2025-08-04 15:39:30,743 - gpu_id: 1
+2025-08-04 15:39:30,743 - data_mode: multi-class
+2025-08-04 15:39:30,743 - train: True
+2025-08-04 15:39:30,743 - tune: True
+2025-08-04 15:39:30,744 - save_model: False
+2025-08-04 15:39:30,744 - save_results: True
+2025-08-04 15:39:30,744 - log_path: logs
+2025-08-04 15:39:30,744 - results_path: results
+2025-08-04 15:39:30,744 - output_path: outputs
+2025-08-04 15:39:30,744 - model_path: models
+2025-08-04 15:39:30,744 - cache_path: cache
+2025-08-04 15:39:30,744 - results_file_name: results_cesf_mintrec.csv
+2025-08-04 15:39:30,744 - save_pred: False
+2025-08-04 15:39:30,744 - text_backbone_path: /home/sharing/disk1/models/bert-large-uncased
+2025-08-04 15:39:30,744 - text_feats_dim: 1024
+2025-08-04 15:39:30,744 - video_feats_dim: 256
+2025-08-04 15:39:30,744 - audio_feats_dim: 768
+2025-08-04 15:39:30,744 - padding_mode: zero
+2025-08-04 15:39:30,744 - padding_loc: end
+2025-08-04 15:39:30,744 - eval_monitor: acc
+2025-08-04 15:39:30,744 - train_batch_size: 16
+2025-08-04 15:39:30,744 - eval_batch_size: 8
+2025-08-04 15:39:30,744 - test_batch_size: 8
+2025-08-04 15:39:30,744 - wait_patience: 5
+2025-08-04 15:39:30,744 - num_train_epochs: 40
+2025-08-04 15:39:30,744 - warmup_proportion: 0.01
+2025-08-04 15:39:30,744 - lr: 9e-06
+2025-08-04 15:39:30,744 - weight_decay: 0.05
+2025-08-04 15:39:30,744 - need_aligned: True
+2025-08-04 15:39:30,744 - aligned_method: ctc
+2025-08-04 15:39:30,744 - weight_hidden_dim: 768
+2025-08-04 15:39:30,744 - weight_dropout: 0.2
+2025-08-04 15:39:30,744 - cross_num_heads: 16
+2025-08-04 15:39:30,744 - dst_feature_dims: 1024
+2025-08-04 15:39:30,744 - cross_dp_rate: 0.2
+2025-08-04 15:39:30,744 - n_levels_cross: 1
+2025-08-04 15:39:30,744 - self_num_heads: 8
+2025-08-04 15:39:30,745 - n_levels_self: 1
+2025-08-04 15:39:30,745 - pred_output_path: outputs/cesf_MIntRec_bert-large-uncased_multi-class_3
+2025-08-04 15:39:30,745 - model_output_path: outputs/cesf_MIntRec_bert-large-uncased_multi-class_3/models
+2025-08-04 15:39:30,745 - num_labels: 20
+2025-08-04 15:39:30,745 - text_seq_len: 30
+2025-08-04 15:39:30,745 - video_seq_len: 230
+2025-08-04 15:39:30,745 - audio_seq_len: 480
+2025-08-04 15:39:30,745 - desc_seq_len: 200
+2025-08-04 15:39:30,745 - num_train_examples: 1334
+2025-08-04 15:39:30,745 - ============================== End Params ==============================
+2025-08-04 15:39:37,161 - Intent Recognition begins...
+2025-08-04 15:39:37,161 - Training begins...
+2025-08-04 15:42:39,783 - ***** Epoch: 1: Eval results *****
+2025-08-04 15:42:39,783 -   train_loss = 2.5542
+2025-08-04 15:42:39,783 -   eval_score = 0.4337
+2025-08-04 15:42:39,784 -   best_eval_score = 0.0
+2025-08-04 15:45:27,149 - ***** Epoch: 2: Eval results *****
+2025-08-04 15:45:27,149 -   train_loss = 1.2883
+2025-08-04 15:45:27,149 -   eval_score = 0.7079
+2025-08-04 15:45:27,149 -   best_eval_score = 0.4337
+2025-08-04 15:48:32,152 - ***** Epoch: 3: Eval results *****
+2025-08-04 15:48:32,153 -   train_loss = 0.572
+2025-08-04 15:48:32,153 -   eval_score = 0.7303
+2025-08-04 15:48:32,153 -   best_eval_score = 0.7079
+2025-08-04 15:51:16,577 - ***** Epoch: 4: Eval results *****
+2025-08-04 15:51:16,577 -   train_loss = 0.2538
+2025-08-04 15:51:16,577 -   eval_score = 0.7506
+2025-08-04 15:51:16,577 -   best_eval_score = 0.7303
+2025-08-04 15:54:20,845 - ***** Epoch: 5: Eval results *****
+2025-08-04 15:54:20,846 -   train_loss = 0.116
+2025-08-04 15:54:20,846 -   eval_score = 0.7393
+2025-08-04 15:54:20,846 -   best_eval_score = 0.7506
+2025-08-04 15:54:20,846 - EarlyStopping counter: 1 out of 5
+2025-08-04 15:57:08,001 - ***** Epoch: 6: Eval results *****
+2025-08-04 15:57:08,001 -   train_loss = 0.0569
+2025-08-04 15:57:08,001 -   eval_score = 0.7528
+2025-08-04 15:57:08,002 -   best_eval_score = 0.7506
+2025-08-04 16:00:05,015 - ***** Epoch: 7: Eval results *****
+2025-08-04 16:00:05,015 -   train_loss = 0.0331
+2025-08-04 16:00:05,015 -   eval_score = 0.7596
+2025-08-04 16:00:05,015 -   best_eval_score = 0.7528
+2025-08-04 16:02:59,405 - ***** Epoch: 8: Eval results *****
+2025-08-04 16:02:59,405 -   train_loss = 0.03
+2025-08-04 16:02:59,405 -   eval_score = 0.7528
+2025-08-04 16:02:59,405 -   best_eval_score = 0.7596
+2025-08-04 16:02:59,405 - EarlyStopping counter: 1 out of 5
+2025-08-04 16:06:07,408 - ***** Epoch: 9: Eval results *****
+2025-08-04 16:06:07,408 -   train_loss = 0.0192
+2025-08-04 16:06:07,409 -   eval_score = 0.7596
+2025-08-04 16:06:07,409 -   best_eval_score = 0.7596
+2025-08-04 16:06:07,409 - EarlyStopping counter: 2 out of 5
+2025-08-04 16:08:55,372 - ***** Epoch: 10: Eval results *****
+2025-08-04 16:08:55,372 -   train_loss = 0.0154
+2025-08-04 16:08:55,372 -   eval_score = 0.7528
+2025-08-04 16:08:55,372 -   best_eval_score = 0.7596
+2025-08-04 16:08:55,372 - EarlyStopping counter: 3 out of 5
+2025-08-04 16:11:57,433 - ***** Epoch: 11: Eval results *****
+2025-08-04 16:11:57,439 -   train_loss = 0.0131
+2025-08-04 16:11:57,439 -   eval_score = 0.7573
+2025-08-04 16:11:57,439 -   best_eval_score = 0.7596
+2025-08-04 16:11:57,439 - EarlyStopping counter: 4 out of 5
+2025-08-04 16:14:46,906 - ***** Epoch: 12: Eval results *****
+2025-08-04 16:14:46,906 -   train_loss = 0.0113
+2025-08-04 16:14:46,906 -   eval_score = 0.7528
+2025-08-04 16:14:46,906 -   best_eval_score = 0.7596
+2025-08-04 16:14:46,906 - EarlyStopping counter: 5 out of 5
+2025-08-04 16:14:46,906 - EarlyStopping at epoch 12
+2025-08-04 16:14:46,911 - Training is finished...
+2025-08-04 16:14:46,911 - Testing begins...
+2025-08-04 16:15:07,278 - ***** Test: Confusion Matrix *****
+2025-08-04 16:15:07,279 - [[40  2  0  0  5  0  1  0  1  1  1  0  4  2  0  0  0  0  0  0]
+ [ 0 38  0  2  0  0  1  1  0  0  0  0  0  0  0  0  1  0  0  0]
+ [ 0  0 27  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0]
+ [ 0  0  0 25  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0]
+ [ 1  0  0  0 17  0  2  0  0  0  0  0  1  0  1  0  0  1  0  0]
+ [ 0  0  0  0  0 12  0  0  0  0  0  0  0  0  0  0  0  0  0  0]
+ [ 1  0  0  0  3  0  3  2  0  1  0  0  1  0  0  0  1  0  0  0]
+ [ 0  2  0  0  1  0  0  4  1  0  1  0  0  0  0  1  0  0  0  0]
+ [ 0  0  0  0  0  0  2  4  4  0  0  0  0  0  0  0  0  0  0  0]
+ [ 0  0  0  0  1  0  0  0  0  5  1  0  0  0  0  2  0  1  0  0]
+ [ 0  0  0  0  0  0  0  0  0  2 16  0  0  0  0  0  0  0  0  0]
+ [ 0  0  0  0  1  0  0  0  0  0  0 17  0  0  0  0  0  0  0  1]
+ [ 1  2  0  0  1  0  0  1  0  1  0  0 41  1  5  3  1  0  0  0]
+ [ 0  0  0  0  0  1  0  0  1  0  0  1  1 20  1  0  0  0  0  0]
+ [ 1  0  0  0  1  0  0  0  0  0  0  0  1  1 16  0  1  0  0  1]
+ [ 0  0  0  1  0  0  0  1  0  0  0  0  5  0  0 14  0  0  0  0]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  1  0  1  0 14  0  0  1]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  0  2  0  0  0 13  0  0]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  2  0  0  0  0  0 10  0]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  1  0  1  0  0  0  0  8]]
+2025-08-04 16:15:07,280 - ***** In-domain Evaluation results *****
+2025-08-04 16:15:07,280 -  acc = 0.773
+2025-08-04 16:15:07,280 -  f1 = 0.7399
+2025-08-04 16:15:07,280 -  prec = 0.7421
+2025-08-04 16:15:07,280 -  rec = 0.7447
+2025-08-04 16:15:07,280 -  weighted_f1 = 0.7728
+2025-08-04 16:15:07,280 -  weighted_prec = 0.78
+2025-08-04 16:15:07,280 -  weighted_rec = 0.773
+2025-08-04 16:15:07,280 - Testing is finished...
+2025-08-04 16:15:07,280 - Intent recognition is finished...
+2025-08-04 16:15:07,280 - Results are saved in results/results_cesf_mintrec.csv

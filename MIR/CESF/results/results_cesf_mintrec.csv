@@ -1,0 +1,6 @@
+acc,f1,prec,rec,weighted_f1,weighted_prec,weighted_rec,eval_acc,dataset,method,text_backbone,seed,log_id,eval_monitor,train_batch_size,eval_batch_size,test_batch_size,wait_patience,num_train_epochs,warmup_proportion,lr,weight_decay,need_aligned,aligned_method,weight_hidden_dim,weight_dropout,cross_num_heads,dst_feature_dims,cross_dp_rate,n_levels_cross,self_num_heads,n_levels_self
+73.93,69.8,69.77,70.86,73.84,74.61,73.93,0.7596,MIntRec,cesf,bert-large-uncased,0,cesf_MIntRec_multi-class_0_2025-08-04-13-55-49,acc,16,8,8,5,40,0.01,9e-06,0.05,True,ctc,768,0.2,16,1024,0.2,1,8,1
+75.06,69.46,69.84,70.58,74.4,74.79,75.06,0.7708,MIntRec,cesf,bert-large-uncased,1,cesf_MIntRec_multi-class_1_2025-08-04-14-31-14,acc,16,8,8,5,40,0.01,9e-06,0.05,True,ctc,768,0.2,16,1024,0.2,1,8,1
+75.06,71.11,75.24,71.2,74.8,76.69,75.06,0.7685,MIntRec,cesf,bert-large-uncased,2,cesf_MIntRec_multi-class_2_2025-08-04-15-06-34,acc,16,8,8,5,40,0.01,9e-06,0.05,True,ctc,768,0.2,16,1024,0.2,1,8,1
+77.3,73.99,74.21,74.47,77.28,78.0,77.3,0.7596,MIntRec,cesf,bert-large-uncased,3,cesf_MIntRec_multi-class_3_2025-08-04-15-39-30,acc,16,8,8,5,40,0.01,9e-06,0.05,True,ctc,768,0.2,16,1024,0.2,1,8,1
+75.51,71.27,71.08,72.09,75.02,75.17,75.51,0.7685,MIntRec,cesf,bert-large-uncased,4,cesf_MIntRec_multi-class_4_2025-08-04-16-15-20,acc,16,8,8,5,40,0.01,9e-06,0.05,True,ctc,768,0.2,16,1024,0.2,1,8,1

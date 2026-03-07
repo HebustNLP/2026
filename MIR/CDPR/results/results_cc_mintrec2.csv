@@ -1,0 +1,6 @@
+acc,f1,prec,rec,weighted_f1,weighted_prec,weighted_rec,eval_acc,dataset,method,text_backbone,seed,log_id,eval_monitor,train_batch_size,eval_batch_size,test_batch_size,wait_patience,num_train_epochs,num_modalities,need_aligned,aligned_method,warmup_proportion,lr,weight_decay,weight_hidden_dim,weight_dropout,temperature,diff_weight,sim_weight,uni_weight,reasoning_weight
+60.8,54.77,56.1,54.96,60.08,60.4,60.8,0.5931,MIntRec2.0,CC,bert-large-uncased,0,CC_MIntRec2.0_multi-class_0_2025-12-30-11-36-18,acc,16,8,8,5,40,3,True,ctc,0.01,7e-06,0.1,768,0.2,1.0,0.1,0.1,0.1,0.1
+60.35,53.82,55.99,53.33,59.56,59.88,60.35,0.5922,MIntRec2.0,CC,bert-large-uncased,1,CC_MIntRec2.0_multi-class_1_2025-12-30-12-18-47,acc,16,8,8,5,40,3,True,ctc,0.01,7e-06,0.1,768,0.2,1.0,0.1,0.1,0.1,0.1
+60.11,53.55,59.5,53.1,59.02,60.46,60.11,0.604,MIntRec2.0,CC,bert-large-uncased,2,CC_MIntRec2.0_multi-class_2_2025-12-30-12-40-48,acc,16,8,8,5,40,3,True,ctc,0.01,7e-06,0.1,768,0.2,1.0,0.1,0.1,0.1,0.1
+60.4,53.56,59.46,53.22,58.91,60.65,60.4,0.5949,MIntRec2.0,CC,bert-large-uncased,3,CC_MIntRec2.0_multi-class_3_2025-12-30-12-57-45,acc,16,8,8,5,40,3,True,ctc,0.01,7e-06,0.1,768,0.2,1.0,0.1,0.1,0.1,0.1
+60.3,53.06,60.55,52.73,58.88,61.03,60.3,0.6022,MIntRec2.0,CC,bert-large-uncased,4,CC_MIntRec2.0_multi-class_4_2025-12-30-13-14-49,acc,16,8,8,5,40,3,True,ctc,0.01,7e-06,0.1,768,0.2,1.0,0.1,0.1,0.1,0.1

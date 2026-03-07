@@ -1,0 +1,58 @@
+{
+  "mintrec_train":{
+    "file_name": "mintrec/mintrec_train.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "videos": "videos"
+    }
+  },
+  "mintrec_dev":{
+    "file_name": "mintrec/mintrec_dev.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "videos": "videos"
+    }
+  },
+  "mintrec_test":{
+    "file_name": "mintrec/mintrec_test.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "videos": "videos"
+    }
+  },
+  "mintrec2_train":{
+    "file_name": "mintrec2/mintrec2_train.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "videos": "videos"
+    }
+  },
+  "mintrec2_dev":{
+    "file_name": "mintrec2/mintrec2_dev.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "videos": "videos"
+    }
+  },
+  "mintrec2_test":{
+    "file_name": "mintrec2/mintrec2_test.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "videos": "videos"
+    }
+  },
+  "test":{
+    "file_name": "test/test.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "videos": "videos"
+    }  
+  }
+}
