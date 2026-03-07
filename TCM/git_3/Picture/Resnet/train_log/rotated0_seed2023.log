@@ -1,0 +1,540 @@
+2026-01-26 14:10:04,305 - root - 
+==================== Start Training (rotated0, seed=2023) ====================
+2026-01-26 14:10:04,305 - root - 
+----- rotated0 Seed 2023 Fold 1 -----
+2026-01-26 14:10:04,308 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:10:04,308 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:10:04,313 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:10:04,313 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:10:04,318 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:10:04,318 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:10:04,321 - root - 当前特征输入维度: 2048（适配/home/zhangxiaohan/Picture/Resnet/rotated0_resnet50.pkl）
+2026-01-26 14:10:04,327 - root - Training on cuda
+2026-01-26 14:10:04,389 - root - Epoch 1: train_loss: 0.9111, train_acc: 0.5372, dev_loss: 0.7049, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:04,450 - root - Epoch 2: train_loss: 0.6813, train_acc: 0.6033, dev_loss: 0.6650, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:04,512 - root - Epoch 3: train_loss: 0.6690, train_acc: 0.5289, dev_loss: 0.7122, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:04,581 - root - Epoch 4: train_loss: 0.6574, train_acc: 0.6364, dev_loss: 0.6528, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:04,681 - root - Epoch 5: train_loss: 0.5686, train_acc: 0.6612, dev_loss: 0.6402, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:10:04,785 - root - Epoch 6: train_loss: 0.5277, train_acc: 0.7603, dev_loss: 0.6729, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:10:04,865 - root - Epoch 7: train_loss: 0.4450, train_acc: 0.8017, dev_loss: 0.6525, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:10:04,944 - root - Epoch 8: train_loss: 0.3679, train_acc: 0.8843, dev_loss: 0.6970, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:10:05,023 - root - Epoch 9: train_loss: 0.3018, train_acc: 0.9091, dev_loss: 0.7026, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:10:05,111 - root - Epoch 10: train_loss: 0.2111, train_acc: 0.9504, dev_loss: 0.7477, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:10:05,198 - root - Epoch 11: train_loss: 0.1787, train_acc: 0.9421, dev_loss: 0.8102, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:05,295 - root - Epoch 12: train_loss: 0.1297, train_acc: 0.9835, dev_loss: 0.7644, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:10:05,400 - root - Epoch 13: train_loss: 0.1197, train_acc: 0.9752, dev_loss: 0.8086, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:10:05,480 - root - Epoch 14: train_loss: 0.0948, train_acc: 0.9752, dev_loss: 0.8114, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:10:05,558 - root - Epoch 15: train_loss: 0.0657, train_acc: 1.0000, dev_loss: 0.8808, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:05,638 - root - Epoch 16: train_loss: 0.0540, train_acc: 1.0000, dev_loss: 0.8902, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:10:05,716 - root - Epoch 17: train_loss: 0.0608, train_acc: 0.9917, dev_loss: 0.9770, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:05,795 - root - Epoch 18: train_loss: 0.0447, train_acc: 1.0000, dev_loss: 0.9441, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:10:05,874 - root - Epoch 19: train_loss: 0.0356, train_acc: 1.0000, dev_loss: 0.9592, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:05,957 - root - Epoch 20: train_loss: 0.0379, train_acc: 1.0000, dev_loss: 0.9854, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:06,063 - root - Epoch 21: train_loss: 0.0273, train_acc: 1.0000, dev_loss: 0.9849, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:06,170 - root - Epoch 22: train_loss: 0.0253, train_acc: 1.0000, dev_loss: 0.9925, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:10:06,170 - root - Early Stopped. best_epoch: 7, best_dev_acc: 0.6774
+2026-01-26 14:10:06,170 - root - Training finished. best_epoch: 7, best_dev_acc: 0.6774
+2026-01-26 14:10:06,185 - root - rotated0 Seed 2023 Fold 1 Test Results - acc: 0.6410, f1_weighted: 0.6439, kappa: 0.2853
+2026-01-26 14:10:06,185 - root - 
+----- rotated0 Seed 2023 Fold 2 -----
+2026-01-26 14:10:06,188 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:10:06,188 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:10:06,194 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:10:06,194 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:10:06,199 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:10:06,199 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:10:06,202 - root - 当前特征输入维度: 2048（适配/home/zhangxiaohan/Picture/Resnet/rotated0_resnet50.pkl）
+2026-01-26 14:10:06,209 - root - Training on cuda
+2026-01-26 14:10:06,284 - root - Epoch 1: train_loss: 0.9034, train_acc: 0.5492, dev_loss: 0.7008, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:06,360 - root - Epoch 2: train_loss: 0.6811, train_acc: 0.6066, dev_loss: 0.6832, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:06,440 - root - Epoch 3: train_loss: 0.6749, train_acc: 0.6311, dev_loss: 0.6712, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:06,517 - root - Epoch 4: train_loss: 0.5966, train_acc: 0.6311, dev_loss: 0.6806, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:10:06,595 - root - Epoch 5: train_loss: 0.5687, train_acc: 0.7049, dev_loss: 0.6977, dev_acc: 0.5161, time: 0.1
+2026-01-26 14:10:06,684 - root - Epoch 6: train_loss: 0.4938, train_acc: 0.7541, dev_loss: 0.7159, dev_acc: 0.5484, time: 0.1
+2026-01-26 14:10:06,804 - root - Epoch 7: train_loss: 0.4260, train_acc: 0.8443, dev_loss: 0.7415, dev_acc: 0.4839, time: 0.1
+2026-01-26 14:10:06,914 - root - Epoch 8: train_loss: 0.3618, train_acc: 0.8525, dev_loss: 0.7731, dev_acc: 0.4516, time: 0.1
+2026-01-26 14:10:06,979 - root - Epoch 9: train_loss: 0.2523, train_acc: 0.9344, dev_loss: 0.8420, dev_acc: 0.4839, time: 0.1
+2026-01-26 14:10:07,039 - root - Epoch 10: train_loss: 0.1728, train_acc: 0.9754, dev_loss: 0.8607, dev_acc: 0.4839, time: 0.1
+2026-01-26 14:10:07,096 - root - Epoch 11: train_loss: 0.1536, train_acc: 0.9754, dev_loss: 0.9074, dev_acc: 0.4516, time: 0.1
+2026-01-26 14:10:07,153 - root - Epoch 12: train_loss: 0.1367, train_acc: 0.9918, dev_loss: 0.9463, dev_acc: 0.4516, time: 0.1
+2026-01-26 14:10:07,219 - root - Epoch 13: train_loss: 0.0932, train_acc: 1.0000, dev_loss: 1.0148, dev_acc: 0.5484, time: 0.1
+2026-01-26 14:10:07,313 - root - Epoch 14: train_loss: 0.0923, train_acc: 1.0000, dev_loss: 1.0438, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:07,395 - root - Epoch 15: train_loss: 0.0846, train_acc: 0.9918, dev_loss: 1.0439, dev_acc: 0.4839, time: 0.1
+2026-01-26 14:10:07,459 - root - Epoch 16: train_loss: 0.0473, train_acc: 1.0000, dev_loss: 1.0648, dev_acc: 0.5161, time: 0.1
+2026-01-26 14:10:07,459 - root - Early Stopped. best_epoch: 1, best_dev_acc: 0.6129
+2026-01-26 14:10:07,459 - root - Training finished. best_epoch: 1, best_dev_acc: 0.6129
+2026-01-26 14:10:07,470 - root - rotated0 Seed 2023 Fold 2 Test Results - acc: 0.6579, f1_weighted: 0.6284, kappa: 0.2208
+2026-01-26 14:10:07,470 - root - 
+----- rotated0 Seed 2023 Fold 3 -----
+2026-01-26 14:10:07,472 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:10:07,472 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:10:07,477 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:10:07,477 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:10:07,482 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:10:07,482 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:10:07,485 - root - 当前特征输入维度: 2048（适配/home/zhangxiaohan/Picture/Resnet/rotated0_resnet50.pkl）
+2026-01-26 14:10:07,491 - root - Training on cuda
+2026-01-26 14:10:07,548 - root - Epoch 1: train_loss: 0.8682, train_acc: 0.5902, dev_loss: 0.7025, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:07,604 - root - Epoch 2: train_loss: 0.6926, train_acc: 0.5738, dev_loss: 0.6887, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:07,661 - root - Epoch 3: train_loss: 0.6450, train_acc: 0.6066, dev_loss: 0.6626, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:07,720 - root - Epoch 4: train_loss: 0.6290, train_acc: 0.6230, dev_loss: 0.6511, dev_acc: 0.5484, time: 0.1
+2026-01-26 14:10:07,778 - root - Epoch 5: train_loss: 0.5344, train_acc: 0.7295, dev_loss: 0.6854, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:10:07,834 - root - Epoch 6: train_loss: 0.4775, train_acc: 0.8033, dev_loss: 0.6430, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:07,891 - root - Epoch 7: train_loss: 0.3773, train_acc: 0.8361, dev_loss: 0.6852, dev_acc: 0.5161, time: 0.1
+2026-01-26 14:10:07,947 - root - Epoch 8: train_loss: 0.2946, train_acc: 0.9098, dev_loss: 0.7277, dev_acc: 0.4516, time: 0.1
+2026-01-26 14:10:08,006 - root - Epoch 9: train_loss: 0.2199, train_acc: 0.9344, dev_loss: 0.8876, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:10:08,074 - root - Epoch 10: train_loss: 0.1601, train_acc: 0.9426, dev_loss: 0.9061, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:10:08,155 - root - Epoch 11: train_loss: 0.1243, train_acc: 0.9590, dev_loss: 0.9419, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:10:08,234 - root - Epoch 12: train_loss: 0.0654, train_acc: 1.0000, dev_loss: 1.0505, dev_acc: 0.4516, time: 0.1
+2026-01-26 14:10:08,314 - root - Epoch 13: train_loss: 0.0585, train_acc: 1.0000, dev_loss: 1.0640, dev_acc: 0.4839, time: 0.1
+2026-01-26 14:10:08,392 - root - Epoch 14: train_loss: 0.0466, train_acc: 1.0000, dev_loss: 1.0833, dev_acc: 0.4194, time: 0.1
+2026-01-26 14:10:08,477 - root - Epoch 15: train_loss: 0.0294, train_acc: 1.0000, dev_loss: 1.1150, dev_acc: 0.4194, time: 0.1
+2026-01-26 14:10:08,567 - root - Epoch 16: train_loss: 0.0375, train_acc: 1.0000, dev_loss: 1.1414, dev_acc: 0.4194, time: 0.1
+2026-01-26 14:10:08,666 - root - Epoch 17: train_loss: 0.0258, train_acc: 1.0000, dev_loss: 1.1972, dev_acc: 0.4194, time: 0.1
+2026-01-26 14:10:08,745 - root - Epoch 18: train_loss: 0.0255, train_acc: 1.0000, dev_loss: 1.2503, dev_acc: 0.4194, time: 0.1
+2026-01-26 14:10:08,821 - root - Epoch 19: train_loss: 0.0237, train_acc: 1.0000, dev_loss: 1.2764, dev_acc: 0.4516, time: 0.1
+2026-01-26 14:10:08,915 - root - Epoch 20: train_loss: 0.0149, train_acc: 1.0000, dev_loss: 1.2845, dev_acc: 0.4839, time: 0.1
+2026-01-26 14:10:09,001 - root - Epoch 21: train_loss: 0.0159, train_acc: 1.0000, dev_loss: 1.2931, dev_acc: 0.4839, time: 0.1
+2026-01-26 14:10:09,064 - root - Epoch 22: train_loss: 0.0211, train_acc: 1.0000, dev_loss: 1.3064, dev_acc: 0.4516, time: 0.1
+2026-01-26 14:10:09,124 - root - Epoch 23: train_loss: 0.0134, train_acc: 1.0000, dev_loss: 1.3442, dev_acc: 0.4839, time: 0.1
+2026-01-26 14:10:09,182 - root - Epoch 24: train_loss: 0.0119, train_acc: 1.0000, dev_loss: 1.3527, dev_acc: 0.4194, time: 0.1
+2026-01-26 14:10:09,183 - root - Early Stopped. best_epoch: 9, best_dev_acc: 0.6452
+2026-01-26 14:10:09,183 - root - Training finished. best_epoch: 9, best_dev_acc: 0.6452
+2026-01-26 14:10:09,194 - root - rotated0 Seed 2023 Fold 3 Test Results - acc: 0.4211, f1_weighted: 0.4211, kappa: -0.2116
+2026-01-26 14:10:09,194 - root - 
+----- rotated0 Seed 2023 Fold 4 -----
+2026-01-26 14:10:09,196 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:10:09,196 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:10:09,201 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:10:09,201 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:10:09,206 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:10:09,206 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:10:09,209 - root - 当前特征输入维度: 2048（适配/home/zhangxiaohan/Picture/Resnet/rotated0_resnet50.pkl）
+2026-01-26 14:10:09,215 - root - Training on cuda
+2026-01-26 14:10:09,272 - root - Epoch 1: train_loss: 0.8641, train_acc: 0.5574, dev_loss: 0.6942, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:09,330 - root - Epoch 2: train_loss: 0.6862, train_acc: 0.6148, dev_loss: 0.6724, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:09,387 - root - Epoch 3: train_loss: 0.6473, train_acc: 0.5984, dev_loss: 0.6808, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:09,444 - root - Epoch 4: train_loss: 0.5909, train_acc: 0.6885, dev_loss: 0.6343, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:10:09,503 - root - Epoch 5: train_loss: 0.5430, train_acc: 0.7951, dev_loss: 0.6235, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:10:09,563 - root - Epoch 6: train_loss: 0.4831, train_acc: 0.7459, dev_loss: 0.6149, dev_acc: 0.7097, time: 0.1
+2026-01-26 14:10:09,639 - root - Epoch 7: train_loss: 0.3961, train_acc: 0.9016, dev_loss: 0.6364, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:10:09,724 - root - Epoch 8: train_loss: 0.2949, train_acc: 0.9180, dev_loss: 0.6925, dev_acc: 0.7419, time: 0.1
+2026-01-26 14:10:09,822 - root - Epoch 9: train_loss: 0.2683, train_acc: 0.8852, dev_loss: 0.7885, dev_acc: 0.5161, time: 0.1
+2026-01-26 14:10:09,941 - root - Epoch 10: train_loss: 0.1733, train_acc: 0.9508, dev_loss: 0.7641, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:10:10,043 - root - Epoch 11: train_loss: 0.1285, train_acc: 0.9754, dev_loss: 0.7704, dev_acc: 0.5484, time: 0.1
+2026-01-26 14:10:10,122 - root - Epoch 12: train_loss: 0.0923, train_acc: 0.9918, dev_loss: 0.8279, dev_acc: 0.5161, time: 0.1
+2026-01-26 14:10:10,201 - root - Epoch 13: train_loss: 0.0714, train_acc: 0.9918, dev_loss: 0.8162, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:10,279 - root - Epoch 14: train_loss: 0.0579, train_acc: 0.9918, dev_loss: 0.8571, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:10:10,360 - root - Epoch 15: train_loss: 0.0428, train_acc: 1.0000, dev_loss: 0.9336, dev_acc: 0.5484, time: 0.1
+2026-01-26 14:10:10,438 - root - Epoch 16: train_loss: 0.0384, train_acc: 1.0000, dev_loss: 0.8763, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:10:10,518 - root - Epoch 17: train_loss: 0.0314, train_acc: 1.0000, dev_loss: 0.8947, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:10:10,597 - root - Epoch 18: train_loss: 0.0200, train_acc: 1.0000, dev_loss: 0.9253, dev_acc: 0.5484, time: 0.1
+2026-01-26 14:10:10,675 - root - Epoch 19: train_loss: 0.0302, train_acc: 1.0000, dev_loss: 0.9352, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:10,752 - root - Epoch 20: train_loss: 0.0245, train_acc: 1.0000, dev_loss: 0.9593, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:10,832 - root - Epoch 21: train_loss: 0.0213, train_acc: 1.0000, dev_loss: 0.9676, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:10:10,916 - root - Epoch 22: train_loss: 0.0179, train_acc: 1.0000, dev_loss: 0.9874, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:10:11,012 - root - Epoch 23: train_loss: 0.0171, train_acc: 1.0000, dev_loss: 0.9949, dev_acc: 0.5484, time: 0.1
+2026-01-26 14:10:11,012 - root - Early Stopped. best_epoch: 8, best_dev_acc: 0.7419
+2026-01-26 14:10:11,012 - root - Training finished. best_epoch: 8, best_dev_acc: 0.7419
+2026-01-26 14:10:11,025 - root - rotated0 Seed 2023 Fold 4 Test Results - acc: 0.6579, f1_weighted: 0.6556, kappa: 0.2757
+2026-01-26 14:10:11,025 - root - 
+----- rotated0 Seed 2023 Fold 5 -----
+2026-01-26 14:10:11,028 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:10:11,028 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:10:11,033 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:10:11,033 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:10:11,038 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:10:11,038 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:10:11,041 - root - 当前特征输入维度: 2048（适配/home/zhangxiaohan/Picture/Resnet/rotated0_resnet50.pkl）
+2026-01-26 14:10:11,047 - root - Training on cuda
+2026-01-26 14:10:11,112 - root - Epoch 1: train_loss: 0.8725, train_acc: 0.5656, dev_loss: 0.7015, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:11,213 - root - Epoch 2: train_loss: 0.7015, train_acc: 0.5820, dev_loss: 0.6711, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:11,317 - root - Epoch 3: train_loss: 0.6616, train_acc: 0.5984, dev_loss: 0.6641, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:11,427 - root - Epoch 4: train_loss: 0.6235, train_acc: 0.6230, dev_loss: 0.6662, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:10:11,505 - root - Epoch 5: train_loss: 0.5992, train_acc: 0.6885, dev_loss: 0.6256, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:10:11,578 - root - Epoch 6: train_loss: 0.5996, train_acc: 0.6393, dev_loss: 0.6627, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:11,669 - root - Epoch 7: train_loss: 0.4665, train_acc: 0.8279, dev_loss: 0.6120, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:11,785 - root - Epoch 8: train_loss: 0.4279, train_acc: 0.7951, dev_loss: 0.6291, dev_acc: 0.5161, time: 0.1
+2026-01-26 14:10:11,853 - root - Epoch 9: train_loss: 0.3245, train_acc: 0.8852, dev_loss: 0.6353, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:10:11,927 - root - Epoch 10: train_loss: 0.2695, train_acc: 0.9180, dev_loss: 0.6478, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:10:12,013 - root - Epoch 11: train_loss: 0.2106, train_acc: 0.9426, dev_loss: 0.6941, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:10:12,131 - root - Epoch 12: train_loss: 0.1517, train_acc: 0.9590, dev_loss: 0.7077, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:12,202 - root - Epoch 13: train_loss: 0.1227, train_acc: 0.9590, dev_loss: 0.6979, dev_acc: 0.7097, time: 0.1
+2026-01-26 14:10:12,263 - root - Epoch 14: train_loss: 0.1178, train_acc: 0.9754, dev_loss: 0.7289, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:12,321 - root - Epoch 15: train_loss: 0.0671, train_acc: 0.9918, dev_loss: 0.7815, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:12,380 - root - Epoch 16: train_loss: 0.0651, train_acc: 0.9836, dev_loss: 0.7949, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:12,438 - root - Epoch 17: train_loss: 0.0588, train_acc: 0.9836, dev_loss: 0.7971, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:12,497 - root - Epoch 18: train_loss: 0.0520, train_acc: 0.9918, dev_loss: 0.7986, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:12,591 - root - Epoch 19: train_loss: 0.0537, train_acc: 0.9836, dev_loss: 0.8631, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:12,672 - root - Epoch 20: train_loss: 0.0370, train_acc: 1.0000, dev_loss: 0.8607, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:12,748 - root - Epoch 21: train_loss: 0.0484, train_acc: 0.9836, dev_loss: 0.8643, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:12,824 - root - Epoch 22: train_loss: 0.0350, train_acc: 0.9918, dev_loss: 0.8307, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:10:12,901 - root - Epoch 23: train_loss: 0.0402, train_acc: 0.9918, dev_loss: 0.8448, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:13,015 - root - Epoch 24: train_loss: 0.0465, train_acc: 0.9836, dev_loss: 0.8839, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:13,106 - root - Epoch 25: train_loss: 0.0349, train_acc: 1.0000, dev_loss: 0.8765, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:13,175 - root - Epoch 26: train_loss: 0.0349, train_acc: 0.9918, dev_loss: 0.8906, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:13,279 - root - Epoch 27: train_loss: 0.0286, train_acc: 1.0000, dev_loss: 0.8880, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:13,358 - root - Epoch 28: train_loss: 0.0273, train_acc: 1.0000, dev_loss: 0.9013, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:10:13,358 - root - Early Stopped. best_epoch: 13, best_dev_acc: 0.7097
+2026-01-26 14:10:13,358 - root - Training finished. best_epoch: 13, best_dev_acc: 0.7097
+2026-01-26 14:10:13,380 - root - rotated0 Seed 2023 Fold 5 Test Results - acc: 0.7895, f1_weighted: 0.7895, kappa: 0.5594
+2026-01-26 14:12:44,617 - root - 
+==================== Start Training (rotated0, seed=2023) ====================
+2026-01-26 14:12:44,617 - root - 
+----- rotated0 Seed 2023 Fold 1 -----
+2026-01-26 14:12:44,619 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:12:44,620 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:12:44,625 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:12:44,625 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:12:44,630 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:12:44,630 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:12:44,633 - root - 当前特征输入维度: 2048（适配/home/zhangxiaohan/Picture/Resnet/rotated0_resnet50.pkl）
+2026-01-26 14:12:44,639 - root - Training on cuda
+2026-01-26 14:12:44,736 - root - Epoch 1: train_loss: 0.9111, train_acc: 0.5372, dev_loss: 0.7049, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:44,827 - root - Epoch 2: train_loss: 0.6813, train_acc: 0.6033, dev_loss: 0.6650, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:44,932 - root - Epoch 3: train_loss: 0.6690, train_acc: 0.5289, dev_loss: 0.7122, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:45,051 - root - Epoch 4: train_loss: 0.6574, train_acc: 0.6364, dev_loss: 0.6528, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:45,121 - root - Epoch 5: train_loss: 0.5686, train_acc: 0.6612, dev_loss: 0.6402, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:12:45,182 - root - Epoch 6: train_loss: 0.5277, train_acc: 0.7603, dev_loss: 0.6729, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:12:45,242 - root - Epoch 7: train_loss: 0.4450, train_acc: 0.8017, dev_loss: 0.6525, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:12:45,308 - root - Epoch 8: train_loss: 0.3679, train_acc: 0.8843, dev_loss: 0.6970, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:12:45,370 - root - Epoch 9: train_loss: 0.3018, train_acc: 0.9091, dev_loss: 0.7026, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:12:45,430 - root - Epoch 10: train_loss: 0.2111, train_acc: 0.9504, dev_loss: 0.7477, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:12:45,489 - root - Epoch 11: train_loss: 0.1787, train_acc: 0.9421, dev_loss: 0.8102, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:45,547 - root - Epoch 12: train_loss: 0.1297, train_acc: 0.9835, dev_loss: 0.7644, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:12:45,605 - root - Epoch 13: train_loss: 0.1197, train_acc: 0.9752, dev_loss: 0.8086, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:12:45,668 - root - Epoch 14: train_loss: 0.0948, train_acc: 0.9752, dev_loss: 0.8114, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:12:45,734 - root - Epoch 15: train_loss: 0.0657, train_acc: 1.0000, dev_loss: 0.8808, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:45,802 - root - Epoch 16: train_loss: 0.0540, train_acc: 1.0000, dev_loss: 0.8902, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:12:45,865 - root - Epoch 17: train_loss: 0.0608, train_acc: 0.9917, dev_loss: 0.9770, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:45,924 - root - Epoch 18: train_loss: 0.0447, train_acc: 1.0000, dev_loss: 0.9441, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:12:45,982 - root - Epoch 19: train_loss: 0.0356, train_acc: 1.0000, dev_loss: 0.9592, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:46,041 - root - Epoch 20: train_loss: 0.0379, train_acc: 1.0000, dev_loss: 0.9854, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:46,100 - root - Epoch 21: train_loss: 0.0273, train_acc: 1.0000, dev_loss: 0.9849, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:46,158 - root - Epoch 22: train_loss: 0.0253, train_acc: 1.0000, dev_loss: 0.9925, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:12:46,158 - root - Early Stopped. best_epoch: 7, best_dev_acc: 0.6774
+2026-01-26 14:12:46,158 - root - Training finished. best_epoch: 7, best_dev_acc: 0.6774
+2026-01-26 14:12:46,169 - root - rotated0 Seed 2023 Fold 1 Test Results - acc: 0.6410, f1_weighted: 0.6439, kappa: 0.2853
+2026-01-26 14:12:46,169 - root - 
+----- rotated0 Seed 2023 Fold 2 -----
+2026-01-26 14:12:46,171 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:12:46,171 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:12:46,176 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:12:46,176 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:12:46,180 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:12:46,180 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:12:46,183 - root - 当前特征输入维度: 2048（适配/home/zhangxiaohan/Picture/Resnet/rotated0_resnet50.pkl）
+2026-01-26 14:12:46,189 - root - Training on cuda
+2026-01-26 14:12:46,247 - root - Epoch 1: train_loss: 0.9034, train_acc: 0.5492, dev_loss: 0.7008, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:46,305 - root - Epoch 2: train_loss: 0.6811, train_acc: 0.6066, dev_loss: 0.6832, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:46,365 - root - Epoch 3: train_loss: 0.6749, train_acc: 0.6311, dev_loss: 0.6712, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:46,424 - root - Epoch 4: train_loss: 0.5966, train_acc: 0.6311, dev_loss: 0.6806, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:12:46,483 - root - Epoch 5: train_loss: 0.5687, train_acc: 0.7049, dev_loss: 0.6977, dev_acc: 0.5161, time: 0.1
+2026-01-26 14:12:46,541 - root - Epoch 6: train_loss: 0.4938, train_acc: 0.7541, dev_loss: 0.7159, dev_acc: 0.5484, time: 0.1
+2026-01-26 14:12:46,605 - root - Epoch 7: train_loss: 0.4260, train_acc: 0.8443, dev_loss: 0.7415, dev_acc: 0.4839, time: 0.1
+2026-01-26 14:12:46,667 - root - Epoch 8: train_loss: 0.3618, train_acc: 0.8525, dev_loss: 0.7731, dev_acc: 0.4516, time: 0.1
+2026-01-26 14:12:46,726 - root - Epoch 9: train_loss: 0.2523, train_acc: 0.9344, dev_loss: 0.8420, dev_acc: 0.4839, time: 0.1
+2026-01-26 14:12:46,784 - root - Epoch 10: train_loss: 0.1728, train_acc: 0.9754, dev_loss: 0.8607, dev_acc: 0.4839, time: 0.1
+2026-01-26 14:12:46,844 - root - Epoch 11: train_loss: 0.1536, train_acc: 0.9754, dev_loss: 0.9074, dev_acc: 0.4516, time: 0.1
+2026-01-26 14:12:46,903 - root - Epoch 12: train_loss: 0.1367, train_acc: 0.9918, dev_loss: 0.9463, dev_acc: 0.4516, time: 0.1
+2026-01-26 14:12:46,962 - root - Epoch 13: train_loss: 0.0932, train_acc: 1.0000, dev_loss: 1.0148, dev_acc: 0.5484, time: 0.1
+2026-01-26 14:12:47,044 - root - Epoch 14: train_loss: 0.0923, train_acc: 1.0000, dev_loss: 1.0438, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:47,131 - root - Epoch 15: train_loss: 0.0846, train_acc: 0.9918, dev_loss: 1.0439, dev_acc: 0.4839, time: 0.1
+2026-01-26 14:12:47,211 - root - Epoch 16: train_loss: 0.0473, train_acc: 1.0000, dev_loss: 1.0648, dev_acc: 0.5161, time: 0.1
+2026-01-26 14:12:47,211 - root - Early Stopped. best_epoch: 1, best_dev_acc: 0.6129
+2026-01-26 14:12:47,211 - root - Training finished. best_epoch: 1, best_dev_acc: 0.6129
+2026-01-26 14:12:47,224 - root - rotated0 Seed 2023 Fold 2 Test Results - acc: 0.6579, f1_weighted: 0.6284, kappa: 0.2208
+2026-01-26 14:12:47,224 - root - 
+----- rotated0 Seed 2023 Fold 3 -----
+2026-01-26 14:12:47,226 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:12:47,226 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:12:47,231 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:12:47,232 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:12:47,236 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:12:47,236 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:12:47,239 - root - 当前特征输入维度: 2048（适配/home/zhangxiaohan/Picture/Resnet/rotated0_resnet50.pkl）
+2026-01-26 14:12:47,246 - root - Training on cuda
+2026-01-26 14:12:47,317 - root - Epoch 1: train_loss: 0.8682, train_acc: 0.5902, dev_loss: 0.7025, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:47,397 - root - Epoch 2: train_loss: 0.6926, train_acc: 0.5738, dev_loss: 0.6887, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:47,477 - root - Epoch 3: train_loss: 0.6450, train_acc: 0.6066, dev_loss: 0.6626, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:47,556 - root - Epoch 4: train_loss: 0.6290, train_acc: 0.6230, dev_loss: 0.6511, dev_acc: 0.5484, time: 0.1
+2026-01-26 14:12:47,655 - root - Epoch 5: train_loss: 0.5344, train_acc: 0.7295, dev_loss: 0.6854, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:12:47,747 - root - Epoch 6: train_loss: 0.4775, train_acc: 0.8033, dev_loss: 0.6430, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:47,826 - root - Epoch 7: train_loss: 0.3773, train_acc: 0.8361, dev_loss: 0.6852, dev_acc: 0.5161, time: 0.1
+2026-01-26 14:12:47,941 - root - Epoch 8: train_loss: 0.2946, train_acc: 0.9098, dev_loss: 0.7277, dev_acc: 0.4516, time: 0.1
+2026-01-26 14:12:48,042 - root - Epoch 9: train_loss: 0.2199, train_acc: 0.9344, dev_loss: 0.8876, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:12:48,134 - root - Epoch 10: train_loss: 0.1601, train_acc: 0.9426, dev_loss: 0.9061, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:12:48,200 - root - Epoch 11: train_loss: 0.1243, train_acc: 0.9590, dev_loss: 0.9419, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:12:48,261 - root - Epoch 12: train_loss: 0.0654, train_acc: 1.0000, dev_loss: 1.0505, dev_acc: 0.4516, time: 0.1
+2026-01-26 14:12:48,324 - root - Epoch 13: train_loss: 0.0585, train_acc: 1.0000, dev_loss: 1.0640, dev_acc: 0.4839, time: 0.1
+2026-01-26 14:12:48,390 - root - Epoch 14: train_loss: 0.0466, train_acc: 1.0000, dev_loss: 1.0833, dev_acc: 0.4194, time: 0.1
+2026-01-26 14:12:48,458 - root - Epoch 15: train_loss: 0.0294, train_acc: 1.0000, dev_loss: 1.1150, dev_acc: 0.4194, time: 0.1
+2026-01-26 14:12:48,534 - root - Epoch 16: train_loss: 0.0375, train_acc: 1.0000, dev_loss: 1.1414, dev_acc: 0.4194, time: 0.1
+2026-01-26 14:12:48,596 - root - Epoch 17: train_loss: 0.0258, train_acc: 1.0000, dev_loss: 1.1972, dev_acc: 0.4194, time: 0.1
+2026-01-26 14:12:48,655 - root - Epoch 18: train_loss: 0.0255, train_acc: 1.0000, dev_loss: 1.2503, dev_acc: 0.4194, time: 0.1
+2026-01-26 14:12:48,715 - root - Epoch 19: train_loss: 0.0237, train_acc: 1.0000, dev_loss: 1.2764, dev_acc: 0.4516, time: 0.1
+2026-01-26 14:12:48,773 - root - Epoch 20: train_loss: 0.0149, train_acc: 1.0000, dev_loss: 1.2845, dev_acc: 0.4839, time: 0.1
+2026-01-26 14:12:48,831 - root - Epoch 21: train_loss: 0.0159, train_acc: 1.0000, dev_loss: 1.2931, dev_acc: 0.4839, time: 0.1
+2026-01-26 14:12:48,892 - root - Epoch 22: train_loss: 0.0211, train_acc: 1.0000, dev_loss: 1.3064, dev_acc: 0.4516, time: 0.1
+2026-01-26 14:12:48,963 - root - Epoch 23: train_loss: 0.0134, train_acc: 1.0000, dev_loss: 1.3442, dev_acc: 0.4839, time: 0.1
+2026-01-26 14:12:49,049 - root - Epoch 24: train_loss: 0.0119, train_acc: 1.0000, dev_loss: 1.3527, dev_acc: 0.4194, time: 0.1
+2026-01-26 14:12:49,049 - root - Early Stopped. best_epoch: 9, best_dev_acc: 0.6452
+2026-01-26 14:12:49,049 - root - Training finished. best_epoch: 9, best_dev_acc: 0.6452
+2026-01-26 14:12:49,064 - root - rotated0 Seed 2023 Fold 3 Test Results - acc: 0.4211, f1_weighted: 0.4211, kappa: -0.2116
+2026-01-26 14:12:49,064 - root - 
+----- rotated0 Seed 2023 Fold 4 -----
+2026-01-26 14:12:49,067 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:12:49,067 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:12:49,072 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:12:49,072 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:12:49,076 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:12:49,077 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:12:49,079 - root - 当前特征输入维度: 2048（适配/home/zhangxiaohan/Picture/Resnet/rotated0_resnet50.pkl）
+2026-01-26 14:12:49,086 - root - Training on cuda
+2026-01-26 14:12:49,146 - root - Epoch 1: train_loss: 0.8641, train_acc: 0.5574, dev_loss: 0.6942, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:49,206 - root - Epoch 2: train_loss: 0.6862, train_acc: 0.6148, dev_loss: 0.6724, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:49,266 - root - Epoch 3: train_loss: 0.6473, train_acc: 0.5984, dev_loss: 0.6808, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:49,324 - root - Epoch 4: train_loss: 0.5909, train_acc: 0.6885, dev_loss: 0.6343, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:12:49,382 - root - Epoch 5: train_loss: 0.5430, train_acc: 0.7951, dev_loss: 0.6235, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:12:49,466 - root - Epoch 6: train_loss: 0.4831, train_acc: 0.7459, dev_loss: 0.6149, dev_acc: 0.7097, time: 0.1
+2026-01-26 14:12:49,547 - root - Epoch 7: train_loss: 0.3961, train_acc: 0.9016, dev_loss: 0.6364, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:12:49,634 - root - Epoch 8: train_loss: 0.2949, train_acc: 0.9180, dev_loss: 0.6925, dev_acc: 0.7419, time: 0.1
+2026-01-26 14:12:49,724 - root - Epoch 9: train_loss: 0.2683, train_acc: 0.8852, dev_loss: 0.7885, dev_acc: 0.5161, time: 0.1
+2026-01-26 14:12:49,804 - root - Epoch 10: train_loss: 0.1733, train_acc: 0.9508, dev_loss: 0.7641, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:12:49,882 - root - Epoch 11: train_loss: 0.1285, train_acc: 0.9754, dev_loss: 0.7704, dev_acc: 0.5484, time: 0.1
+2026-01-26 14:12:49,995 - root - Epoch 12: train_loss: 0.0923, train_acc: 0.9918, dev_loss: 0.8279, dev_acc: 0.5161, time: 0.1
+2026-01-26 14:12:50,100 - root - Epoch 13: train_loss: 0.0714, train_acc: 0.9918, dev_loss: 0.8162, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:50,179 - root - Epoch 14: train_loss: 0.0579, train_acc: 0.9918, dev_loss: 0.8571, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:12:50,254 - root - Epoch 15: train_loss: 0.0428, train_acc: 1.0000, dev_loss: 0.9336, dev_acc: 0.5484, time: 0.1
+2026-01-26 14:12:50,348 - root - Epoch 16: train_loss: 0.0384, train_acc: 1.0000, dev_loss: 0.8763, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:12:50,433 - root - Epoch 17: train_loss: 0.0314, train_acc: 1.0000, dev_loss: 0.8947, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:12:50,534 - root - Epoch 18: train_loss: 0.0200, train_acc: 1.0000, dev_loss: 0.9253, dev_acc: 0.5484, time: 0.1
+2026-01-26 14:12:50,621 - root - Epoch 19: train_loss: 0.0302, train_acc: 1.0000, dev_loss: 0.9352, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:50,709 - root - Epoch 20: train_loss: 0.0245, train_acc: 1.0000, dev_loss: 0.9593, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:50,823 - root - Epoch 21: train_loss: 0.0213, train_acc: 1.0000, dev_loss: 0.9676, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:12:50,942 - root - Epoch 22: train_loss: 0.0179, train_acc: 1.0000, dev_loss: 0.9874, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:12:51,007 - root - Epoch 23: train_loss: 0.0171, train_acc: 1.0000, dev_loss: 0.9949, dev_acc: 0.5484, time: 0.1
+2026-01-26 14:12:51,007 - root - Early Stopped. best_epoch: 8, best_dev_acc: 0.7419
+2026-01-26 14:12:51,007 - root - Training finished. best_epoch: 8, best_dev_acc: 0.7419
+2026-01-26 14:12:51,018 - root - rotated0 Seed 2023 Fold 4 Test Results - acc: 0.6579, f1_weighted: 0.6556, kappa: 0.2757
+2026-01-26 14:12:51,019 - root - 
+----- rotated0 Seed 2023 Fold 5 -----
+2026-01-26 14:12:51,021 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:12:51,021 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:12:51,026 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:12:51,026 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:12:51,031 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:12:51,031 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:12:51,034 - root - 当前特征输入维度: 2048（适配/home/zhangxiaohan/Picture/Resnet/rotated0_resnet50.pkl）
+2026-01-26 14:12:51,040 - root - Training on cuda
+2026-01-26 14:12:51,099 - root - Epoch 1: train_loss: 0.8725, train_acc: 0.5656, dev_loss: 0.7015, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:51,163 - root - Epoch 2: train_loss: 0.7015, train_acc: 0.5820, dev_loss: 0.6711, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:51,252 - root - Epoch 3: train_loss: 0.6616, train_acc: 0.5984, dev_loss: 0.6641, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:51,351 - root - Epoch 4: train_loss: 0.6235, train_acc: 0.6230, dev_loss: 0.6662, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:12:51,446 - root - Epoch 5: train_loss: 0.5992, train_acc: 0.6885, dev_loss: 0.6256, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:12:51,537 - root - Epoch 6: train_loss: 0.5996, train_acc: 0.6393, dev_loss: 0.6627, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:51,602 - root - Epoch 7: train_loss: 0.4665, train_acc: 0.8279, dev_loss: 0.6120, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:51,659 - root - Epoch 8: train_loss: 0.4279, train_acc: 0.7951, dev_loss: 0.6291, dev_acc: 0.5161, time: 0.1
+2026-01-26 14:12:51,718 - root - Epoch 9: train_loss: 0.3245, train_acc: 0.8852, dev_loss: 0.6353, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:12:51,777 - root - Epoch 10: train_loss: 0.2695, train_acc: 0.9180, dev_loss: 0.6478, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:12:51,835 - root - Epoch 11: train_loss: 0.2106, train_acc: 0.9426, dev_loss: 0.6941, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:12:51,893 - root - Epoch 12: train_loss: 0.1517, train_acc: 0.9590, dev_loss: 0.7077, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:51,951 - root - Epoch 13: train_loss: 0.1227, train_acc: 0.9590, dev_loss: 0.6979, dev_acc: 0.7097, time: 0.1
+2026-01-26 14:12:52,007 - root - Epoch 14: train_loss: 0.1178, train_acc: 0.9754, dev_loss: 0.7289, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:52,081 - root - Epoch 15: train_loss: 0.0671, train_acc: 0.9918, dev_loss: 0.7815, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:52,160 - root - Epoch 16: train_loss: 0.0651, train_acc: 0.9836, dev_loss: 0.7949, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:52,255 - root - Epoch 17: train_loss: 0.0588, train_acc: 0.9836, dev_loss: 0.7971, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:52,339 - root - Epoch 18: train_loss: 0.0520, train_acc: 0.9918, dev_loss: 0.7986, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:52,418 - root - Epoch 19: train_loss: 0.0537, train_acc: 0.9836, dev_loss: 0.8631, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:52,496 - root - Epoch 20: train_loss: 0.0370, train_acc: 1.0000, dev_loss: 0.8607, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:52,576 - root - Epoch 21: train_loss: 0.0484, train_acc: 0.9836, dev_loss: 0.8643, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:52,672 - root - Epoch 22: train_loss: 0.0350, train_acc: 0.9918, dev_loss: 0.8307, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:12:52,748 - root - Epoch 23: train_loss: 0.0402, train_acc: 0.9918, dev_loss: 0.8448, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:52,833 - root - Epoch 24: train_loss: 0.0465, train_acc: 0.9836, dev_loss: 0.8839, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:52,931 - root - Epoch 25: train_loss: 0.0349, train_acc: 1.0000, dev_loss: 0.8765, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:53,046 - root - Epoch 26: train_loss: 0.0349, train_acc: 0.9918, dev_loss: 0.8906, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:53,150 - root - Epoch 27: train_loss: 0.0286, train_acc: 1.0000, dev_loss: 0.8880, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:53,217 - root - Epoch 28: train_loss: 0.0273, train_acc: 1.0000, dev_loss: 0.9013, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:12:53,217 - root - Early Stopped. best_epoch: 13, best_dev_acc: 0.7097
+2026-01-26 14:12:53,217 - root - Training finished. best_epoch: 13, best_dev_acc: 0.7097
+2026-01-26 14:12:53,228 - root - rotated0 Seed 2023 Fold 5 Test Results - acc: 0.7895, f1_weighted: 0.7895, kappa: 0.5594
+2026-01-26 14:16:26,228 - root - 
+==================== Start Training (rotated0, seed=2023) ====================
+2026-01-26 14:16:26,228 - root - 
+----- rotated0 Seed 2023 Fold 1 -----
+2026-01-26 14:16:26,231 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:16:26,231 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:16:26,236 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:16:26,236 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:16:26,241 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:16:26,241 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:16:26,244 - root - 当前特征输入维度: 2048（适配/home/zhangxiaohan/Picture/Resnet/rotated0_resnet50.pkl）
+2026-01-26 14:16:26,251 - root - Training on cuda
+2026-01-26 14:16:26,314 - root - Epoch 1: train_loss: 0.9111, train_acc: 0.5372, dev_loss: 0.7049, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:26,373 - root - Epoch 2: train_loss: 0.6813, train_acc: 0.6033, dev_loss: 0.6650, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:26,433 - root - Epoch 3: train_loss: 0.6690, train_acc: 0.5289, dev_loss: 0.7122, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:26,492 - root - Epoch 4: train_loss: 0.6574, train_acc: 0.6364, dev_loss: 0.6528, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:26,551 - root - Epoch 5: train_loss: 0.5686, train_acc: 0.6612, dev_loss: 0.6402, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:16:26,615 - root - Epoch 6: train_loss: 0.5277, train_acc: 0.7603, dev_loss: 0.6729, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:16:26,697 - root - Epoch 7: train_loss: 0.4450, train_acc: 0.8017, dev_loss: 0.6525, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:16:26,771 - root - Epoch 8: train_loss: 0.3679, train_acc: 0.8843, dev_loss: 0.6970, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:16:26,819 - root - Epoch 9: train_loss: 0.3018, train_acc: 0.9091, dev_loss: 0.7026, dev_acc: 0.5806, time: 0.0
+2026-01-26 14:16:26,865 - root - Epoch 10: train_loss: 0.2111, train_acc: 0.9504, dev_loss: 0.7477, dev_acc: 0.6452, time: 0.0
+2026-01-26 14:16:26,910 - root - Epoch 11: train_loss: 0.1787, train_acc: 0.9421, dev_loss: 0.8102, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:26,955 - root - Epoch 12: train_loss: 0.1297, train_acc: 0.9835, dev_loss: 0.7644, dev_acc: 0.6774, time: 0.0
+2026-01-26 14:16:27,001 - root - Epoch 13: train_loss: 0.1197, train_acc: 0.9752, dev_loss: 0.8086, dev_acc: 0.5806, time: 0.0
+2026-01-26 14:16:27,046 - root - Epoch 14: train_loss: 0.0948, train_acc: 0.9752, dev_loss: 0.8114, dev_acc: 0.6774, time: 0.0
+2026-01-26 14:16:27,092 - root - Epoch 15: train_loss: 0.0657, train_acc: 1.0000, dev_loss: 0.8808, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:27,137 - root - Epoch 16: train_loss: 0.0540, train_acc: 1.0000, dev_loss: 0.8902, dev_acc: 0.6774, time: 0.0
+2026-01-26 14:16:27,183 - root - Epoch 17: train_loss: 0.0608, train_acc: 0.9917, dev_loss: 0.9770, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:27,229 - root - Epoch 18: train_loss: 0.0447, train_acc: 1.0000, dev_loss: 0.9441, dev_acc: 0.6452, time: 0.0
+2026-01-26 14:16:27,275 - root - Epoch 19: train_loss: 0.0356, train_acc: 1.0000, dev_loss: 0.9592, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:27,320 - root - Epoch 20: train_loss: 0.0379, train_acc: 1.0000, dev_loss: 0.9854, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:27,366 - root - Epoch 21: train_loss: 0.0273, train_acc: 1.0000, dev_loss: 0.9849, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:27,411 - root - Epoch 22: train_loss: 0.0253, train_acc: 1.0000, dev_loss: 0.9925, dev_acc: 0.6452, time: 0.0
+2026-01-26 14:16:27,411 - root - Early Stopped. best_epoch: 7, best_dev_acc: 0.6774
+2026-01-26 14:16:27,411 - root - Training finished. best_epoch: 7, best_dev_acc: 0.6774
+2026-01-26 14:16:27,422 - root - rotated0 Seed 2023 Fold 1 Test Results - acc: 0.6410, f1_weighted: 0.6439, kappa: 0.2853
+2026-01-26 14:16:27,422 - root - 
+----- rotated0 Seed 2023 Fold 2 -----
+2026-01-26 14:16:27,424 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:16:27,424 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:16:27,429 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:16:27,429 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:16:27,433 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:16:27,433 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:16:27,436 - root - 当前特征输入维度: 2048（适配/home/zhangxiaohan/Picture/Resnet/rotated0_resnet50.pkl）
+2026-01-26 14:16:27,442 - root - Training on cuda
+2026-01-26 14:16:27,488 - root - Epoch 1: train_loss: 0.9034, train_acc: 0.5492, dev_loss: 0.7008, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:27,535 - root - Epoch 2: train_loss: 0.6811, train_acc: 0.6066, dev_loss: 0.6832, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:27,580 - root - Epoch 3: train_loss: 0.6749, train_acc: 0.6311, dev_loss: 0.6712, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:27,626 - root - Epoch 4: train_loss: 0.5966, train_acc: 0.6311, dev_loss: 0.6806, dev_acc: 0.5806, time: 0.0
+2026-01-26 14:16:27,671 - root - Epoch 5: train_loss: 0.5687, train_acc: 0.7049, dev_loss: 0.6977, dev_acc: 0.5161, time: 0.0
+2026-01-26 14:16:27,718 - root - Epoch 6: train_loss: 0.4938, train_acc: 0.7541, dev_loss: 0.7159, dev_acc: 0.5484, time: 0.0
+2026-01-26 14:16:27,763 - root - Epoch 7: train_loss: 0.4260, train_acc: 0.8443, dev_loss: 0.7415, dev_acc: 0.4839, time: 0.0
+2026-01-26 14:16:27,809 - root - Epoch 8: train_loss: 0.3618, train_acc: 0.8525, dev_loss: 0.7731, dev_acc: 0.4516, time: 0.0
+2026-01-26 14:16:27,854 - root - Epoch 9: train_loss: 0.2523, train_acc: 0.9344, dev_loss: 0.8420, dev_acc: 0.4839, time: 0.0
+2026-01-26 14:16:27,901 - root - Epoch 10: train_loss: 0.1728, train_acc: 0.9754, dev_loss: 0.8607, dev_acc: 0.4839, time: 0.0
+2026-01-26 14:16:27,946 - root - Epoch 11: train_loss: 0.1536, train_acc: 0.9754, dev_loss: 0.9074, dev_acc: 0.4516, time: 0.0
+2026-01-26 14:16:27,993 - root - Epoch 12: train_loss: 0.1367, train_acc: 0.9918, dev_loss: 0.9463, dev_acc: 0.4516, time: 0.0
+2026-01-26 14:16:28,038 - root - Epoch 13: train_loss: 0.0932, train_acc: 1.0000, dev_loss: 1.0148, dev_acc: 0.5484, time: 0.0
+2026-01-26 14:16:28,085 - root - Epoch 14: train_loss: 0.0923, train_acc: 1.0000, dev_loss: 1.0438, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:28,130 - root - Epoch 15: train_loss: 0.0846, train_acc: 0.9918, dev_loss: 1.0439, dev_acc: 0.4839, time: 0.0
+2026-01-26 14:16:28,176 - root - Epoch 16: train_loss: 0.0473, train_acc: 1.0000, dev_loss: 1.0648, dev_acc: 0.5161, time: 0.0
+2026-01-26 14:16:28,176 - root - Early Stopped. best_epoch: 1, best_dev_acc: 0.6129
+2026-01-26 14:16:28,177 - root - Training finished. best_epoch: 1, best_dev_acc: 0.6129
+2026-01-26 14:16:28,187 - root - rotated0 Seed 2023 Fold 2 Test Results - acc: 0.6579, f1_weighted: 0.6284, kappa: 0.2208
+2026-01-26 14:16:28,187 - root - 
+----- rotated0 Seed 2023 Fold 3 -----
+2026-01-26 14:16:28,189 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:16:28,189 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:16:28,194 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:16:28,194 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:16:28,198 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:16:28,198 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:16:28,201 - root - 当前特征输入维度: 2048（适配/home/zhangxiaohan/Picture/Resnet/rotated0_resnet50.pkl）
+2026-01-26 14:16:28,207 - root - Training on cuda
+2026-01-26 14:16:28,253 - root - Epoch 1: train_loss: 0.8682, train_acc: 0.5902, dev_loss: 0.7025, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:28,299 - root - Epoch 2: train_loss: 0.6926, train_acc: 0.5738, dev_loss: 0.6887, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:28,345 - root - Epoch 3: train_loss: 0.6450, train_acc: 0.6066, dev_loss: 0.6626, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:28,391 - root - Epoch 4: train_loss: 0.6290, train_acc: 0.6230, dev_loss: 0.6511, dev_acc: 0.5484, time: 0.0
+2026-01-26 14:16:28,437 - root - Epoch 5: train_loss: 0.5344, train_acc: 0.7295, dev_loss: 0.6854, dev_acc: 0.5806, time: 0.0
+2026-01-26 14:16:28,482 - root - Epoch 6: train_loss: 0.4775, train_acc: 0.8033, dev_loss: 0.6430, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:28,528 - root - Epoch 7: train_loss: 0.3773, train_acc: 0.8361, dev_loss: 0.6852, dev_acc: 0.5161, time: 0.0
+2026-01-26 14:16:28,573 - root - Epoch 8: train_loss: 0.2946, train_acc: 0.9098, dev_loss: 0.7277, dev_acc: 0.4516, time: 0.0
+2026-01-26 14:16:28,619 - root - Epoch 9: train_loss: 0.2199, train_acc: 0.9344, dev_loss: 0.8876, dev_acc: 0.6452, time: 0.0
+2026-01-26 14:16:28,664 - root - Epoch 10: train_loss: 0.1601, train_acc: 0.9426, dev_loss: 0.9061, dev_acc: 0.5806, time: 0.0
+2026-01-26 14:16:28,711 - root - Epoch 11: train_loss: 0.1243, train_acc: 0.9590, dev_loss: 0.9419, dev_acc: 0.5806, time: 0.0
+2026-01-26 14:16:28,756 - root - Epoch 12: train_loss: 0.0654, train_acc: 1.0000, dev_loss: 1.0505, dev_acc: 0.4516, time: 0.0
+2026-01-26 14:16:28,802 - root - Epoch 13: train_loss: 0.0585, train_acc: 1.0000, dev_loss: 1.0640, dev_acc: 0.4839, time: 0.0
+2026-01-26 14:16:28,848 - root - Epoch 14: train_loss: 0.0466, train_acc: 1.0000, dev_loss: 1.0833, dev_acc: 0.4194, time: 0.0
+2026-01-26 14:16:28,893 - root - Epoch 15: train_loss: 0.0294, train_acc: 1.0000, dev_loss: 1.1150, dev_acc: 0.4194, time: 0.0
+2026-01-26 14:16:28,939 - root - Epoch 16: train_loss: 0.0375, train_acc: 1.0000, dev_loss: 1.1414, dev_acc: 0.4194, time: 0.0
+2026-01-26 14:16:28,984 - root - Epoch 17: train_loss: 0.0258, train_acc: 1.0000, dev_loss: 1.1972, dev_acc: 0.4194, time: 0.0
+2026-01-26 14:16:29,030 - root - Epoch 18: train_loss: 0.0255, train_acc: 1.0000, dev_loss: 1.2503, dev_acc: 0.4194, time: 0.0
+2026-01-26 14:16:29,076 - root - Epoch 19: train_loss: 0.0237, train_acc: 1.0000, dev_loss: 1.2764, dev_acc: 0.4516, time: 0.0
+2026-01-26 14:16:29,121 - root - Epoch 20: train_loss: 0.0149, train_acc: 1.0000, dev_loss: 1.2845, dev_acc: 0.4839, time: 0.0
+2026-01-26 14:16:29,167 - root - Epoch 21: train_loss: 0.0159, train_acc: 1.0000, dev_loss: 1.2931, dev_acc: 0.4839, time: 0.0
+2026-01-26 14:16:29,213 - root - Epoch 22: train_loss: 0.0211, train_acc: 1.0000, dev_loss: 1.3064, dev_acc: 0.4516, time: 0.0
+2026-01-26 14:16:29,259 - root - Epoch 23: train_loss: 0.0134, train_acc: 1.0000, dev_loss: 1.3442, dev_acc: 0.4839, time: 0.0
+2026-01-26 14:16:29,304 - root - Epoch 24: train_loss: 0.0119, train_acc: 1.0000, dev_loss: 1.3527, dev_acc: 0.4194, time: 0.0
+2026-01-26 14:16:29,304 - root - Early Stopped. best_epoch: 9, best_dev_acc: 0.6452
+2026-01-26 14:16:29,305 - root - Training finished. best_epoch: 9, best_dev_acc: 0.6452
+2026-01-26 14:16:29,315 - root - rotated0 Seed 2023 Fold 3 Test Results - acc: 0.4211, f1_weighted: 0.4211, kappa: -0.2116
+2026-01-26 14:16:29,315 - root - 
+----- rotated0 Seed 2023 Fold 4 -----
+2026-01-26 14:16:29,317 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:16:29,317 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:16:29,322 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:16:29,322 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:16:29,326 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:16:29,326 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:16:29,329 - root - 当前特征输入维度: 2048（适配/home/zhangxiaohan/Picture/Resnet/rotated0_resnet50.pkl）
+2026-01-26 14:16:29,335 - root - Training on cuda
+2026-01-26 14:16:29,382 - root - Epoch 1: train_loss: 0.8641, train_acc: 0.5574, dev_loss: 0.6942, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:29,428 - root - Epoch 2: train_loss: 0.6862, train_acc: 0.6148, dev_loss: 0.6724, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:29,473 - root - Epoch 3: train_loss: 0.6473, train_acc: 0.5984, dev_loss: 0.6808, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:29,519 - root - Epoch 4: train_loss: 0.5909, train_acc: 0.6885, dev_loss: 0.6343, dev_acc: 0.6452, time: 0.0
+2026-01-26 14:16:29,565 - root - Epoch 5: train_loss: 0.5430, train_acc: 0.7951, dev_loss: 0.6235, dev_acc: 0.6774, time: 0.0
+2026-01-26 14:16:29,611 - root - Epoch 6: train_loss: 0.4831, train_acc: 0.7459, dev_loss: 0.6149, dev_acc: 0.7097, time: 0.0
+2026-01-26 14:16:29,656 - root - Epoch 7: train_loss: 0.3961, train_acc: 0.9016, dev_loss: 0.6364, dev_acc: 0.6774, time: 0.0
+2026-01-26 14:16:29,704 - root - Epoch 8: train_loss: 0.2949, train_acc: 0.9180, dev_loss: 0.6925, dev_acc: 0.7419, time: 0.0
+2026-01-26 14:16:29,751 - root - Epoch 9: train_loss: 0.2683, train_acc: 0.8852, dev_loss: 0.7885, dev_acc: 0.5161, time: 0.0
+2026-01-26 14:16:29,797 - root - Epoch 10: train_loss: 0.1733, train_acc: 0.9508, dev_loss: 0.7641, dev_acc: 0.6774, time: 0.0
+2026-01-26 14:16:29,843 - root - Epoch 11: train_loss: 0.1285, train_acc: 0.9754, dev_loss: 0.7704, dev_acc: 0.5484, time: 0.0
+2026-01-26 14:16:29,889 - root - Epoch 12: train_loss: 0.0923, train_acc: 0.9918, dev_loss: 0.8279, dev_acc: 0.5161, time: 0.0
+2026-01-26 14:16:29,934 - root - Epoch 13: train_loss: 0.0714, train_acc: 0.9918, dev_loss: 0.8162, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:29,980 - root - Epoch 14: train_loss: 0.0579, train_acc: 0.9918, dev_loss: 0.8571, dev_acc: 0.6774, time: 0.0
+2026-01-26 14:16:30,025 - root - Epoch 15: train_loss: 0.0428, train_acc: 1.0000, dev_loss: 0.9336, dev_acc: 0.5484, time: 0.0
+2026-01-26 14:16:30,070 - root - Epoch 16: train_loss: 0.0384, train_acc: 1.0000, dev_loss: 0.8763, dev_acc: 0.6452, time: 0.0
+2026-01-26 14:16:30,116 - root - Epoch 17: train_loss: 0.0314, train_acc: 1.0000, dev_loss: 0.8947, dev_acc: 0.5806, time: 0.0
+2026-01-26 14:16:30,161 - root - Epoch 18: train_loss: 0.0200, train_acc: 1.0000, dev_loss: 0.9253, dev_acc: 0.5484, time: 0.0
+2026-01-26 14:16:30,207 - root - Epoch 19: train_loss: 0.0302, train_acc: 1.0000, dev_loss: 0.9352, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:30,253 - root - Epoch 20: train_loss: 0.0245, train_acc: 1.0000, dev_loss: 0.9593, dev_acc: 0.6129, time: 0.0
+2026-01-26 14:16:30,319 - root - Epoch 21: train_loss: 0.0213, train_acc: 1.0000, dev_loss: 0.9676, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:16:30,384 - root - Epoch 22: train_loss: 0.0179, train_acc: 1.0000, dev_loss: 0.9874, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:16:30,452 - root - Epoch 23: train_loss: 0.0171, train_acc: 1.0000, dev_loss: 0.9949, dev_acc: 0.5484, time: 0.1
+2026-01-26 14:16:30,452 - root - Early Stopped. best_epoch: 8, best_dev_acc: 0.7419
+2026-01-26 14:16:30,452 - root - Training finished. best_epoch: 8, best_dev_acc: 0.7419
+2026-01-26 14:16:30,464 - root - rotated0 Seed 2023 Fold 4 Test Results - acc: 0.6579, f1_weighted: 0.6556, kappa: 0.2757
+2026-01-26 14:16:30,464 - root - 
+----- rotated0 Seed 2023 Fold 5 -----
+2026-01-26 14:16:30,467 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:16:30,467 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:16:30,472 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:16:30,472 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:16:30,476 - root - rotated0 特征维度校验: (2048,)
+2026-01-26 14:16:30,476 - root - 特征维度非默认值！预期1536，实际2048（已自动适配）
+2026-01-26 14:16:30,479 - root - 当前特征输入维度: 2048（适配/home/zhangxiaohan/Picture/Resnet/rotated0_resnet50.pkl）
+2026-01-26 14:16:30,485 - root - Training on cuda
+2026-01-26 14:16:30,545 - root - Epoch 1: train_loss: 0.8725, train_acc: 0.5656, dev_loss: 0.7015, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:30,606 - root - Epoch 2: train_loss: 0.7015, train_acc: 0.5820, dev_loss: 0.6711, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:30,672 - root - Epoch 3: train_loss: 0.6616, train_acc: 0.5984, dev_loss: 0.6641, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:30,749 - root - Epoch 4: train_loss: 0.6235, train_acc: 0.6230, dev_loss: 0.6662, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:16:30,815 - root - Epoch 5: train_loss: 0.5992, train_acc: 0.6885, dev_loss: 0.6256, dev_acc: 0.6774, time: 0.1
+2026-01-26 14:16:30,876 - root - Epoch 6: train_loss: 0.5996, train_acc: 0.6393, dev_loss: 0.6627, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:30,935 - root - Epoch 7: train_loss: 0.4665, train_acc: 0.8279, dev_loss: 0.6120, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:31,000 - root - Epoch 8: train_loss: 0.4279, train_acc: 0.7951, dev_loss: 0.6291, dev_acc: 0.5161, time: 0.1
+2026-01-26 14:16:31,075 - root - Epoch 9: train_loss: 0.3245, train_acc: 0.8852, dev_loss: 0.6353, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:16:31,151 - root - Epoch 10: train_loss: 0.2695, train_acc: 0.9180, dev_loss: 0.6478, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:16:31,241 - root - Epoch 11: train_loss: 0.2106, train_acc: 0.9426, dev_loss: 0.6941, dev_acc: 0.5806, time: 0.1
+2026-01-26 14:16:31,325 - root - Epoch 12: train_loss: 0.1517, train_acc: 0.9590, dev_loss: 0.7077, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:31,394 - root - Epoch 13: train_loss: 0.1227, train_acc: 0.9590, dev_loss: 0.6979, dev_acc: 0.7097, time: 0.1
+2026-01-26 14:16:31,460 - root - Epoch 14: train_loss: 0.1178, train_acc: 0.9754, dev_loss: 0.7289, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:31,521 - root - Epoch 15: train_loss: 0.0671, train_acc: 0.9918, dev_loss: 0.7815, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:31,584 - root - Epoch 16: train_loss: 0.0651, train_acc: 0.9836, dev_loss: 0.7949, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:31,644 - root - Epoch 17: train_loss: 0.0588, train_acc: 0.9836, dev_loss: 0.7971, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:31,702 - root - Epoch 18: train_loss: 0.0520, train_acc: 0.9918, dev_loss: 0.7986, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:31,760 - root - Epoch 19: train_loss: 0.0537, train_acc: 0.9836, dev_loss: 0.8631, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:31,817 - root - Epoch 20: train_loss: 0.0370, train_acc: 1.0000, dev_loss: 0.8607, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:31,879 - root - Epoch 21: train_loss: 0.0484, train_acc: 0.9836, dev_loss: 0.8643, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:31,940 - root - Epoch 22: train_loss: 0.0350, train_acc: 0.9918, dev_loss: 0.8307, dev_acc: 0.6452, time: 0.1
+2026-01-26 14:16:32,000 - root - Epoch 23: train_loss: 0.0402, train_acc: 0.9918, dev_loss: 0.8448, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:32,061 - root - Epoch 24: train_loss: 0.0465, train_acc: 0.9836, dev_loss: 0.8839, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:32,126 - root - Epoch 25: train_loss: 0.0349, train_acc: 1.0000, dev_loss: 0.8765, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:32,193 - root - Epoch 26: train_loss: 0.0349, train_acc: 0.9918, dev_loss: 0.8906, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:32,256 - root - Epoch 27: train_loss: 0.0286, train_acc: 1.0000, dev_loss: 0.8880, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:32,315 - root - Epoch 28: train_loss: 0.0273, train_acc: 1.0000, dev_loss: 0.9013, dev_acc: 0.6129, time: 0.1
+2026-01-26 14:16:32,315 - root - Early Stopped. best_epoch: 13, best_dev_acc: 0.7097
+2026-01-26 14:16:32,315 - root - Training finished. best_epoch: 13, best_dev_acc: 0.7097
+2026-01-26 14:16:32,325 - root - rotated0 Seed 2023 Fold 5 Test Results - acc: 0.7895, f1_weighted: 0.7895, kappa: 0.5594

@@ -1,0 +1,11 @@
+acc,f1,prec,rec,weighted_f1,weighted_prec,weighted_rec,eval_f1,dataset,method,text_backbone,seed,log_id,eval_monitor,num_train_epochs,temperature,lr,weight_decay,grad_clip
+58.89,51.47,53.25,51.12,57.98,57.57,58.89,0.5024,MELD,text,bert-base-uncased,0,text_MELD_multi-class_0_2025-12-05-03-14-49,f1,100,0.4,2e-05,0.1,0.4
+60.46,50.04,54.12,48.58,57.98,58.38,60.46,0.4902,MELD,text,bert-base-uncased,1,text_MELD_multi-class_1_2025-12-05-03-40-43,f1,100,0.4,2e-05,0.1,0.4
+58.01,49.55,55.29,47.13,57.69,58.98,58.01,0.4948,MELD,text,bert-base-uncased,2,text_MELD_multi-class_2_2025-12-05-03-56-24,f1,100,0.4,2e-05,0.1,0.4
+57.43,49.65,52.55,48.06,57.01,57.3,57.43,0.5131,MELD,text,bert-base-uncased,3,text_MELD_multi-class_3_2025-12-05-04-21-34,f1,100,0.4,2e-05,0.1,0.4
+57.59,48.68,52.31,46.46,56.79,56.54,57.59,0.4985,MELD,text,bert-base-uncased,4,text_MELD_multi-class_4_2025-12-05-04-46-37,f1,100,0.4,2e-05,0.1,0.4
+58.63,49.16,53.06,46.88,57.79,57.99,58.63,0.5143,MELD,text,bert-base-uncased,5,text_MELD_multi-class_5_2025-12-05-05-16-24,f1,100,0.4,2e-05,0.1,0.4
+59.99,50.0,53.48,48.56,57.46,57.83,59.99,0.5053,MELD,text,bert-base-uncased,6,text_MELD_multi-class_6_2025-12-05-05-36-44,f1,100,0.4,2e-05,0.1,0.4
+60.2,50.1,57.19,47.65,58.66,59.19,60.2,0.4976,MELD,text,bert-base-uncased,7,text_MELD_multi-class_7_2025-12-05-05-54-40,f1,100,0.4,2e-05,0.1,0.4
+58.63,51.29,51.38,51.8,57.97,57.74,58.63,0.5129,MELD,text,bert-base-uncased,8,text_MELD_multi-class_8_2025-12-05-06-13-47,f1,100,0.4,2e-05,0.1,0.4
+59.21,49.94,53.84,48.78,58.16,58.06,59.21,0.5047,MELD,text,bert-base-uncased,9,text_MELD_multi-class_9_2025-12-05-06-35-14,f1,100,0.4,2e-05,0.1,0.4

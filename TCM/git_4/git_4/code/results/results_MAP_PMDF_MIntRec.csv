@@ -1,0 +1,13 @@
+acc,f1,prec,rec,weighted_f1,weighted_prec,weighted_rec,eval_f1,dataset,method,text_backbone,seed,log_id,eval_monitor,grad_clip,lr,mag_aligned_method,aligned_method,shared_dim,temperature,beta_shift,dropout_prob,nheads,n_levels,attn_dropout,embed_dropout,pmdf_fusion_weight,pmdf_modality_dim
+71.46,67.56,67.1,68.59,71.21,71.5,71.46,0.7023,MIntRec,map_pmdf,bert-base-uncased,0,map_pmdf_MIntRec_multi-class_0_2025-12-09-06-34-51,f1,0.4,2e-05,pmdf_aln,pmdf_sim,256,0.7,0.006,0.5,8,5,0.1,0.2,0.8,512
+71.69,68.24,68.52,68.54,71.75,72.24,71.69,0.7114,MIntRec,map_pmdf,bert-base-uncased,1,map_pmdf_MIntRec_multi-class_1_2025-12-09-06-44-09,f1,0.4,2e-05,pmdf_aln,pmdf_sim,256,0.7,0.006,0.5,8,5,0.1,0.2,0.8,512
+71.46,67.56,67.1,68.59,71.21,71.5,71.46,0.7023,MIntRec,map_pmdf,bert-base-uncased,0,map_pmdf_MIntRec_multi-class_0_2025-12-09-06-59-15,f1,0.4,2e-05,pmdf_aln,pmdf_sim,256,0.7,0.006,0.5,8,5,0.1,0.2,0.8,512
+71.69,68.24,68.52,68.54,71.75,72.24,71.69,0.7114,MIntRec,map_pmdf,bert-base-uncased,1,map_pmdf_MIntRec_multi-class_1_2025-12-09-07-09-06,f1,0.4,2e-05,pmdf_aln,pmdf_sim,256,0.7,0.006,0.5,8,5,0.1,0.2,0.8,512
+73.03,70.07,69.88,71.22,72.81,73.35,73.03,0.7044,MIntRec,map_pmdf,bert-base-uncased,2,map_pmdf_MIntRec_multi-class_2_2025-12-09-07-20-21,f1,0.4,2e-05,pmdf_aln,pmdf_sim,256,0.7,0.006,0.5,8,5,0.1,0.2,0.8,512
+74.38,70.06,70.05,71.03,73.99,74.23,74.38,0.7037,MIntRec,map_pmdf,bert-base-uncased,3,map_pmdf_MIntRec_multi-class_3_2025-12-09-07-29-15,f1,0.4,2e-05,pmdf_aln,pmdf_sim,256,0.7,0.006,0.5,8,5,0.1,0.2,0.8,512
+71.69,67.83,67.25,70.17,70.79,71.3,71.69,0.7066,MIntRec,map_pmdf,bert-base-uncased,4,map_pmdf_MIntRec_multi-class_4_2025-12-09-07-39-57,f1,0.4,2e-05,pmdf_aln,pmdf_sim,256,0.7,0.006,0.5,8,5,0.1,0.2,0.8,512
+70.56,66.39,66.33,67.39,70.03,70.16,70.56,0.6992,MIntRec,map_pmdf,bert-base-uncased,5,map_pmdf_MIntRec_multi-class_5_2025-12-09-07-49-10,f1,0.4,2e-05,pmdf_aln,pmdf_sim,256,0.7,0.006,0.5,8,5,0.1,0.2,0.8,512
+72.13,68.92,68.83,69.82,71.88,72.26,72.13,0.6928,MIntRec,map_pmdf,bert-base-uncased,6,map_pmdf_MIntRec_multi-class_6_2025-12-09-07-58-36,f1,0.4,2e-05,pmdf_aln,pmdf_sim,256,0.7,0.006,0.5,8,5,0.1,0.2,0.8,512
+72.58,68.68,67.77,70.12,72.52,72.95,72.58,0.6897,MIntRec,map_pmdf,bert-base-uncased,7,map_pmdf_MIntRec_multi-class_7_2025-12-09-08-08-08,f1,0.4,2e-05,pmdf_aln,pmdf_sim,256,0.7,0.006,0.5,8,5,0.1,0.2,0.8,512
+70.11,65.22,65.11,66.51,69.42,69.69,70.11,0.6987,MIntRec,map_pmdf,bert-base-uncased,8,map_pmdf_MIntRec_multi-class_8_2025-12-09-08-19-42,f1,0.4,2e-05,pmdf_aln,pmdf_sim,256,0.7,0.006,0.5,8,5,0.1,0.2,0.8,512
+70.34,67.34,67.71,68.2,70.41,71.65,70.34,0.6928,MIntRec,map_pmdf,bert-base-uncased,9,map_pmdf_MIntRec_multi-class_9_2025-12-09-08-27-15,f1,0.4,2e-05,pmdf_aln,pmdf_sim,256,0.7,0.006,0.5,8,5,0.1,0.2,0.8,512

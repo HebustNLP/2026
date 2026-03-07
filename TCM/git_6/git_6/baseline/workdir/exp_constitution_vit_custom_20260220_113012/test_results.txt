@@ -1,0 +1,22 @@
+============================================================
+Test Results - Best F1 Model
+============================================================
+Accuracy: 0.8000
+Precision: 0.8379
+Recall: 0.8000
+F1 Score: 0.8016
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0     0.9412    0.7111    0.8101        45
+           1     0.6829    0.9333    0.7887        30
+
+    accuracy                         0.8000        75
+   macro avg     0.8121    0.8222    0.7994        75
+weighted avg     0.8379    0.8000    0.8016        75
+
+
+Confusion Matrix:
+[[32 13]
+ [ 2 28]]

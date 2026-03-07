@@ -1,0 +1,21 @@
+{
+    "eval_loss": 0.10130348801612854,
+    "eval_accuracy": 0.9823333333333333,
+    "eval_f1_weighted": 0.9823258599909066,
+    "eval_f1_macro": 0.9823258599909067,
+    "eval_runtime": 11.6154,
+    "eval_samples_per_second": 258.278,
+    "eval_steps_per_second": 32.285,
+    "epoch": 3.0,
+    "train_time": "2026-01-18 04:35:58",
+    "num_classes": 6,
+    "classes": [
+        "儿科",
+        "内科",
+        "外科",
+        "妇产科",
+        "男科",
+        "肿瘤科"
+    ],
+    "dataset": "MedDialogue"
+}

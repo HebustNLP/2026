@@ -1,0 +1,17 @@
+{
+    "eval_loss": 0.1722145527601242,
+    "eval_runtime": 22.7597,
+    "eval_samples_per_second": 131.812,
+    "eval_steps_per_second": 16.476,
+    "epoch": 3.0,
+    "train_time": "2026-01-18 08:00:22",
+    "num_classes": 6,
+    "classes": [
+        "儿科",
+        "内科",
+        "外科",
+        "妇产科",
+        "男科",
+        "肿瘤科"
+    ]
+}

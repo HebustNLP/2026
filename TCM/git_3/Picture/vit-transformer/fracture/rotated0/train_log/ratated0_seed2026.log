@@ -1,0 +1,32 @@
+2025-12-24 05:34:41,316 - root - 
+==================== Start Training (ratated0, seed=2026) ====================
+2025-12-24 05:34:41,316 - root - 
+----- ratated0 Seed 2026 Fold 1 -----
+2025-12-24 05:34:41,321 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,322 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,324 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,324 - root - ratated0 Seed 2026 Fold 1 数据集加载失败: num_samples should be a positive integer value, but got num_samples=0
+2025-12-24 05:34:41,324 - root - 
+----- ratated0 Seed 2026 Fold 2 -----
+2025-12-24 05:34:41,330 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,331 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,332 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,332 - root - ratated0 Seed 2026 Fold 2 数据集加载失败: num_samples should be a positive integer value, but got num_samples=0
+2025-12-24 05:34:41,332 - root - 
+----- ratated0 Seed 2026 Fold 3 -----
+2025-12-24 05:34:41,338 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,339 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,340 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,340 - root - ratated0 Seed 2026 Fold 3 数据集加载失败: num_samples should be a positive integer value, but got num_samples=0
+2025-12-24 05:34:41,341 - root - 
+----- ratated0 Seed 2026 Fold 4 -----
+2025-12-24 05:34:41,346 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,347 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,349 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,349 - root - ratated0 Seed 2026 Fold 4 数据集加载失败: num_samples should be a positive integer value, but got num_samples=0
+2025-12-24 05:34:41,349 - root - 
+----- ratated0 Seed 2026 Fold 5 -----
+2025-12-24 05:34:41,354 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,356 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,357 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,357 - root - ratated0 Seed 2026 Fold 5 数据集加载失败: num_samples should be a positive integer value, but got num_samples=0

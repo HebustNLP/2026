@@ -1,0 +1,19 @@
+{
+    "eval_loss": 0.5326052308082581,
+    "eval_accuracy": 0.906,
+    "eval_f1_weighted": 0.9061005177954865,
+    "eval_f1_macro": 0.9061005177954865,
+    "eval_runtime": 15.8461,
+    "eval_samples_per_second": 126.214,
+    "eval_steps_per_second": 15.777,
+    "epoch": 3.0,
+    "train_time": "2026-01-09 05:31:30",
+    "num_classes": 4,
+    "classes": [
+        "儿科",
+        "内科",
+        "外科",
+        "妇产科"
+    ],
+    "dataset": "webMedQA"
+}

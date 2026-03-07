@@ -1,0 +1,11 @@
+acc,f1,prec,rec,weighted_f1,weighted_prec,weighted_rec,eval_f1,dataset,method,text_backbone,seed,log_id,eval_monitor,use_cmd_sim,diff_weight,sim_weight,recon_weight,lr,grad_clip
+70.56,66.16,67.9,65.74,70.4,71.13,70.56,0.6892,MIntRec,misa,bert-base-uncased,0,misa_MIntRec_multi-class_0_2025-12-06-01-47-47,f1,False,0.7,0.7,0.6,2.9999999999999997e-05,-1
+72.58,68.3,69.44,67.97,72.31,72.72,72.58,0.6967,MIntRec,misa,bert-base-uncased,1,misa_MIntRec_multi-class_1_2025-12-06-01-53-55,f1,False,0.7,0.7,0.6,3e-05,-1
+71.91,67.72,68.94,67.68,72.04,73.02,71.91,0.7124,MIntRec,misa,bert-base-uncased,2,misa_MIntRec_multi-class_2_2025-12-06-02-01-55,f1,False,0.7,0.7,0.6,2.9999999999999997e-05,-1
+72.13,68.04,69.29,67.69,71.9,72.49,72.13,0.6982,MIntRec,misa,bert-base-uncased,3,misa_MIntRec_multi-class_3_2025-12-06-02-06-33,f1,False,0.7,0.7,0.6,3e-05,-1
+73.71,70.98,73.08,70.6,73.48,74.2,73.71,0.6801,MIntRec,misa,bert-base-uncased,4,misa_MIntRec_multi-class_4_2025-12-06-02-12-19,f1,False,0.7,0.7,0.6,2.9999999999999997e-05,-1
+72.58,69.15,70.64,68.49,72.45,72.93,72.58,0.7005,MIntRec,misa,bert-base-uncased,5,misa_MIntRec_multi-class_5_2025-12-06-02-18-15,f1,False,0.7,0.7,0.6,3e-05,-1
+71.91,67.51,69.26,66.94,71.33,71.67,71.91,0.7183,MIntRec,misa,bert-base-uncased,6,misa_MIntRec_multi-class_6_2025-12-06-02-25-04,f1,False,0.7,0.7,0.6,2.9999999999999997e-05,-1
+72.81,69.46,72.15,68.32,72.44,73.18,72.81,0.7199,MIntRec,misa,bert-base-uncased,7,misa_MIntRec_multi-class_7_2025-12-06-02-32-20,f1,False,0.7,0.7,0.6,3e-05,-1
+69.89,66.33,67.05,66.92,70.15,71.54,69.89,0.698,MIntRec,misa,bert-base-uncased,8,misa_MIntRec_multi-class_8_2025-12-06-02-37-51,f1,False,0.7,0.7,0.6,2.9999999999999997e-05,-1
+72.58,68.02,71.99,67.69,72.09,73.53,72.58,0.7025,MIntRec,misa,bert-base-uncased,9,misa_MIntRec_multi-class_9_2025-12-06-02-42-17,f1,False,0.7,0.7,0.6,3e-05,-1

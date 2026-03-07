@@ -1,0 +1,31 @@
+view,seed,fold,acc,precision_weighted,recall_weighted,f1_weighted,kappa,f1_macro,f1_micro,status,input_dim,best_epoch
+closeup,2022,1,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2022,2,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2022,3,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2022,4,0.7857142857142857,0.8392857142857143,0.7857142857142857,0.7551020408163265,0.46153846153846156,0.7142857142857143,0.7857142857142857,success,320,12
+closeup,2022,5,0.5,0.475,0.5,0.4853801169590643,-0.13953488372093026,0.4269005847953216,0.5,success,320,7
+closeup,2023,1,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2023,2,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2023,3,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2023,4,0.5714285714285714,0.5714285714285714,0.5714285714285714,0.5714285714285714,0.06666666666666665,0.5333333333333333,0.5714285714285714,success,320,7
+closeup,2023,5,0.2857142857142857,0.2857142857142857,0.2857142857142857,0.2857142857142857,-0.5555555555555556,0.2222222222222222,0.2857142857142857,success,320,1
+closeup,2024,1,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2024,2,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2024,3,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2024,4,0.5714285714285714,0.6730158730158731,0.5714285714285714,0.5714285714285714,0.2075471698113207,0.5714285714285714,0.5714285714285714,success,320,1
+closeup,2024,5,0.5,0.375,0.5,0.42857142857142855,-0.2564102564102564,0.3333333333333333,0.5,success,320,4
+closeup,2025,1,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2025,2,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2025,3,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2025,4,0.6428571428571429,0.6285714285714287,0.6428571428571429,0.6324143692564744,0.18604651162790697,0.5906432748538011,0.6428571428571429,success,320,19
+closeup,2025,5,0.6428571428571429,0.6071428571428571,0.6428571428571429,0.5918367346938777,0.10256410256410253,0.5238095238095238,0.6428571428571429,success,320,14
+closeup,2026,1,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2026,2,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2026,3,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2026,4,0.7142857142857143,0.7142857142857143,0.7142857142857143,0.7142857142857143,0.37777777777777777,0.6888888888888889,0.7142857142857143,success,320,12
+closeup,2026,5,0.42857142857142855,0.3506493506493506,0.42857142857142855,0.3857142857142857,-0.36585365853658547,0.3,0.42857142857142855,success,320,25
+closeup,2027,1,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2027,2,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2027,3,0,0,0,0,0,0,0,"train_error: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])",320,0
+closeup,2027,4,0.35714285714285715,0.4107142857142857,0.35714285714285715,0.36703296703296706,-0.23529411764705865,0.35384615384615387,0.35714285714285715,success,320,7
+closeup,2027,5,0.7142857142857143,0.8021978021978021,0.7142857142857143,0.645021645021645,0.2432432432432433,0.5757575757575757,0.7142857142857143,success,320,11

@@ -1,0 +1,11 @@
+acc,f1,prec,rec,weighted_f1,weighted_prec,weighted_rec,eval_f1,dataset,method,text_backbone,seed,log_id,eval_monitor,nheads,n_levels,attn_dropout,attn_dropout_v,attn_dropout_a,grad_clip,conv1d_kernel_size_l,conv1d_kernel_size_v,conv1d_kernel_size_a,lr
+69.21,66.62,68.21,66.1,69.05,69.92,69.21,0.7057,MIntRec,mult,bert-base-uncased,0,mult_MIntRec_multi-class_0_2025-12-04-03-16-45,f1,8,8,0,0.2,0.2,0.5,5,1,1,2.9999999999999997e-05
+67.87,63.73,66.5,62.82,67.89,69.55,67.87,0.7209,MIntRec,mult,bert-base-uncased,1,mult_MIntRec_multi-class_1_2025-12-04-03-34-19,f1,8,8,0,0.2,0.2,0.5,5,1,1,3e-05
+68.76,64.14,67.93,63.1,68.11,69.24,68.76,0.7046,MIntRec,mult,bert-base-uncased,2,mult_MIntRec_multi-class_2_2025-12-04-03-45-12,f1,8,8,0,0.2,0.2,0.5,5,1,1,2.9999999999999997e-05
+69.44,65.58,67.45,65.53,69.33,70.25,69.44,0.7056,MIntRec,mult,bert-base-uncased,3,mult_MIntRec_multi-class_3_2025-12-04-03-56-29,f1,8,8,0,0.2,0.2,0.5,5,1,1,3e-05
+69.66,65.82,66.39,65.73,69.42,69.56,69.66,0.6935,MIntRec,mult,bert-base-uncased,4,mult_MIntRec_multi-class_4_2025-12-04-04-09-05,f1,8,8,0,0.2,0.2,0.5,5,1,1,2.9999999999999997e-05
+71.24,68.15,68.76,67.76,71.35,71.63,71.24,0.7054,MIntRec,mult,bert-base-uncased,5,mult_MIntRec_multi-class_5_2025-12-04-04-25-44,f1,8,8,0,0.2,0.2,0.5,5,1,1,3e-05
+69.66,65.56,67.35,66.19,69.17,69.96,69.66,0.6893,MIntRec,mult,bert-base-uncased,6,mult_MIntRec_multi-class_6_2025-12-04-04-39-50,f1,8,8,0,0.2,0.2,0.5,5,1,1,2.9999999999999997e-05
+68.09,64.99,65.65,66.04,67.93,69.56,68.09,0.7125,MIntRec,mult,bert-base-uncased,7,mult_MIntRec_multi-class_7_2025-12-04-04-59-11,f1,8,8,0,0.2,0.2,0.5,5,1,1,3e-05
+69.66,65.18,67.55,64.03,69.73,70.83,69.66,0.7063,MIntRec,mult,bert-base-uncased,8,mult_MIntRec_multi-class_8_2025-12-04-05-16-38,f1,8,8,0,0.2,0.2,0.5,5,1,1,2.9999999999999997e-05
+70.34,66.59,68.78,66.49,70.24,71.37,70.34,0.7235,MIntRec,mult,bert-base-uncased,9,mult_MIntRec_multi-class_9_2025-12-04-05-27-05,f1,8,8,0,0.2,0.2,0.5,5,1,1,3e-05

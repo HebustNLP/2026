@@ -1,0 +1,2138 @@
+2026-01-27 03:23:14,922 - root - 
+==================== Start Advanced Training (rotated0, seed=2027) ====================
+2026-01-27 03:23:14,922 - root - 
+----- rotated0 Seed 2027 Fold 1 -----
+2026-01-27 03:23:14,924 - root - rotated0 特征维度校验: 160
+2026-01-27 03:23:14,928 - root - 训练集类别分布: {1: 73, 0: 48}
+2026-01-27 03:23:14,930 - root - rotated0 特征维度校验: 160
+2026-01-27 03:23:14,934 - root - rotated0 特征维度校验: 160
+2026-01-27 03:23:14,937 - root - 高级模型维度配置: [160, 128, 64, 32]
+2026-01-27 03:23:14,943 - root - Training on cuda with mixed precision, grad accumulation: 2
+2026-01-27 03:23:15,001 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,001 - root - Epoch 1: train_loss: 1.0316, train_acc: 0.5207, dev_loss: 0.9784, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000500, time: 0.1s
+2026-01-27 03:23:15,058 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,059 - root - Epoch 2: train_loss: 1.1614, train_acc: 0.4215, dev_loss: 1.0436, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000498, time: 0.1s
+2026-01-27 03:23:15,116 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,116 - root - Epoch 3: train_loss: 0.9580, train_acc: 0.5372, dev_loss: 1.0601, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000496, time: 0.1s
+2026-01-27 03:23:15,173 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,173 - root - Epoch 4: train_loss: 1.0890, train_acc: 0.5207, dev_loss: 1.0615, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000492, time: 0.1s
+2026-01-27 03:23:15,232 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,232 - root - Epoch 5: train_loss: 1.0265, train_acc: 0.5041, dev_loss: 1.0512, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000488, time: 0.1s
+2026-01-27 03:23:15,289 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,289 - root - Epoch 6: train_loss: 0.9632, train_acc: 0.5124, dev_loss: 1.0605, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000482, time: 0.1s
+2026-01-27 03:23:15,346 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,346 - root - Epoch 7: train_loss: 1.0718, train_acc: 0.4628, dev_loss: 1.0237, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000476, time: 0.1s
+2026-01-27 03:23:15,404 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,404 - root - Epoch 8: train_loss: 0.8972, train_acc: 0.5620, dev_loss: 1.0440, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000469, time: 0.1s
+2026-01-27 03:23:15,462 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,462 - root - Epoch 9: train_loss: 0.9442, train_acc: 0.5537, dev_loss: 1.0512, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000461, time: 0.1s
+2026-01-27 03:23:15,519 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,520 - root - Epoch 10: train_loss: 1.0755, train_acc: 0.4380, dev_loss: 1.0324, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000452, time: 0.1s
+2026-01-27 03:23:15,578 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,578 - root - Epoch 11: train_loss: 0.9656, train_acc: 0.5455, dev_loss: 1.0032, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000443, time: 0.1s
+2026-01-27 03:23:15,636 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,636 - root - Epoch 12: train_loss: 0.9373, train_acc: 0.5289, dev_loss: 1.0221, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000432, time: 0.1s
+2026-01-27 03:23:15,694 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,694 - root - Epoch 13: train_loss: 0.9679, train_acc: 0.5207, dev_loss: 0.9741, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000421, time: 0.1s
+2026-01-27 03:23:15,751 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,751 - root - Epoch 14: train_loss: 0.9842, train_acc: 0.4793, dev_loss: 1.0096, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000409, time: 0.1s
+2026-01-27 03:23:15,808 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,808 - root - Epoch 15: train_loss: 0.9580, train_acc: 0.5041, dev_loss: 1.0210, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000397, time: 0.1s
+2026-01-27 03:23:15,865 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,865 - root - Epoch 16: train_loss: 0.9628, train_acc: 0.5124, dev_loss: 1.0158, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000384, time: 0.1s
+2026-01-27 03:23:15,923 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,923 - root - Epoch 17: train_loss: 0.9881, train_acc: 0.5289, dev_loss: 1.0016, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000370, time: 0.1s
+2026-01-27 03:23:15,980 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:15,980 - root - Epoch 18: train_loss: 0.9646, train_acc: 0.5372, dev_loss: 0.9768, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000356, time: 0.1s
+2026-01-27 03:23:16,041 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:16,041 - root - Epoch 19: train_loss: 1.0582, train_acc: 0.4628, dev_loss: 0.9571, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000342, time: 0.1s
+2026-01-27 03:23:16,099 - root - 混淆矩阵:
+[[11  1]
+ [15  4]]
+2026-01-27 03:23:16,099 - root - Epoch 20: train_loss: 1.1161, train_acc: 0.4463, dev_loss: 0.9448, dev_acc: 0.4839, f1_weighted: 0.4284, lr: 0.000327, time: 0.1s
+2026-01-27 03:23:16,156 - root - 混淆矩阵:
+[[12  0]
+ [17  2]]
+2026-01-27 03:23:16,157 - root - Epoch 21: train_loss: 1.0914, train_acc: 0.4628, dev_loss: 0.9394, dev_acc: 0.4516, f1_weighted: 0.3433, lr: 0.000312, time: 0.1s
+2026-01-27 03:23:16,213 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:16,213 - root - Epoch 22: train_loss: 1.0145, train_acc: 0.4793, dev_loss: 0.9730, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000297, time: 0.1s
+2026-01-27 03:23:16,270 - root - 混淆矩阵:
+[[11  1]
+ [16  3]]
+2026-01-27 03:23:16,270 - root - Epoch 23: train_loss: 0.9219, train_acc: 0.5537, dev_loss: 0.9504, dev_acc: 0.4516, f1_weighted: 0.3783, lr: 0.000281, time: 0.1s
+2026-01-27 03:23:16,329 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:16,329 - root - Epoch 24: train_loss: 0.9398, train_acc: 0.5455, dev_loss: 0.9787, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000266, time: 0.1s
+2026-01-27 03:23:16,386 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:16,386 - root - Epoch 25: train_loss: 1.0200, train_acc: 0.4959, dev_loss: 1.0116, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000250, time: 0.1s
+2026-01-27 03:23:16,442 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:16,442 - root - Epoch 26: train_loss: 1.0168, train_acc: 0.4959, dev_loss: 0.9939, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000234, time: 0.1s
+2026-01-27 03:23:16,500 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:16,500 - root - Epoch 27: train_loss: 0.9866, train_acc: 0.4793, dev_loss: 0.9953, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000219, time: 0.1s
+2026-01-27 03:23:16,558 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:16,558 - root - Epoch 28: train_loss: 0.9831, train_acc: 0.5124, dev_loss: 1.0045, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000203, time: 0.1s
+2026-01-27 03:23:16,615 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:16,615 - root - Epoch 29: train_loss: 0.9607, train_acc: 0.5041, dev_loss: 0.9733, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000188, time: 0.1s
+2026-01-27 03:23:16,673 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:16,673 - root - Epoch 30: train_loss: 0.9883, train_acc: 0.5041, dev_loss: 0.9766, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000173, time: 0.1s
+2026-01-27 03:23:16,729 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:16,729 - root - Epoch 31: train_loss: 0.9857, train_acc: 0.4876, dev_loss: 0.9941, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000158, time: 0.1s
+2026-01-27 03:23:16,786 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:16,786 - root - Epoch 32: train_loss: 1.0045, train_acc: 0.4959, dev_loss: 1.0089, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000144, time: 0.1s
+2026-01-27 03:23:16,844 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:16,844 - root - Epoch 33: train_loss: 0.9110, train_acc: 0.5372, dev_loss: 0.9730, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000130, time: 0.1s
+2026-01-27 03:23:16,901 - root - 混淆矩阵:
+[[12  0]
+ [18  1]]
+2026-01-27 03:23:16,901 - root - Epoch 34: train_loss: 1.0609, train_acc: 0.4711, dev_loss: 0.9520, dev_acc: 0.4194, f1_weighted: 0.2825, lr: 0.000116, time: 0.1s
+2026-01-27 03:23:16,957 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:16,957 - root - Epoch 35: train_loss: 0.9703, train_acc: 0.5455, dev_loss: 0.9702, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000103, time: 0.1s
+2026-01-27 03:23:17,014 - root - 混淆矩阵:
+[[11  1]
+ [15  4]]
+2026-01-27 03:23:17,014 - root - Epoch 36: train_loss: 1.0248, train_acc: 0.4876, dev_loss: 0.9472, dev_acc: 0.4839, f1_weighted: 0.4284, lr: 0.000091, time: 0.1s
+2026-01-27 03:23:17,072 - root - 混淆矩阵:
+[[12  0]
+ [18  1]]
+2026-01-27 03:23:17,072 - root - Epoch 37: train_loss: 0.9201, train_acc: 0.5289, dev_loss: 0.9781, dev_acc: 0.4194, f1_weighted: 0.2825, lr: 0.000079, time: 0.1s
+2026-01-27 03:23:17,130 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:17,130 - root - Epoch 38: train_loss: 0.9132, train_acc: 0.5455, dev_loss: 0.9748, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000068, time: 0.1s
+2026-01-27 03:23:17,187 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:17,187 - root - Epoch 39: train_loss: 1.0398, train_acc: 0.4793, dev_loss: 0.9756, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000057, time: 0.1s
+2026-01-27 03:23:17,244 - root - 混淆矩阵:
+[[10  2]
+ [13  6]]
+2026-01-27 03:23:17,244 - root - Epoch 40: train_loss: 0.9799, train_acc: 0.4628, dev_loss: 0.9328, dev_acc: 0.5161, f1_weighted: 0.4936, lr: 0.000048, time: 0.1s
+2026-01-27 03:23:17,301 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:17,301 - root - Epoch 41: train_loss: 1.0054, train_acc: 0.4793, dev_loss: 0.9853, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000039, time: 0.1s
+2026-01-27 03:23:17,358 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:17,359 - root - Epoch 42: train_loss: 0.9961, train_acc: 0.4132, dev_loss: 0.9948, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000031, time: 0.1s
+2026-01-27 03:23:17,416 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:17,416 - root - Epoch 43: train_loss: 0.9904, train_acc: 0.5372, dev_loss: 0.9866, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000024, time: 0.1s
+2026-01-27 03:23:17,472 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:17,472 - root - Epoch 44: train_loss: 1.0184, train_acc: 0.4298, dev_loss: 0.9953, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000018, time: 0.1s
+2026-01-27 03:23:17,530 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:17,530 - root - Epoch 45: train_loss: 0.9686, train_acc: 0.5124, dev_loss: 0.9808, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000012, time: 0.1s
+2026-01-27 03:23:17,587 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:17,587 - root - Epoch 46: train_loss: 0.8759, train_acc: 0.5289, dev_loss: 1.0066, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000008, time: 0.1s
+2026-01-27 03:23:17,645 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:17,645 - root - Epoch 47: train_loss: 0.9059, train_acc: 0.4959, dev_loss: 1.0148, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000005, time: 0.1s
+2026-01-27 03:23:17,702 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:17,703 - root - Epoch 48: train_loss: 0.9510, train_acc: 0.4876, dev_loss: 1.0120, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000002, time: 0.1s
+2026-01-27 03:23:17,759 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:17,759 - root - Epoch 49: train_loss: 0.9317, train_acc: 0.4628, dev_loss: 0.9942, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000001, time: 0.1s
+2026-01-27 03:23:17,817 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:17,817 - root - Epoch 50: train_loss: 0.9259, train_acc: 0.5207, dev_loss: 1.0023, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000500, time: 0.1s
+2026-01-27 03:23:17,873 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:17,873 - root - Epoch 51: train_loss: 0.9675, train_acc: 0.5124, dev_loss: 0.9972, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000500, time: 0.1s
+2026-01-27 03:23:17,932 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:17,932 - root - Epoch 52: train_loss: 1.0230, train_acc: 0.3884, dev_loss: 0.9883, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000500, time: 0.1s
+2026-01-27 03:23:17,989 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:17,989 - root - Epoch 53: train_loss: 0.9215, train_acc: 0.4876, dev_loss: 0.9599, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000499, time: 0.1s
+2026-01-27 03:23:18,046 - root - 混淆矩阵:
+[[12  0]
+ [18  1]]
+2026-01-27 03:23:18,046 - root - Epoch 54: train_loss: 0.9509, train_acc: 0.5124, dev_loss: 0.9430, dev_acc: 0.4194, f1_weighted: 0.2825, lr: 0.000498, time: 0.1s
+2026-01-27 03:23:18,103 - root - 混淆矩阵:
+[[12  0]
+ [18  1]]
+2026-01-27 03:23:18,103 - root - Epoch 55: train_loss: 0.8589, train_acc: 0.5455, dev_loss: 0.9428, dev_acc: 0.4194, f1_weighted: 0.2825, lr: 0.000497, time: 0.1s
+2026-01-27 03:23:18,161 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:18,161 - root - Epoch 56: train_loss: 0.9413, train_acc: 0.5289, dev_loss: 0.9526, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000496, time: 0.1s
+2026-01-27 03:23:18,219 - root - 混淆矩阵:
+[[ 9  3]
+ [13  6]]
+2026-01-27 03:23:18,219 - root - Epoch 57: train_loss: 0.9402, train_acc: 0.4959, dev_loss: 0.9095, dev_acc: 0.4839, f1_weighted: 0.4676, lr: 0.000494, time: 0.1s
+2026-01-27 03:23:18,276 - root - 混淆矩阵:
+[[ 9  3]
+ [12  7]]
+2026-01-27 03:23:18,276 - root - Epoch 58: train_loss: 0.9317, train_acc: 0.5372, dev_loss: 0.9077, dev_acc: 0.5161, f1_weighted: 0.5070, lr: 0.000492, time: 0.1s
+2026-01-27 03:23:18,333 - root - 混淆矩阵:
+[[10  2]
+ [13  6]]
+2026-01-27 03:23:18,334 - root - Epoch 59: train_loss: 0.9062, train_acc: 0.5207, dev_loss: 0.9100, dev_acc: 0.5161, f1_weighted: 0.4936, lr: 0.000490, time: 0.1s
+2026-01-27 03:23:18,391 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:18,391 - root - Epoch 60: train_loss: 0.9942, train_acc: 0.5041, dev_loss: 0.9395, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000488, time: 0.1s
+2026-01-27 03:23:18,448 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:18,448 - root - Epoch 61: train_loss: 0.9128, train_acc: 0.5289, dev_loss: 0.9440, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000485, time: 0.1s
+2026-01-27 03:23:18,506 - root - 混淆矩阵:
+[[11  1]
+ [16  3]]
+2026-01-27 03:23:18,506 - root - Epoch 62: train_loss: 0.9019, train_acc: 0.5537, dev_loss: 0.9268, dev_acc: 0.4516, f1_weighted: 0.3783, lr: 0.000482, time: 0.1s
+2026-01-27 03:23:18,563 - root - 混淆矩阵:
+[[11  1]
+ [16  3]]
+2026-01-27 03:23:18,563 - root - Epoch 63: train_loss: 0.9743, train_acc: 0.4545, dev_loss: 0.9401, dev_acc: 0.4516, f1_weighted: 0.3783, lr: 0.000479, time: 0.1s
+2026-01-27 03:23:18,620 - root - 混淆矩阵:
+[[12  0]
+ [18  1]]
+2026-01-27 03:23:18,620 - root - Epoch 64: train_loss: 0.9761, train_acc: 0.4711, dev_loss: 0.9489, dev_acc: 0.4194, f1_weighted: 0.2825, lr: 0.000476, time: 0.1s
+2026-01-27 03:23:18,677 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:18,678 - root - Epoch 65: train_loss: 1.0095, train_acc: 0.4298, dev_loss: 0.9728, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000473, time: 0.1s
+2026-01-27 03:23:18,734 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:18,734 - root - Epoch 66: train_loss: 0.9778, train_acc: 0.5124, dev_loss: 0.9569, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000469, time: 0.1s
+2026-01-27 03:23:18,793 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:18,793 - root - Epoch 67: train_loss: 0.9527, train_acc: 0.4380, dev_loss: 0.9776, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000465, time: 0.1s
+2026-01-27 03:23:18,850 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:18,850 - root - Epoch 68: train_loss: 1.0346, train_acc: 0.4463, dev_loss: 0.9819, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000461, time: 0.1s
+2026-01-27 03:23:18,907 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:18,907 - root - Epoch 69: train_loss: 0.9101, train_acc: 0.5289, dev_loss: 0.9736, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000457, time: 0.1s
+2026-01-27 03:23:18,964 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:18,964 - root - Epoch 70: train_loss: 0.8584, train_acc: 0.5207, dev_loss: 0.9427, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000452, time: 0.1s
+2026-01-27 03:23:19,020 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:19,020 - root - Epoch 71: train_loss: 0.8934, train_acc: 0.5289, dev_loss: 0.9401, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000448, time: 0.1s
+2026-01-27 03:23:19,077 - root - 混淆矩阵:
+[[ 6  6]
+ [10  9]]
+2026-01-27 03:23:19,077 - root - Epoch 72: train_loss: 1.0138, train_acc: 0.5372, dev_loss: 0.9113, dev_acc: 0.4839, f1_weighted: 0.4904, lr: 0.000443, time: 0.1s
+2026-01-27 03:23:19,135 - root - 混淆矩阵:
+[[12  0]
+ [18  1]]
+2026-01-27 03:23:19,135 - root - Epoch 73: train_loss: 0.8490, train_acc: 0.5537, dev_loss: 0.9244, dev_acc: 0.4194, f1_weighted: 0.2825, lr: 0.000438, time: 0.1s
+2026-01-27 03:23:19,191 - root - 混淆矩阵:
+[[10  2]
+ [14  5]]
+2026-01-27 03:23:19,192 - root - Epoch 74: train_loss: 0.8823, train_acc: 0.4876, dev_loss: 0.9153, dev_acc: 0.4839, f1_weighted: 0.4508, lr: 0.000432, time: 0.1s
+2026-01-27 03:23:19,248 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:19,249 - root - Epoch 75: train_loss: 0.9065, train_acc: 0.4876, dev_loss: 0.9160, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000427, time: 0.1s
+2026-01-27 03:23:19,305 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:19,306 - root - Epoch 76: train_loss: 0.9163, train_acc: 0.4793, dev_loss: 0.9333, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000421, time: 0.1s
+2026-01-27 03:23:19,362 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:19,362 - root - Epoch 77: train_loss: 0.9217, train_acc: 0.5124, dev_loss: 0.9276, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000415, time: 0.1s
+2026-01-27 03:23:19,419 - root - 混淆矩阵:
+[[ 3  9]
+ [ 6 13]]
+2026-01-27 03:23:19,419 - root - Epoch 78: train_loss: 0.8680, train_acc: 0.5124, dev_loss: 0.8975, dev_acc: 0.5161, f1_weighted: 0.4993, lr: 0.000409, time: 0.1s
+2026-01-27 03:23:19,475 - root - 混淆矩阵:
+[[ 3  9]
+ [ 6 13]]
+2026-01-27 03:23:19,475 - root - Epoch 79: train_loss: 0.9330, train_acc: 0.4876, dev_loss: 0.8910, dev_acc: 0.5161, f1_weighted: 0.4993, lr: 0.000403, time: 0.1s
+2026-01-27 03:23:19,533 - root - 混淆矩阵:
+[[ 5  7]
+ [11  8]]
+2026-01-27 03:23:19,533 - root - Epoch 80: train_loss: 0.8178, train_acc: 0.6364, dev_loss: 0.9029, dev_acc: 0.4194, f1_weighted: 0.4267, lr: 0.000397, time: 0.1s
+2026-01-27 03:23:19,590 - root - 混淆矩阵:
+[[ 2 10]
+ [ 7 12]]
+2026-01-27 03:23:19,590 - root - Epoch 81: train_loss: 0.8830, train_acc: 0.4959, dev_loss: 0.8911, dev_acc: 0.4516, f1_weighted: 0.4325, lr: 0.000391, time: 0.1s
+2026-01-27 03:23:19,648 - root - 混淆矩阵:
+[[ 5  7]
+ [ 9 10]]
+2026-01-27 03:23:19,648 - root - Epoch 82: train_loss: 0.8140, train_acc: 0.6033, dev_loss: 0.8897, dev_acc: 0.4839, f1_weighted: 0.4894, lr: 0.000384, time: 0.1s
+2026-01-27 03:23:19,705 - root - 混淆矩阵:
+[[11  1]
+ [16  3]]
+2026-01-27 03:23:19,705 - root - Epoch 83: train_loss: 0.8990, train_acc: 0.5207, dev_loss: 0.9217, dev_acc: 0.4516, f1_weighted: 0.3783, lr: 0.000377, time: 0.1s
+2026-01-27 03:23:19,762 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:19,762 - root - Epoch 84: train_loss: 0.9126, train_acc: 0.5207, dev_loss: 0.9272, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000370, time: 0.1s
+2026-01-27 03:23:19,819 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:19,819 - root - Epoch 85: train_loss: 0.8805, train_acc: 0.4463, dev_loss: 0.9379, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000364, time: 0.1s
+2026-01-27 03:23:19,876 - root - 混淆矩阵:
+[[ 9  3]
+ [13  6]]
+2026-01-27 03:23:19,876 - root - Epoch 86: train_loss: 0.8925, train_acc: 0.5124, dev_loss: 0.8920, dev_acc: 0.4839, f1_weighted: 0.4676, lr: 0.000356, time: 0.1s
+2026-01-27 03:23:19,933 - root - 混淆矩阵:
+[[ 9  3]
+ [13  6]]
+2026-01-27 03:23:19,933 - root - Epoch 87: train_loss: 0.8357, train_acc: 0.5620, dev_loss: 0.8937, dev_acc: 0.4839, f1_weighted: 0.4676, lr: 0.000349, time: 0.1s
+2026-01-27 03:23:19,990 - root - 混淆矩阵:
+[[ 9  3]
+ [13  6]]
+2026-01-27 03:23:19,990 - root - Epoch 88: train_loss: 0.8601, train_acc: 0.5537, dev_loss: 0.8735, dev_acc: 0.4839, f1_weighted: 0.4676, lr: 0.000342, time: 0.1s
+2026-01-27 03:23:20,047 - root - 混淆矩阵:
+[[ 5  7]
+ [10  9]]
+2026-01-27 03:23:20,047 - root - Epoch 89: train_loss: 0.8283, train_acc: 0.5702, dev_loss: 0.8745, dev_acc: 0.4516, f1_weighted: 0.4586, lr: 0.000335, time: 0.1s
+2026-01-27 03:23:20,106 - root - 混淆矩阵:
+[[ 0 12]
+ [ 1 18]]
+2026-01-27 03:23:20,106 - root - Epoch 90: train_loss: 0.8640, train_acc: 0.5124, dev_loss: 0.8791, dev_acc: 0.5806, f1_weighted: 0.4503, lr: 0.000327, time: 0.1s
+2026-01-27 03:23:20,164 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:20,164 - root - Epoch 91: train_loss: 0.8598, train_acc: 0.5785, dev_loss: 0.8754, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000320, time: 0.1s
+2026-01-27 03:23:20,221 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:20,221 - root - Epoch 92: train_loss: 0.8860, train_acc: 0.5950, dev_loss: 0.8788, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000312, time: 0.1s
+2026-01-27 03:23:20,278 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:20,278 - root - Epoch 93: train_loss: 0.8591, train_acc: 0.5372, dev_loss: 0.8744, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000305, time: 0.1s
+2026-01-27 03:23:20,336 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:20,336 - root - Epoch 94: train_loss: 0.8731, train_acc: 0.5372, dev_loss: 0.8777, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000297, time: 0.1s
+2026-01-27 03:23:20,393 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:20,393 - root - Epoch 95: train_loss: 0.8559, train_acc: 0.5702, dev_loss: 0.8740, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000289, time: 0.1s
+2026-01-27 03:23:20,451 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:20,451 - root - Epoch 96: train_loss: 0.8546, train_acc: 0.5372, dev_loss: 0.8670, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000281, time: 0.1s
+2026-01-27 03:23:20,509 - root - 混淆矩阵:
+[[ 4  8]
+ [ 9 10]]
+2026-01-27 03:23:20,509 - root - Epoch 97: train_loss: 0.8936, train_acc: 0.5289, dev_loss: 0.8770, dev_acc: 0.4516, f1_weighted: 0.4552, lr: 0.000274, time: 0.1s
+2026-01-27 03:23:20,566 - root - 混淆矩阵:
+[[ 6  6]
+ [11  8]]
+2026-01-27 03:23:20,566 - root - Epoch 98: train_loss: 0.9386, train_acc: 0.4298, dev_loss: 0.8876, dev_acc: 0.4516, f1_weighted: 0.4573, lr: 0.000266, time: 0.1s
+2026-01-27 03:23:20,623 - root - 混淆矩阵:
+[[ 9  3]
+ [13  6]]
+2026-01-27 03:23:20,623 - root - Epoch 99: train_loss: 0.9014, train_acc: 0.5124, dev_loss: 0.8814, dev_acc: 0.4839, f1_weighted: 0.4676, lr: 0.000258, time: 0.1s
+2026-01-27 03:23:20,681 - root - 混淆矩阵:
+[[ 1 11]
+ [ 4 15]]
+2026-01-27 03:23:20,681 - root - Epoch 100: train_loss: 0.8428, train_acc: 0.5537, dev_loss: 0.8553, dev_acc: 0.5161, f1_weighted: 0.4541, lr: 0.000250, time: 0.1s
+2026-01-27 03:23:20,738 - root - 混淆矩阵:
+[[ 6  6]
+ [ 8 11]]
+2026-01-27 03:23:20,738 - root - Epoch 101: train_loss: 0.8626, train_acc: 0.5207, dev_loss: 0.8586, dev_acc: 0.5484, f1_weighted: 0.5532, lr: 0.000242, time: 0.1s
+2026-01-27 03:23:20,794 - root - 混淆矩阵:
+[[ 7  5]
+ [10  9]]
+2026-01-27 03:23:20,795 - root - Epoch 102: train_loss: 0.8278, train_acc: 0.5289, dev_loss: 0.8794, dev_acc: 0.5161, f1_weighted: 0.5212, lr: 0.000234, time: 0.1s
+2026-01-27 03:23:20,851 - root - 混淆矩阵:
+[[ 1 11]
+ [ 1 18]]
+2026-01-27 03:23:20,851 - root - Epoch 103: train_loss: 0.8126, train_acc: 0.5537, dev_loss: 0.8526, dev_acc: 0.6129, f1_weighted: 0.5150, lr: 0.000227, time: 0.1s
+2026-01-27 03:23:20,908 - root - 混淆矩阵:
+[[ 2 10]
+ [ 5 14]]
+2026-01-27 03:23:20,908 - root - Epoch 104: train_loss: 0.8428, train_acc: 0.5455, dev_loss: 0.8531, dev_acc: 0.5161, f1_weighted: 0.4806, lr: 0.000219, time: 0.1s
+2026-01-27 03:23:20,964 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:20,964 - root - Epoch 105: train_loss: 0.8555, train_acc: 0.5537, dev_loss: 0.8311, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000211, time: 0.1s
+2026-01-27 03:23:21,024 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:21,024 - root - Epoch 106: train_loss: 0.8194, train_acc: 0.6198, dev_loss: 0.8277, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000203, time: 0.1s
+2026-01-27 03:23:21,083 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:21,083 - root - Epoch 107: train_loss: 0.7711, train_acc: 0.5702, dev_loss: 0.8301, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000196, time: 0.1s
+2026-01-27 03:23:21,140 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:21,141 - root - Epoch 108: train_loss: 0.9277, train_acc: 0.4463, dev_loss: 0.8324, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000188, time: 0.1s
+2026-01-27 03:23:21,198 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:21,198 - root - Epoch 109: train_loss: 0.8651, train_acc: 0.5868, dev_loss: 0.8392, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000180, time: 0.1s
+2026-01-27 03:23:21,254 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:21,254 - root - Epoch 110: train_loss: 0.8134, train_acc: 0.5950, dev_loss: 0.8272, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000173, time: 0.1s
+2026-01-27 03:23:21,312 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:21,312 - root - Epoch 111: train_loss: 0.8323, train_acc: 0.5537, dev_loss: 0.8344, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000165, time: 0.1s
+2026-01-27 03:23:21,369 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:21,369 - root - Epoch 112: train_loss: 0.8512, train_acc: 0.5785, dev_loss: 0.8035, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000158, time: 0.1s
+2026-01-27 03:23:21,426 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:21,426 - root - Epoch 113: train_loss: 0.8224, train_acc: 0.5124, dev_loss: 0.8277, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000151, time: 0.1s
+2026-01-27 03:23:21,482 - root - 混淆矩阵:
+[[ 0 12]
+ [ 1 18]]
+2026-01-27 03:23:21,483 - root - Epoch 114: train_loss: 0.8876, train_acc: 0.5455, dev_loss: 0.8236, dev_acc: 0.5806, f1_weighted: 0.4503, lr: 0.000144, time: 0.1s
+2026-01-27 03:23:21,540 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:21,540 - root - Epoch 115: train_loss: 0.9402, train_acc: 0.4050, dev_loss: 0.8356, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000137, time: 0.1s
+2026-01-27 03:23:21,596 - root - 混淆矩阵:
+[[ 1 11]
+ [ 5 14]]
+2026-01-27 03:23:21,597 - root - Epoch 116: train_loss: 0.8140, train_acc: 0.5537, dev_loss: 0.8524, dev_acc: 0.4839, f1_weighted: 0.4330, lr: 0.000130, time: 0.1s
+2026-01-27 03:23:21,653 - root - 混淆矩阵:
+[[ 0 12]
+ [ 5 14]]
+2026-01-27 03:23:21,653 - root - Epoch 117: train_loss: 0.8600, train_acc: 0.5455, dev_loss: 0.8507, dev_acc: 0.4516, f1_weighted: 0.3814, lr: 0.000123, time: 0.1s
+2026-01-27 03:23:21,711 - root - 混淆矩阵:
+[[ 7  5]
+ [11  8]]
+2026-01-27 03:23:21,711 - root - Epoch 118: train_loss: 0.9233, train_acc: 0.4876, dev_loss: 0.8672, dev_acc: 0.4839, f1_weighted: 0.4871, lr: 0.000116, time: 0.1s
+2026-01-27 03:23:21,768 - root - 混淆矩阵:
+[[ 0 12]
+ [ 2 17]]
+2026-01-27 03:23:21,768 - root - Epoch 119: train_loss: 0.8564, train_acc: 0.4959, dev_loss: 0.8402, dev_acc: 0.5484, f1_weighted: 0.4341, lr: 0.000110, time: 0.1s
+2026-01-27 03:23:21,825 - root - 混淆矩阵:
+[[ 0 12]
+ [ 2 17]]
+2026-01-27 03:23:21,825 - root - Epoch 120: train_loss: 0.8560, train_acc: 0.5620, dev_loss: 0.8369, dev_acc: 0.5484, f1_weighted: 0.4341, lr: 0.000103, time: 0.1s
+2026-01-27 03:23:21,881 - root - 混淆矩阵:
+[[ 0 12]
+ [ 3 16]]
+2026-01-27 03:23:21,881 - root - Epoch 121: train_loss: 0.8394, train_acc: 0.4959, dev_loss: 0.8403, dev_acc: 0.5161, f1_weighted: 0.4173, lr: 0.000097, time: 0.1s
+2026-01-27 03:23:21,940 - root - 混淆矩阵:
+[[ 4  8]
+ [11  8]]
+2026-01-27 03:23:21,940 - root - Epoch 122: train_loss: 0.8118, train_acc: 0.5537, dev_loss: 0.8537, dev_acc: 0.3871, f1_weighted: 0.3949, lr: 0.000091, time: 0.1s
+2026-01-27 03:23:21,996 - root - 混淆矩阵:
+[[ 0 12]
+ [ 1 18]]
+2026-01-27 03:23:21,996 - root - Epoch 123: train_loss: 0.8229, train_acc: 0.5785, dev_loss: 0.8430, dev_acc: 0.5806, f1_weighted: 0.4503, lr: 0.000085, time: 0.1s
+2026-01-27 03:23:22,054 - root - 混淆矩阵:
+[[ 3  9]
+ [ 5 14]]
+2026-01-27 03:23:22,055 - root - Epoch 124: train_loss: 0.8220, train_acc: 0.5537, dev_loss: 0.8524, dev_acc: 0.5484, f1_weighted: 0.5247, lr: 0.000079, time: 0.1s
+2026-01-27 03:23:22,112 - root - 混淆矩阵:
+[[ 5  7]
+ [ 8 11]]
+2026-01-27 03:23:22,112 - root - Epoch 125: train_loss: 0.8025, train_acc: 0.5289, dev_loss: 0.8534, dev_acc: 0.5161, f1_weighted: 0.5193, lr: 0.000073, time: 0.1s
+2026-01-27 03:23:22,170 - root - 混淆矩阵:
+[[ 0 12]
+ [ 1 18]]
+2026-01-27 03:23:22,170 - root - Epoch 126: train_loss: 0.8970, train_acc: 0.5207, dev_loss: 0.8329, dev_acc: 0.5806, f1_weighted: 0.4503, lr: 0.000068, time: 0.1s
+2026-01-27 03:23:22,226 - root - 混淆矩阵:
+[[ 0 12]
+ [ 2 17]]
+2026-01-27 03:23:22,226 - root - Epoch 127: train_loss: 0.8502, train_acc: 0.5041, dev_loss: 0.8393, dev_acc: 0.5484, f1_weighted: 0.4341, lr: 0.000063, time: 0.1s
+2026-01-27 03:23:22,283 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:22,283 - root - Epoch 128: train_loss: 0.9273, train_acc: 0.4628, dev_loss: 0.8220, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000057, time: 0.1s
+2026-01-27 03:23:22,340 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:22,340 - root - Epoch 129: train_loss: 0.8733, train_acc: 0.5041, dev_loss: 0.8414, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000053, time: 0.1s
+2026-01-27 03:23:22,396 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:22,396 - root - Epoch 130: train_loss: 0.7704, train_acc: 0.5620, dev_loss: 0.8373, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000048, time: 0.1s
+2026-01-27 03:23:22,455 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:22,455 - root - Epoch 131: train_loss: 0.8054, train_acc: 0.6116, dev_loss: 0.8380, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000043, time: 0.1s
+2026-01-27 03:23:22,514 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:22,514 - root - Epoch 132: train_loss: 0.7898, train_acc: 0.5702, dev_loss: 0.8381, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000039, time: 0.1s
+2026-01-27 03:23:22,571 - root - 混淆矩阵:
+[[ 0 12]
+ [ 3 16]]
+2026-01-27 03:23:22,571 - root - Epoch 133: train_loss: 0.8005, train_acc: 0.6033, dev_loss: 0.8490, dev_acc: 0.5161, f1_weighted: 0.4173, lr: 0.000035, time: 0.1s
+2026-01-27 03:23:22,629 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:22,630 - root - Epoch 134: train_loss: 0.8794, train_acc: 0.4380, dev_loss: 0.8554, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000031, time: 0.1s
+2026-01-27 03:23:22,687 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:22,687 - root - Epoch 135: train_loss: 0.8623, train_acc: 0.4876, dev_loss: 0.8430, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000027, time: 0.1s
+2026-01-27 03:23:22,743 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:22,743 - root - Epoch 136: train_loss: 0.8453, train_acc: 0.5455, dev_loss: 0.8317, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000024, time: 0.1s
+2026-01-27 03:23:22,800 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:22,800 - root - Epoch 137: train_loss: 0.8622, train_acc: 0.4876, dev_loss: 0.8483, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000021, time: 0.1s
+2026-01-27 03:23:22,858 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:22,858 - root - Epoch 138: train_loss: 0.8088, train_acc: 0.5537, dev_loss: 0.8366, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000018, time: 0.1s
+2026-01-27 03:23:22,915 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:22,915 - root - Epoch 139: train_loss: 0.8769, train_acc: 0.4711, dev_loss: 0.8272, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000015, time: 0.1s
+2026-01-27 03:23:22,973 - root - 混淆矩阵:
+[[ 0 12]
+ [ 4 15]]
+2026-01-27 03:23:22,973 - root - Epoch 140: train_loss: 0.8965, train_acc: 0.4463, dev_loss: 0.8453, dev_acc: 0.4839, f1_weighted: 0.3997, lr: 0.000012, time: 0.1s
+2026-01-27 03:23:23,030 - root - 混淆矩阵:
+[[ 0 12]
+ [ 2 17]]
+2026-01-27 03:23:23,030 - root - Epoch 141: train_loss: 0.8336, train_acc: 0.5537, dev_loss: 0.8509, dev_acc: 0.5484, f1_weighted: 0.4341, lr: 0.000010, time: 0.1s
+2026-01-27 03:23:23,086 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:23,086 - root - Epoch 142: train_loss: 0.8655, train_acc: 0.5041, dev_loss: 0.8475, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000008, time: 0.1s
+2026-01-27 03:23:23,143 - root - 混淆矩阵:
+[[ 0 12]
+ [ 2 17]]
+2026-01-27 03:23:23,143 - root - Epoch 143: train_loss: 0.8178, train_acc: 0.6116, dev_loss: 0.8537, dev_acc: 0.5484, f1_weighted: 0.4341, lr: 0.000006, time: 0.1s
+2026-01-27 03:23:23,200 - root - 混淆矩阵:
+[[ 2 10]
+ [ 6 13]]
+2026-01-27 03:23:23,200 - root - Epoch 144: train_loss: 0.8627, train_acc: 0.5455, dev_loss: 0.8543, dev_acc: 0.4839, f1_weighted: 0.4568, lr: 0.000005, time: 0.1s
+2026-01-27 03:23:23,257 - root - 混淆矩阵:
+[[ 0 12]
+ [ 3 16]]
+2026-01-27 03:23:23,257 - root - Epoch 145: train_loss: 0.8034, train_acc: 0.4793, dev_loss: 0.8473, dev_acc: 0.5161, f1_weighted: 0.4173, lr: 0.000003, time: 0.1s
+2026-01-27 03:23:23,315 - root - 混淆矩阵:
+[[ 0 12]
+ [ 5 14]]
+2026-01-27 03:23:23,315 - root - Epoch 146: train_loss: 0.8514, train_acc: 0.5289, dev_loss: 0.8493, dev_acc: 0.4516, f1_weighted: 0.3814, lr: 0.000002, time: 0.1s
+2026-01-27 03:23:23,373 - root - 混淆矩阵:
+[[ 2 10]
+ [ 5 14]]
+2026-01-27 03:23:23,373 - root - Epoch 147: train_loss: 0.9772, train_acc: 0.4711, dev_loss: 0.8587, dev_acc: 0.5161, f1_weighted: 0.4806, lr: 0.000001, time: 0.1s
+2026-01-27 03:23:23,430 - root - 混淆矩阵:
+[[ 6  6]
+ [ 9 10]]
+2026-01-27 03:23:23,431 - root - Epoch 148: train_loss: 0.7765, train_acc: 0.6033, dev_loss: 0.8565, dev_acc: 0.5161, f1_weighted: 0.5223, lr: 0.000001, time: 0.1s
+2026-01-27 03:23:23,488 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:23,488 - root - Epoch 149: train_loss: 0.8090, train_acc: 0.6198, dev_loss: 0.8521, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000000, time: 0.1s
+2026-01-27 03:23:23,545 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:23,545 - root - Epoch 150: train_loss: 0.8645, train_acc: 0.5289, dev_loss: 0.8373, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000500, time: 0.1s
+2026-01-27 03:23:23,602 - root - 混淆矩阵:
+[[ 0 12]
+ [ 1 18]]
+2026-01-27 03:23:23,603 - root - Epoch 151: train_loss: 0.8804, train_acc: 0.5702, dev_loss: 0.8492, dev_acc: 0.5806, f1_weighted: 0.4503, lr: 0.000500, time: 0.1s
+2026-01-27 03:23:23,660 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:23,660 - root - Epoch 152: train_loss: 0.8766, train_acc: 0.4711, dev_loss: 0.8421, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000500, time: 0.1s
+2026-01-27 03:23:23,716 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:23,716 - root - Epoch 153: train_loss: 0.7338, train_acc: 0.6446, dev_loss: 0.8427, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000500, time: 0.1s
+2026-01-27 03:23:23,773 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:23,773 - root - Epoch 154: train_loss: 0.8451, train_acc: 0.5124, dev_loss: 0.8224, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000500, time: 0.1s
+2026-01-27 03:23:23,832 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:23,832 - root - Epoch 155: train_loss: 0.8373, train_acc: 0.5372, dev_loss: 0.7761, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000499, time: 0.1s
+2026-01-27 03:23:23,891 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:23,891 - root - Epoch 156: train_loss: 0.7788, train_acc: 0.5868, dev_loss: 0.8042, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000499, time: 0.1s
+2026-01-27 03:23:23,949 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:23,949 - root - Epoch 157: train_loss: 0.8111, train_acc: 0.5868, dev_loss: 0.8088, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000498, time: 0.1s
+2026-01-27 03:23:24,006 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:24,006 - root - Epoch 158: train_loss: 0.8781, train_acc: 0.5289, dev_loss: 0.7672, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000498, time: 0.1s
+2026-01-27 03:23:24,063 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:24,064 - root - Epoch 159: train_loss: 0.8258, train_acc: 0.5124, dev_loss: 0.7807, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000498, time: 0.1s
+2026-01-27 03:23:24,120 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:24,120 - root - Epoch 160: train_loss: 0.7789, train_acc: 0.5702, dev_loss: 0.7897, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000497, time: 0.1s
+2026-01-27 03:23:24,179 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:24,179 - root - Epoch 161: train_loss: 0.8110, train_acc: 0.5537, dev_loss: 0.7728, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000496, time: 0.1s
+2026-01-27 03:23:24,236 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:24,236 - root - Epoch 162: train_loss: 0.7866, train_acc: 0.5537, dev_loss: 0.7727, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000496, time: 0.1s
+2026-01-27 03:23:24,294 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:24,294 - root - Epoch 163: train_loss: 0.8095, train_acc: 0.5372, dev_loss: 0.7635, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000495, time: 0.1s
+2026-01-27 03:23:24,352 - root - 混淆矩阵:
+[[ 0 12]
+ [ 1 18]]
+2026-01-27 03:23:24,352 - root - Epoch 164: train_loss: 0.8256, train_acc: 0.5124, dev_loss: 0.7909, dev_acc: 0.5806, f1_weighted: 0.4503, lr: 0.000494, time: 0.1s
+2026-01-27 03:23:24,408 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:24,408 - root - Epoch 165: train_loss: 0.8179, train_acc: 0.5537, dev_loss: 0.7778, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000493, time: 0.1s
+2026-01-27 03:23:24,465 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:24,465 - root - Epoch 166: train_loss: 0.7807, train_acc: 0.5702, dev_loss: 0.7633, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000492, time: 0.1s
+2026-01-27 03:23:24,522 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:24,522 - root - Epoch 167: train_loss: 0.8160, train_acc: 0.5289, dev_loss: 0.7663, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000491, time: 0.1s
+2026-01-27 03:23:24,580 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:24,580 - root - Epoch 168: train_loss: 0.8352, train_acc: 0.5289, dev_loss: 0.7479, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000490, time: 0.1s
+2026-01-27 03:23:24,638 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:24,638 - root - Epoch 169: train_loss: 0.7366, train_acc: 0.6033, dev_loss: 0.7612, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000489, time: 0.1s
+2026-01-27 03:23:24,695 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:24,695 - root - Epoch 170: train_loss: 0.7728, train_acc: 0.5868, dev_loss: 0.7633, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000488, time: 0.1s
+2026-01-27 03:23:24,751 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:24,751 - root - Epoch 171: train_loss: 0.7994, train_acc: 0.5041, dev_loss: 0.7555, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000487, time: 0.1s
+2026-01-27 03:23:24,808 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:24,808 - root - Epoch 172: train_loss: 0.7465, train_acc: 0.5950, dev_loss: 0.7518, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000485, time: 0.1s
+2026-01-27 03:23:24,864 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:24,864 - root - Epoch 173: train_loss: 0.7928, train_acc: 0.5868, dev_loss: 0.7545, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000484, time: 0.1s
+2026-01-27 03:23:24,921 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:24,921 - root - Epoch 174: train_loss: 0.8291, train_acc: 0.4876, dev_loss: 0.7312, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000482, time: 0.1s
+2026-01-27 03:23:24,979 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:24,979 - root - Epoch 175: train_loss: 0.7728, train_acc: 0.6198, dev_loss: 0.7481, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000481, time: 0.1s
+2026-01-27 03:23:25,036 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:25,036 - root - Epoch 176: train_loss: 0.7421, train_acc: 0.6033, dev_loss: 0.7695, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000479, time: 0.1s
+2026-01-27 03:23:25,093 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:25,093 - root - Epoch 177: train_loss: 0.7999, train_acc: 0.5620, dev_loss: 0.7344, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000478, time: 0.1s
+2026-01-27 03:23:25,151 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:25,152 - root - Epoch 178: train_loss: 0.7770, train_acc: 0.5785, dev_loss: 0.7526, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000476, time: 0.1s
+2026-01-27 03:23:25,208 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:25,209 - root - Epoch 179: train_loss: 0.7659, train_acc: 0.5702, dev_loss: 0.7261, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000475, time: 0.1s
+2026-01-27 03:23:25,266 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:25,266 - root - Epoch 180: train_loss: 0.7564, train_acc: 0.6116, dev_loss: 0.7384, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000473, time: 0.1s
+2026-01-27 03:23:25,324 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:25,324 - root - Epoch 181: train_loss: 0.7315, train_acc: 0.6364, dev_loss: 0.7384, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000471, time: 0.1s
+2026-01-27 03:23:25,381 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:25,381 - root - Epoch 182: train_loss: 0.7204, train_acc: 0.6198, dev_loss: 0.7508, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000469, time: 0.1s
+2026-01-27 03:23:25,439 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:25,439 - root - Epoch 183: train_loss: 0.8757, train_acc: 0.4876, dev_loss: 0.7600, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000467, time: 0.1s
+2026-01-27 03:23:25,496 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:25,496 - root - Epoch 184: train_loss: 0.7497, train_acc: 0.5785, dev_loss: 0.7493, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000465, time: 0.1s
+2026-01-27 03:23:25,552 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:25,552 - root - Epoch 185: train_loss: 0.8809, train_acc: 0.4463, dev_loss: 0.7437, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000463, time: 0.1s
+2026-01-27 03:23:25,609 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:25,609 - root - Epoch 186: train_loss: 0.8218, train_acc: 0.5702, dev_loss: 0.7672, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000461, time: 0.1s
+2026-01-27 03:23:25,665 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:25,665 - root - Epoch 187: train_loss: 0.7564, train_acc: 0.5950, dev_loss: 0.7360, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000459, time: 0.1s
+2026-01-27 03:23:25,722 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:25,723 - root - Epoch 188: train_loss: 0.7546, train_acc: 0.5868, dev_loss: 0.7520, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000457, time: 0.1s
+2026-01-27 03:23:25,780 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:25,780 - root - Epoch 189: train_loss: 0.7607, train_acc: 0.6281, dev_loss: 0.7412, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000455, time: 0.1s
+2026-01-27 03:23:25,838 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:25,838 - root - Epoch 190: train_loss: 0.7837, train_acc: 0.5372, dev_loss: 0.7505, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000452, time: 0.1s
+2026-01-27 03:23:25,895 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:25,896 - root - Epoch 191: train_loss: 0.7438, train_acc: 0.5537, dev_loss: 0.7521, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000450, time: 0.1s
+2026-01-27 03:23:25,953 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:25,953 - root - Epoch 192: train_loss: 0.7358, train_acc: 0.6116, dev_loss: 0.7194, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000448, time: 0.1s
+2026-01-27 03:23:26,012 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,012 - root - Epoch 193: train_loss: 0.7210, train_acc: 0.6364, dev_loss: 0.7073, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000445, time: 0.1s
+2026-01-27 03:23:26,072 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,072 - root - Epoch 194: train_loss: 0.7572, train_acc: 0.5950, dev_loss: 0.7362, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000443, time: 0.1s
+2026-01-27 03:23:26,130 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,130 - root - Epoch 195: train_loss: 0.7276, train_acc: 0.6364, dev_loss: 0.7239, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000440, time: 0.1s
+2026-01-27 03:23:26,187 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,187 - root - Epoch 196: train_loss: 0.7158, train_acc: 0.6612, dev_loss: 0.7232, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000438, time: 0.1s
+2026-01-27 03:23:26,243 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,243 - root - Epoch 197: train_loss: 0.7894, train_acc: 0.5702, dev_loss: 0.7130, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000435, time: 0.1s
+2026-01-27 03:23:26,300 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,301 - root - Epoch 198: train_loss: 0.7390, train_acc: 0.5537, dev_loss: 0.7170, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000432, time: 0.1s
+2026-01-27 03:23:26,358 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,358 - root - Epoch 199: train_loss: 0.7544, train_acc: 0.5950, dev_loss: 0.7262, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000430, time: 0.1s
+2026-01-27 03:23:26,414 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,414 - root - Epoch 200: train_loss: 0.6778, train_acc: 0.6694, dev_loss: 0.7049, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000427, time: 0.1s
+2026-01-27 03:23:26,471 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,472 - root - Epoch 201: train_loss: 0.7518, train_acc: 0.5702, dev_loss: 0.7133, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000424, time: 0.1s
+2026-01-27 03:23:26,528 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,528 - root - Epoch 202: train_loss: 0.7534, train_acc: 0.6116, dev_loss: 0.7168, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000421, time: 0.1s
+2026-01-27 03:23:26,585 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,585 - root - Epoch 203: train_loss: 0.7504, train_acc: 0.5868, dev_loss: 0.7170, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000418, time: 0.1s
+2026-01-27 03:23:26,642 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,643 - root - Epoch 204: train_loss: 0.7338, train_acc: 0.5702, dev_loss: 0.7104, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000415, time: 0.1s
+2026-01-27 03:23:26,699 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,699 - root - Epoch 205: train_loss: 0.7930, train_acc: 0.5289, dev_loss: 0.7177, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000412, time: 0.1s
+2026-01-27 03:23:26,756 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,756 - root - Epoch 206: train_loss: 0.7172, train_acc: 0.6281, dev_loss: 0.7304, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000409, time: 0.1s
+2026-01-27 03:23:26,815 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,815 - root - Epoch 207: train_loss: 0.7467, train_acc: 0.6198, dev_loss: 0.7315, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000406, time: 0.1s
+2026-01-27 03:23:26,872 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,872 - root - Epoch 208: train_loss: 0.7322, train_acc: 0.5785, dev_loss: 0.7304, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000403, time: 0.1s
+2026-01-27 03:23:26,929 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,929 - root - Epoch 209: train_loss: 0.7296, train_acc: 0.5785, dev_loss: 0.7169, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000400, time: 0.1s
+2026-01-27 03:23:26,986 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:26,986 - root - Epoch 210: train_loss: 0.7034, train_acc: 0.6529, dev_loss: 0.7067, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000397, time: 0.1s
+2026-01-27 03:23:27,043 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:27,043 - root - Epoch 211: train_loss: 0.7297, train_acc: 0.6612, dev_loss: 0.6941, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000394, time: 0.1s
+2026-01-27 03:23:27,102 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:27,103 - root - Epoch 212: train_loss: 0.7300, train_acc: 0.5537, dev_loss: 0.7013, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000391, time: 0.1s
+2026-01-27 03:23:27,160 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:27,160 - root - Epoch 213: train_loss: 0.7303, train_acc: 0.6281, dev_loss: 0.6987, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000387, time: 0.1s
+2026-01-27 03:23:27,216 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:27,216 - root - Epoch 214: train_loss: 0.7734, train_acc: 0.5124, dev_loss: 0.6981, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000384, time: 0.1s
+2026-01-27 03:23:27,272 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:27,273 - root - Epoch 215: train_loss: 0.7847, train_acc: 0.4793, dev_loss: 0.6911, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000381, time: 0.1s
+2026-01-27 03:23:27,331 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:27,331 - root - Epoch 216: train_loss: 0.7754, train_acc: 0.5372, dev_loss: 0.6920, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000377, time: 0.1s
+2026-01-27 03:23:27,387 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:27,388 - root - Epoch 217: train_loss: 0.7655, train_acc: 0.5537, dev_loss: 0.6942, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000374, time: 0.1s
+2026-01-27 03:23:27,444 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:27,444 - root - Epoch 218: train_loss: 0.7879, train_acc: 0.5537, dev_loss: 0.7025, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000370, time: 0.1s
+2026-01-27 03:23:27,501 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:27,501 - root - Epoch 219: train_loss: 0.7352, train_acc: 0.5868, dev_loss: 0.7039, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000367, time: 0.1s
+2026-01-27 03:23:27,558 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:27,559 - root - Epoch 220: train_loss: 0.6752, train_acc: 0.6281, dev_loss: 0.7061, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000364, time: 0.1s
+2026-01-27 03:23:27,616 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:27,616 - root - Epoch 221: train_loss: 0.7263, train_acc: 0.5785, dev_loss: 0.7082, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000360, time: 0.1s
+2026-01-27 03:23:27,673 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:27,673 - root - Epoch 222: train_loss: 0.7428, train_acc: 0.5868, dev_loss: 0.7141, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000356, time: 0.1s
+2026-01-27 03:23:27,731 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:27,731 - root - Epoch 223: train_loss: 0.7388, train_acc: 0.5537, dev_loss: 0.7261, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000353, time: 0.1s
+2026-01-27 03:23:27,788 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:27,788 - root - Epoch 224: train_loss: 0.7460, train_acc: 0.5537, dev_loss: 0.7335, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000349, time: 0.1s
+2026-01-27 03:23:27,844 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:27,844 - root - Epoch 225: train_loss: 0.7144, train_acc: 0.6446, dev_loss: 0.7308, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000346, time: 0.1s
+2026-01-27 03:23:27,901 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:27,902 - root - Epoch 226: train_loss: 0.7162, train_acc: 0.6116, dev_loss: 0.7424, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000342, time: 0.1s
+2026-01-27 03:23:27,959 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:27,959 - root - Epoch 227: train_loss: 0.6760, train_acc: 0.6777, dev_loss: 0.7399, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000338, time: 0.1s
+2026-01-27 03:23:28,016 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,016 - root - Epoch 228: train_loss: 0.7350, train_acc: 0.6033, dev_loss: 0.7443, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000335, time: 0.1s
+2026-01-27 03:23:28,073 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,073 - root - Epoch 229: train_loss: 0.7451, train_acc: 0.6198, dev_loss: 0.7329, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000331, time: 0.1s
+2026-01-27 03:23:28,132 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,132 - root - Epoch 230: train_loss: 0.7713, train_acc: 0.5620, dev_loss: 0.7224, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000327, time: 0.1s
+2026-01-27 03:23:28,189 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,189 - root - Epoch 231: train_loss: 0.6938, train_acc: 0.6694, dev_loss: 0.7043, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000324, time: 0.1s
+2026-01-27 03:23:28,247 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,247 - root - Epoch 232: train_loss: 0.7129, train_acc: 0.6033, dev_loss: 0.7023, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000320, time: 0.1s
+2026-01-27 03:23:28,304 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,304 - root - Epoch 233: train_loss: 0.6999, train_acc: 0.6281, dev_loss: 0.7054, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000316, time: 0.1s
+2026-01-27 03:23:28,361 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,361 - root - Epoch 234: train_loss: 0.7323, train_acc: 0.5537, dev_loss: 0.7028, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000312, time: 0.1s
+2026-01-27 03:23:28,418 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,418 - root - Epoch 235: train_loss: 0.7560, train_acc: 0.5537, dev_loss: 0.6962, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000308, time: 0.1s
+2026-01-27 03:23:28,474 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,474 - root - Epoch 236: train_loss: 0.6772, train_acc: 0.6694, dev_loss: 0.7156, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000305, time: 0.1s
+2026-01-27 03:23:28,531 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,531 - root - Epoch 237: train_loss: 0.7163, train_acc: 0.5785, dev_loss: 0.6983, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000301, time: 0.1s
+2026-01-27 03:23:28,588 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,588 - root - Epoch 238: train_loss: 0.7123, train_acc: 0.6116, dev_loss: 0.7071, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000297, time: 0.1s
+2026-01-27 03:23:28,645 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,645 - root - Epoch 239: train_loss: 0.7259, train_acc: 0.6033, dev_loss: 0.7044, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000293, time: 0.1s
+2026-01-27 03:23:28,703 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,703 - root - Epoch 240: train_loss: 0.6498, train_acc: 0.6694, dev_loss: 0.6936, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000289, time: 0.1s
+2026-01-27 03:23:28,759 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,759 - root - Epoch 241: train_loss: 0.6956, train_acc: 0.6116, dev_loss: 0.6902, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000285, time: 0.1s
+2026-01-27 03:23:28,818 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,818 - root - Epoch 242: train_loss: 0.7203, train_acc: 0.6364, dev_loss: 0.7108, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000281, time: 0.1s
+2026-01-27 03:23:28,875 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,875 - root - Epoch 243: train_loss: 0.6483, train_acc: 0.7273, dev_loss: 0.7013, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000277, time: 0.1s
+2026-01-27 03:23:28,933 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,933 - root - Epoch 244: train_loss: 0.7322, train_acc: 0.5785, dev_loss: 0.7036, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000274, time: 0.1s
+2026-01-27 03:23:28,990 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:28,990 - root - Epoch 245: train_loss: 0.7319, train_acc: 0.5372, dev_loss: 0.6893, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000270, time: 0.1s
+2026-01-27 03:23:29,048 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:29,048 - root - Epoch 246: train_loss: 0.6704, train_acc: 0.6529, dev_loss: 0.6996, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000266, time: 0.1s
+2026-01-27 03:23:29,104 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:29,104 - root - Epoch 247: train_loss: 0.6894, train_acc: 0.6446, dev_loss: 0.7151, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000262, time: 0.1s
+2026-01-27 03:23:29,163 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:29,163 - root - Epoch 248: train_loss: 0.7194, train_acc: 0.5537, dev_loss: 0.7171, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000258, time: 0.1s
+2026-01-27 03:23:29,221 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:29,221 - root - Epoch 249: train_loss: 0.6784, train_acc: 0.6777, dev_loss: 0.7033, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000254, time: 0.1s
+2026-01-27 03:23:29,277 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:29,278 - root - Epoch 250: train_loss: 0.6669, train_acc: 0.6281, dev_loss: 0.7194, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000250, time: 0.1s
+2026-01-27 03:23:29,335 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:29,335 - root - Epoch 251: train_loss: 0.7528, train_acc: 0.6116, dev_loss: 0.7156, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000246, time: 0.1s
+2026-01-27 03:23:29,392 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:29,392 - root - Epoch 252: train_loss: 0.6867, train_acc: 0.6694, dev_loss: 0.6974, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000242, time: 0.1s
+2026-01-27 03:23:29,449 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:29,449 - root - Epoch 253: train_loss: 0.7108, train_acc: 0.6116, dev_loss: 0.7237, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000238, time: 0.1s
+2026-01-27 03:23:29,508 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:29,508 - root - Epoch 254: train_loss: 0.6455, train_acc: 0.6860, dev_loss: 0.7316, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000234, time: 0.1s
+2026-01-27 03:23:29,565 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:29,565 - root - Epoch 255: train_loss: 0.6713, train_acc: 0.6529, dev_loss: 0.7209, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000230, time: 0.1s
+2026-01-27 03:23:29,622 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:29,622 - root - Epoch 256: train_loss: 0.6810, train_acc: 0.6694, dev_loss: 0.7226, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000227, time: 0.1s
+2026-01-27 03:23:29,679 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:29,679 - root - Epoch 257: train_loss: 0.6661, train_acc: 0.5868, dev_loss: 0.7344, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000223, time: 0.1s
+2026-01-27 03:23:29,737 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:29,737 - root - Epoch 258: train_loss: 0.6973, train_acc: 0.6529, dev_loss: 0.7099, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000219, time: 0.1s
+2026-01-27 03:23:29,795 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:29,795 - root - Epoch 259: train_loss: 0.7162, train_acc: 0.6116, dev_loss: 0.6995, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000215, time: 0.1s
+2026-01-27 03:23:29,852 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:29,852 - root - Epoch 260: train_loss: 0.7272, train_acc: 0.5702, dev_loss: 0.7181, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000211, time: 0.1s
+2026-01-27 03:23:29,910 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:29,910 - root - Epoch 261: train_loss: 0.7047, train_acc: 0.6198, dev_loss: 0.6912, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000207, time: 0.1s
+2026-01-27 03:23:29,966 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:29,966 - root - Epoch 262: train_loss: 0.7041, train_acc: 0.5950, dev_loss: 0.6812, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000203, time: 0.1s
+2026-01-27 03:23:30,025 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,025 - root - Epoch 263: train_loss: 0.6458, train_acc: 0.7107, dev_loss: 0.6787, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000199, time: 0.1s
+2026-01-27 03:23:30,083 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,083 - root - Epoch 264: train_loss: 0.6845, train_acc: 0.6364, dev_loss: 0.6686, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000196, time: 0.1s
+2026-01-27 03:23:30,139 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,139 - root - Epoch 265: train_loss: 0.6542, train_acc: 0.6942, dev_loss: 0.6704, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000192, time: 0.1s
+2026-01-27 03:23:30,196 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,196 - root - Epoch 266: train_loss: 0.6974, train_acc: 0.5702, dev_loss: 0.6702, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000188, time: 0.1s
+2026-01-27 03:23:30,253 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,253 - root - Epoch 267: train_loss: 0.6850, train_acc: 0.6446, dev_loss: 0.6629, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000184, time: 0.1s
+2026-01-27 03:23:30,309 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,310 - root - Epoch 268: train_loss: 0.7240, train_acc: 0.5620, dev_loss: 0.7022, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000180, time: 0.1s
+2026-01-27 03:23:30,366 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,367 - root - Epoch 269: train_loss: 0.6727, train_acc: 0.7025, dev_loss: 0.6862, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000177, time: 0.1s
+2026-01-27 03:23:30,423 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,423 - root - Epoch 270: train_loss: 0.7076, train_acc: 0.6364, dev_loss: 0.6784, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000173, time: 0.1s
+2026-01-27 03:23:30,480 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,480 - root - Epoch 271: train_loss: 0.6616, train_acc: 0.6777, dev_loss: 0.6853, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000169, time: 0.1s
+2026-01-27 03:23:30,537 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,537 - root - Epoch 272: train_loss: 0.6656, train_acc: 0.6694, dev_loss: 0.6847, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000165, time: 0.1s
+2026-01-27 03:23:30,594 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,594 - root - Epoch 273: train_loss: 0.6825, train_acc: 0.6446, dev_loss: 0.6721, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000162, time: 0.1s
+2026-01-27 03:23:30,650 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,650 - root - Epoch 274: train_loss: 0.6848, train_acc: 0.6446, dev_loss: 0.6710, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000158, time: 0.1s
+2026-01-27 03:23:30,707 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,707 - root - Epoch 275: train_loss: 0.6702, train_acc: 0.6777, dev_loss: 0.6766, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000154, time: 0.1s
+2026-01-27 03:23:30,765 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,765 - root - Epoch 276: train_loss: 0.6975, train_acc: 0.5868, dev_loss: 0.6797, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000151, time: 0.1s
+2026-01-27 03:23:30,821 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,821 - root - Epoch 277: train_loss: 0.6302, train_acc: 0.7355, dev_loss: 0.6875, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000147, time: 0.1s
+2026-01-27 03:23:30,878 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,878 - root - Epoch 278: train_loss: 0.7402, train_acc: 0.5950, dev_loss: 0.7005, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000144, time: 0.1s
+2026-01-27 03:23:30,935 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,935 - root - Epoch 279: train_loss: 0.6543, train_acc: 0.6529, dev_loss: 0.6875, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000140, time: 0.1s
+2026-01-27 03:23:30,993 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:30,993 - root - Epoch 280: train_loss: 0.6791, train_acc: 0.5868, dev_loss: 0.6792, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000137, time: 0.1s
+2026-01-27 03:23:31,053 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:31,053 - root - Epoch 281: train_loss: 0.6763, train_acc: 0.6529, dev_loss: 0.6879, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000133, time: 0.1s
+2026-01-27 03:23:31,111 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:31,111 - root - Epoch 282: train_loss: 0.6803, train_acc: 0.6281, dev_loss: 0.6888, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000130, time: 0.1s
+2026-01-27 03:23:31,170 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:31,170 - root - Epoch 283: train_loss: 0.6469, train_acc: 0.7190, dev_loss: 0.6811, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000126, time: 0.1s
+2026-01-27 03:23:31,227 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:31,227 - root - Epoch 284: train_loss: 0.7107, train_acc: 0.5785, dev_loss: 0.7042, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000123, time: 0.1s
+2026-01-27 03:23:31,284 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:31,284 - root - Epoch 285: train_loss: 0.6518, train_acc: 0.6364, dev_loss: 0.6977, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000119, time: 0.1s
+2026-01-27 03:23:31,341 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:31,341 - root - Epoch 286: train_loss: 0.7096, train_acc: 0.6116, dev_loss: 0.6901, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000116, time: 0.1s
+2026-01-27 03:23:31,397 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:31,397 - root - Epoch 287: train_loss: 0.6520, train_acc: 0.6694, dev_loss: 0.6781, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000113, time: 0.1s
+2026-01-27 03:23:31,455 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:31,455 - root - Epoch 288: train_loss: 0.6171, train_acc: 0.7025, dev_loss: 0.6732, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000110, time: 0.1s
+2026-01-27 03:23:31,513 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:31,513 - root - Epoch 289: train_loss: 0.6746, train_acc: 0.6446, dev_loss: 0.6788, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000106, time: 0.1s
+2026-01-27 03:23:31,570 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:31,571 - root - Epoch 290: train_loss: 0.7225, train_acc: 0.6198, dev_loss: 0.6986, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000103, time: 0.1s
+2026-01-27 03:23:31,627 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:31,627 - root - Epoch 291: train_loss: 0.7000, train_acc: 0.6281, dev_loss: 0.6965, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000100, time: 0.1s
+2026-01-27 03:23:31,684 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:31,684 - root - Epoch 292: train_loss: 0.6514, train_acc: 0.6777, dev_loss: 0.6917, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000097, time: 0.1s
+2026-01-27 03:23:31,742 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:31,742 - root - Epoch 293: train_loss: 0.6802, train_acc: 0.6033, dev_loss: 0.6930, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000094, time: 0.1s
+2026-01-27 03:23:31,800 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:31,801 - root - Epoch 294: train_loss: 0.6376, train_acc: 0.6777, dev_loss: 0.6934, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000091, time: 0.1s
+2026-01-27 03:23:31,857 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:31,857 - root - Epoch 295: train_loss: 0.7005, train_acc: 0.5868, dev_loss: 0.7013, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000088, time: 0.1s
+2026-01-27 03:23:31,914 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:31,914 - root - Epoch 296: train_loss: 0.6759, train_acc: 0.6777, dev_loss: 0.6923, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000085, time: 0.1s
+2026-01-27 03:23:31,971 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:31,971 - root - Epoch 297: train_loss: 0.6770, train_acc: 0.6612, dev_loss: 0.6836, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000082, time: 0.1s
+2026-01-27 03:23:31,971 - root - Early Stopped. best_epoch: 267, best_dev_acc: 0.6129, best_f1: 0.4658
+2026-01-27 03:23:31,972 - root - Training finished. best_epoch: 267, best_dev_acc: 0.6129, best_f1: 0.4658
+2026-01-27 03:23:31,983 - root - 混淆矩阵:
+[[ 0 16]
+ [ 0 23]]
+2026-01-27 03:23:31,983 - root - rotated0 Seed 2027 Fold 1 Test Results - acc: 0.5897, f1_weighted: 0.4376, kappa: 0.0000, precision: 0.3478
+2026-01-27 03:23:31,983 - root - 
+----- rotated0 Seed 2027 Fold 2 -----
+2026-01-27 03:23:31,985 - root - rotated0 特征维度校验: 160
+2026-01-27 03:23:31,989 - root - 训练集类别分布: {1: 73, 0: 49}
+2026-01-27 03:23:31,991 - root - rotated0 特征维度校验: 160
+2026-01-27 03:23:31,995 - root - rotated0 特征维度校验: 160
+2026-01-27 03:23:31,998 - root - 高级模型维度配置: [160, 128, 64, 32]
+2026-01-27 03:23:32,004 - root - Training on cuda with mixed precision, grad accumulation: 2
+2026-01-27 03:23:32,065 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:32,065 - root - Epoch 1: train_loss: 1.2814, train_acc: 0.3770, dev_loss: 1.0543, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000500, time: 0.1s
+2026-01-27 03:23:32,124 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:32,124 - root - Epoch 2: train_loss: 1.1753, train_acc: 0.4180, dev_loss: 1.1389, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000498, time: 0.1s
+2026-01-27 03:23:32,181 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:32,181 - root - Epoch 3: train_loss: 1.2299, train_acc: 0.3770, dev_loss: 1.1767, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000496, time: 0.1s
+2026-01-27 03:23:32,239 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:32,239 - root - Epoch 4: train_loss: 1.1973, train_acc: 0.2869, dev_loss: 1.1930, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000492, time: 0.1s
+2026-01-27 03:23:32,296 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:32,296 - root - Epoch 5: train_loss: 1.0977, train_acc: 0.4262, dev_loss: 1.2163, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000488, time: 0.1s
+2026-01-27 03:23:32,353 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:32,353 - root - Epoch 6: train_loss: 1.2925, train_acc: 0.3443, dev_loss: 1.1771, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000482, time: 0.1s
+2026-01-27 03:23:32,410 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:32,410 - root - Epoch 7: train_loss: 1.0920, train_acc: 0.4180, dev_loss: 1.2146, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000476, time: 0.1s
+2026-01-27 03:23:32,467 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:32,467 - root - Epoch 8: train_loss: 1.1203, train_acc: 0.3852, dev_loss: 1.2540, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000469, time: 0.1s
+2026-01-27 03:23:32,525 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:32,525 - root - Epoch 9: train_loss: 1.2676, train_acc: 0.3525, dev_loss: 1.3035, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000461, time: 0.1s
+2026-01-27 03:23:32,583 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:32,583 - root - Epoch 10: train_loss: 1.1345, train_acc: 0.3770, dev_loss: 1.1599, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000452, time: 0.1s
+2026-01-27 03:23:32,642 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:32,642 - root - Epoch 11: train_loss: 1.0818, train_acc: 0.4180, dev_loss: 1.1384, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000443, time: 0.1s
+2026-01-27 03:23:32,698 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:32,698 - root - Epoch 12: train_loss: 1.1614, train_acc: 0.3934, dev_loss: 1.0708, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000432, time: 0.1s
+2026-01-27 03:23:32,755 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:32,755 - root - Epoch 13: train_loss: 1.1015, train_acc: 0.4836, dev_loss: 1.1123, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000421, time: 0.1s
+2026-01-27 03:23:32,813 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:32,813 - root - Epoch 14: train_loss: 1.0831, train_acc: 0.4590, dev_loss: 1.0442, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000409, time: 0.1s
+2026-01-27 03:23:32,870 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:32,870 - root - Epoch 15: train_loss: 1.0550, train_acc: 0.4508, dev_loss: 0.9658, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000397, time: 0.1s
+2026-01-27 03:23:32,928 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:32,928 - root - Epoch 16: train_loss: 1.1235, train_acc: 0.4508, dev_loss: 1.0379, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000384, time: 0.1s
+2026-01-27 03:23:32,987 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:32,987 - root - Epoch 17: train_loss: 1.1660, train_acc: 0.3852, dev_loss: 1.0176, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000370, time: 0.1s
+2026-01-27 03:23:33,045 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:33,045 - root - Epoch 18: train_loss: 1.2260, train_acc: 0.3525, dev_loss: 0.9551, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000356, time: 0.1s
+2026-01-27 03:23:33,102 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:33,102 - root - Epoch 19: train_loss: 1.2078, train_acc: 0.4098, dev_loss: 0.9323, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000342, time: 0.1s
+2026-01-27 03:23:33,159 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:33,160 - root - Epoch 20: train_loss: 1.2462, train_acc: 0.4016, dev_loss: 0.8987, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000327, time: 0.1s
+2026-01-27 03:23:33,218 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:33,218 - root - Epoch 21: train_loss: 1.1733, train_acc: 0.4344, dev_loss: 0.8951, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000312, time: 0.1s
+2026-01-27 03:23:33,274 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:33,274 - root - Epoch 22: train_loss: 1.1183, train_acc: 0.4590, dev_loss: 0.9019, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000297, time: 0.1s
+2026-01-27 03:23:33,332 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:33,332 - root - Epoch 23: train_loss: 1.1943, train_acc: 0.3525, dev_loss: 0.8991, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000281, time: 0.1s
+2026-01-27 03:23:33,389 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:33,390 - root - Epoch 24: train_loss: 1.1652, train_acc: 0.3934, dev_loss: 0.9012, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000266, time: 0.1s
+2026-01-27 03:23:33,447 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:33,447 - root - Epoch 25: train_loss: 1.0913, train_acc: 0.4344, dev_loss: 0.9157, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000250, time: 0.1s
+2026-01-27 03:23:33,505 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:33,505 - root - Epoch 26: train_loss: 1.1021, train_acc: 0.4180, dev_loss: 0.9331, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000234, time: 0.1s
+2026-01-27 03:23:33,563 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:33,563 - root - Epoch 27: train_loss: 1.1759, train_acc: 0.4344, dev_loss: 0.9282, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000219, time: 0.1s
+2026-01-27 03:23:33,620 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:33,620 - root - Epoch 28: train_loss: 1.1576, train_acc: 0.4098, dev_loss: 0.9290, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000203, time: 0.1s
+2026-01-27 03:23:33,678 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:33,678 - root - Epoch 29: train_loss: 1.0585, train_acc: 0.4426, dev_loss: 0.9417, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000188, time: 0.1s
+2026-01-27 03:23:33,735 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:33,735 - root - Epoch 30: train_loss: 1.0189, train_acc: 0.5000, dev_loss: 0.9070, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000173, time: 0.1s
+2026-01-27 03:23:33,791 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:33,792 - root - Epoch 31: train_loss: 1.0136, train_acc: 0.4754, dev_loss: 0.9426, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000158, time: 0.1s
+2026-01-27 03:23:33,849 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:33,849 - root - Epoch 32: train_loss: 1.1457, train_acc: 0.4180, dev_loss: 0.9273, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000144, time: 0.1s
+2026-01-27 03:23:33,907 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:33,907 - root - Epoch 33: train_loss: 1.0668, train_acc: 0.5164, dev_loss: 0.9188, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000130, time: 0.1s
+2026-01-27 03:23:33,965 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:33,965 - root - Epoch 34: train_loss: 1.1555, train_acc: 0.4262, dev_loss: 0.9417, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000116, time: 0.1s
+2026-01-27 03:23:34,022 - root - 混淆矩阵:
+[[12  0]
+ [18  1]]
+2026-01-27 03:23:34,023 - root - Epoch 35: train_loss: 1.0768, train_acc: 0.4262, dev_loss: 0.8992, dev_acc: 0.4194, f1_weighted: 0.2825, lr: 0.000103, time: 0.1s
+2026-01-27 03:23:34,079 - root - 混淆矩阵:
+[[12  0]
+ [18  1]]
+2026-01-27 03:23:34,080 - root - Epoch 36: train_loss: 1.1048, train_acc: 0.4754, dev_loss: 0.8849, dev_acc: 0.4194, f1_weighted: 0.2825, lr: 0.000091, time: 0.1s
+2026-01-27 03:23:34,137 - root - 混淆矩阵:
+[[12  0]
+ [15  4]]
+2026-01-27 03:23:34,137 - root - Epoch 37: train_loss: 1.0643, train_acc: 0.4672, dev_loss: 0.8819, dev_acc: 0.5161, f1_weighted: 0.4514, lr: 0.000079, time: 0.1s
+2026-01-27 03:23:34,194 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:34,195 - root - Epoch 38: train_loss: 1.0527, train_acc: 0.4508, dev_loss: 0.8912, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000068, time: 0.1s
+2026-01-27 03:23:34,251 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:34,252 - root - Epoch 39: train_loss: 1.1982, train_acc: 0.4098, dev_loss: 0.9135, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000057, time: 0.1s
+2026-01-27 03:23:34,308 - root - 混淆矩阵:
+[[12  0]
+ [18  1]]
+2026-01-27 03:23:34,308 - root - Epoch 40: train_loss: 0.9409, train_acc: 0.5164, dev_loss: 0.9016, dev_acc: 0.4194, f1_weighted: 0.2825, lr: 0.000048, time: 0.1s
+2026-01-27 03:23:34,366 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:34,366 - root - Epoch 41: train_loss: 1.1377, train_acc: 0.5164, dev_loss: 0.9250, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000039, time: 0.1s
+2026-01-27 03:23:34,423 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:34,423 - root - Epoch 42: train_loss: 1.1893, train_acc: 0.3525, dev_loss: 0.9068, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000031, time: 0.1s
+2026-01-27 03:23:34,480 - root - 混淆矩阵:
+[[12  0]
+ [17  2]]
+2026-01-27 03:23:34,480 - root - Epoch 43: train_loss: 1.1826, train_acc: 0.4098, dev_loss: 0.8999, dev_acc: 0.4516, f1_weighted: 0.3433, lr: 0.000024, time: 0.1s
+2026-01-27 03:23:34,539 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:34,539 - root - Epoch 44: train_loss: 1.1008, train_acc: 0.4262, dev_loss: 0.9002, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000018, time: 0.1s
+2026-01-27 03:23:34,597 - root - 混淆矩阵:
+[[12  0]
+ [18  1]]
+2026-01-27 03:23:34,597 - root - Epoch 45: train_loss: 0.9878, train_acc: 0.4426, dev_loss: 0.8851, dev_acc: 0.4194, f1_weighted: 0.2825, lr: 0.000012, time: 0.1s
+2026-01-27 03:23:34,653 - root - 混淆矩阵:
+[[11  1]
+ [17  2]]
+2026-01-27 03:23:34,653 - root - Epoch 46: train_loss: 1.0729, train_acc: 0.4836, dev_loss: 0.8962, dev_acc: 0.4194, f1_weighted: 0.3243, lr: 0.000008, time: 0.1s
+2026-01-27 03:23:34,711 - root - 混淆矩阵:
+[[11  1]
+ [11  8]]
+2026-01-27 03:23:34,711 - root - Epoch 47: train_loss: 1.0094, train_acc: 0.4508, dev_loss: 0.8930, dev_acc: 0.6129, f1_weighted: 0.6007, lr: 0.000005, time: 0.1s
+2026-01-27 03:23:34,768 - root - 混淆矩阵:
+[[11  1]
+ [12  7]]
+2026-01-27 03:23:34,768 - root - Epoch 48: train_loss: 1.1306, train_acc: 0.4262, dev_loss: 0.8978, dev_acc: 0.5806, f1_weighted: 0.5611, lr: 0.000002, time: 0.1s
+2026-01-27 03:23:34,826 - root - 混淆矩阵:
+[[12  0]
+ [18  1]]
+2026-01-27 03:23:34,826 - root - Epoch 49: train_loss: 1.0721, train_acc: 0.4262, dev_loss: 0.9063, dev_acc: 0.4194, f1_weighted: 0.2825, lr: 0.000001, time: 0.1s
+2026-01-27 03:23:34,883 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:34,883 - root - Epoch 50: train_loss: 1.0814, train_acc: 0.4836, dev_loss: 0.9315, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000500, time: 0.1s
+2026-01-27 03:23:34,941 - root - 混淆矩阵:
+[[12  0]
+ [19  0]]
+2026-01-27 03:23:34,941 - root - Epoch 51: train_loss: 1.1549, train_acc: 0.3934, dev_loss: 0.8907, dev_acc: 0.3871, f1_weighted: 0.2161, lr: 0.000500, time: 0.1s
+2026-01-27 03:23:34,998 - root - 混淆矩阵:
+[[11  1]
+ [16  3]]
+2026-01-27 03:23:34,999 - root - Epoch 52: train_loss: 1.0536, train_acc: 0.5082, dev_loss: 0.8846, dev_acc: 0.4516, f1_weighted: 0.3783, lr: 0.000500, time: 0.1s
+2026-01-27 03:23:35,056 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:35,057 - root - Epoch 53: train_loss: 1.0228, train_acc: 0.5164, dev_loss: 0.8729, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000499, time: 0.1s
+2026-01-27 03:23:35,114 - root - 混淆矩阵:
+[[ 1 11]
+ [ 1 18]]
+2026-01-27 03:23:35,114 - root - Epoch 54: train_loss: 1.0799, train_acc: 0.4672, dev_loss: 0.8819, dev_acc: 0.6129, f1_weighted: 0.5150, lr: 0.000498, time: 0.1s
+2026-01-27 03:23:35,172 - root - 混淆矩阵:
+[[ 0 12]
+ [ 1 18]]
+2026-01-27 03:23:35,173 - root - Epoch 55: train_loss: 1.1602, train_acc: 0.4672, dev_loss: 0.8769, dev_acc: 0.5806, f1_weighted: 0.4503, lr: 0.000497, time: 0.1s
+2026-01-27 03:23:35,230 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:35,230 - root - Epoch 56: train_loss: 1.0131, train_acc: 0.4262, dev_loss: 0.8803, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000496, time: 0.1s
+2026-01-27 03:23:35,290 - root - 混淆矩阵:
+[[ 8  4]
+ [11  8]]
+2026-01-27 03:23:35,290 - root - Epoch 57: train_loss: 1.0222, train_acc: 0.5246, dev_loss: 0.8755, dev_acc: 0.5161, f1_weighted: 0.5161, lr: 0.000494, time: 0.1s
+2026-01-27 03:23:35,347 - root - 混淆矩阵:
+[[10  2]
+ [16  3]]
+2026-01-27 03:23:35,347 - root - Epoch 58: train_loss: 1.1556, train_acc: 0.3934, dev_loss: 0.8800, dev_acc: 0.4194, f1_weighted: 0.3570, lr: 0.000492, time: 0.1s
+2026-01-27 03:23:35,404 - root - 混淆矩阵:
+[[12  0]
+ [17  2]]
+2026-01-27 03:23:35,404 - root - Epoch 59: train_loss: 0.9988, train_acc: 0.5328, dev_loss: 0.8794, dev_acc: 0.4516, f1_weighted: 0.3433, lr: 0.000490, time: 0.1s
+2026-01-27 03:23:35,461 - root - 混淆矩阵:
+[[ 2 10]
+ [ 1 18]]
+2026-01-27 03:23:35,462 - root - Epoch 60: train_loss: 1.1437, train_acc: 0.4262, dev_loss: 0.8721, dev_acc: 0.6452, f1_weighted: 0.5727, lr: 0.000488, time: 0.1s
+2026-01-27 03:23:35,519 - root - 混淆矩阵:
+[[ 1 11]
+ [ 2 17]]
+2026-01-27 03:23:35,519 - root - Epoch 61: train_loss: 1.0670, train_acc: 0.4836, dev_loss: 0.8753, dev_acc: 0.5806, f1_weighted: 0.4950, lr: 0.000485, time: 0.1s
+2026-01-27 03:23:35,577 - root - 混淆矩阵:
+[[ 8  4]
+ [ 7 12]]
+2026-01-27 03:23:35,577 - root - Epoch 62: train_loss: 1.0836, train_acc: 0.4508, dev_loss: 0.8822, dev_acc: 0.6452, f1_weighted: 0.6497, lr: 0.000482, time: 0.1s
+2026-01-27 03:23:35,634 - root - 混淆矩阵:
+[[10  2]
+ [14  5]]
+2026-01-27 03:23:35,634 - root - Epoch 63: train_loss: 1.0624, train_acc: 0.5328, dev_loss: 0.8801, dev_acc: 0.4839, f1_weighted: 0.4508, lr: 0.000479, time: 0.1s
+2026-01-27 03:23:35,692 - root - 混淆矩阵:
+[[ 1 11]
+ [ 2 17]]
+2026-01-27 03:23:35,692 - root - Epoch 64: train_loss: 0.9329, train_acc: 0.4672, dev_loss: 0.8694, dev_acc: 0.5806, f1_weighted: 0.4950, lr: 0.000476, time: 0.1s
+2026-01-27 03:23:35,749 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:35,749 - root - Epoch 65: train_loss: 0.9433, train_acc: 0.4590, dev_loss: 0.8724, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000473, time: 0.1s
+2026-01-27 03:23:35,806 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:35,806 - root - Epoch 66: train_loss: 1.0021, train_acc: 0.4590, dev_loss: 0.8690, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000469, time: 0.1s
+2026-01-27 03:23:35,863 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:35,863 - root - Epoch 67: train_loss: 1.0525, train_acc: 0.4836, dev_loss: 0.8749, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000465, time: 0.1s
+2026-01-27 03:23:35,921 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:35,921 - root - Epoch 68: train_loss: 1.0259, train_acc: 0.4918, dev_loss: 0.8734, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000461, time: 0.1s
+2026-01-27 03:23:35,978 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:35,978 - root - Epoch 69: train_loss: 0.9921, train_acc: 0.4918, dev_loss: 0.8742, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000457, time: 0.1s
+2026-01-27 03:23:36,040 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:36,041 - root - Epoch 70: train_loss: 0.9875, train_acc: 0.4836, dev_loss: 0.8737, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000452, time: 0.1s
+2026-01-27 03:23:36,099 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:36,099 - root - Epoch 71: train_loss: 1.0112, train_acc: 0.4836, dev_loss: 0.8728, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000448, time: 0.1s
+2026-01-27 03:23:36,157 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:36,157 - root - Epoch 72: train_loss: 1.1099, train_acc: 0.4672, dev_loss: 0.8745, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000443, time: 0.1s
+2026-01-27 03:23:36,214 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:36,214 - root - Epoch 73: train_loss: 1.0061, train_acc: 0.5574, dev_loss: 0.8704, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000438, time: 0.1s
+2026-01-27 03:23:36,272 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:36,272 - root - Epoch 74: train_loss: 0.9393, train_acc: 0.5574, dev_loss: 0.8612, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000432, time: 0.1s
+2026-01-27 03:23:36,329 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:36,329 - root - Epoch 75: train_loss: 1.0099, train_acc: 0.5082, dev_loss: 0.8604, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000427, time: 0.1s
+2026-01-27 03:23:36,387 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:36,387 - root - Epoch 76: train_loss: 1.0626, train_acc: 0.4836, dev_loss: 0.8551, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000421, time: 0.1s
+2026-01-27 03:23:36,446 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:36,447 - root - Epoch 77: train_loss: 1.0050, train_acc: 0.5164, dev_loss: 0.8467, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000415, time: 0.1s
+2026-01-27 03:23:36,504 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:36,505 - root - Epoch 78: train_loss: 0.9742, train_acc: 0.4836, dev_loss: 0.8388, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000409, time: 0.1s
+2026-01-27 03:23:36,561 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:36,561 - root - Epoch 79: train_loss: 1.0372, train_acc: 0.4508, dev_loss: 0.8445, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000403, time: 0.1s
+2026-01-27 03:23:36,619 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:36,619 - root - Epoch 80: train_loss: 1.0713, train_acc: 0.4754, dev_loss: 0.8459, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000397, time: 0.1s
+2026-01-27 03:23:36,677 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:36,677 - root - Epoch 81: train_loss: 0.9892, train_acc: 0.5328, dev_loss: 0.8546, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000391, time: 0.1s
+2026-01-27 03:23:36,735 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:36,735 - root - Epoch 82: train_loss: 1.0951, train_acc: 0.4754, dev_loss: 0.8648, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000384, time: 0.1s
+2026-01-27 03:23:36,792 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:36,792 - root - Epoch 83: train_loss: 1.0403, train_acc: 0.4426, dev_loss: 0.8637, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000377, time: 0.1s
+2026-01-27 03:23:36,849 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:36,849 - root - Epoch 84: train_loss: 0.9691, train_acc: 0.5328, dev_loss: 0.8491, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000370, time: 0.1s
+2026-01-27 03:23:36,905 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:36,905 - root - Epoch 85: train_loss: 1.0839, train_acc: 0.4016, dev_loss: 0.8526, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000364, time: 0.1s
+2026-01-27 03:23:36,964 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:36,964 - root - Epoch 86: train_loss: 1.0221, train_acc: 0.4836, dev_loss: 0.8490, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000356, time: 0.1s
+2026-01-27 03:23:37,022 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:37,022 - root - Epoch 87: train_loss: 0.9723, train_acc: 0.4672, dev_loss: 0.8501, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000349, time: 0.1s
+2026-01-27 03:23:37,081 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:37,081 - root - Epoch 88: train_loss: 0.9211, train_acc: 0.5410, dev_loss: 0.8473, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000342, time: 0.1s
+2026-01-27 03:23:37,138 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:37,138 - root - Epoch 89: train_loss: 1.0363, train_acc: 0.4508, dev_loss: 0.8459, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000335, time: 0.1s
+2026-01-27 03:23:37,195 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:37,195 - root - Epoch 90: train_loss: 0.8553, train_acc: 0.6475, dev_loss: 0.8466, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000327, time: 0.1s
+2026-01-27 03:23:37,253 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:37,253 - root - Epoch 91: train_loss: 0.9681, train_acc: 0.4836, dev_loss: 0.8456, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000320, time: 0.1s
+2026-01-27 03:23:37,309 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:37,309 - root - Epoch 92: train_loss: 1.0176, train_acc: 0.4754, dev_loss: 0.8380, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000312, time: 0.1s
+2026-01-27 03:23:37,309 - root - Early Stopped. best_epoch: 62, best_dev_acc: 0.6452, best_f1: 0.6497
+2026-01-27 03:23:37,310 - root - Training finished. best_epoch: 62, best_dev_acc: 0.6452, best_f1: 0.6497
+2026-01-27 03:23:37,322 - root - 混淆矩阵:
+[[ 0 15]
+ [ 0 23]]
+2026-01-27 03:23:37,322 - root - rotated0 Seed 2027 Fold 2 Test Results - acc: 0.6053, f1_weighted: 0.4564, kappa: 0.0000, precision: 0.3663
+2026-01-27 03:23:37,322 - root - 
+----- rotated0 Seed 2027 Fold 3 -----
+2026-01-27 03:23:37,324 - root - rotated0 特征维度校验: 160
+2026-01-27 03:23:37,328 - root - 训练集类别分布: {1: 73, 0: 49}
+2026-01-27 03:23:37,329 - root - rotated0 特征维度校验: 160
+2026-01-27 03:23:37,334 - root - rotated0 特征维度校验: 160
+2026-01-27 03:23:37,336 - root - 高级模型维度配置: [160, 128, 64, 32]
+2026-01-27 03:23:37,342 - root - Training on cuda with mixed precision, grad accumulation: 2
+2026-01-27 03:23:37,401 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:37,401 - root - Epoch 1: train_loss: 1.4221, train_acc: 0.2377, dev_loss: 1.0277, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000500, time: 0.1s
+2026-01-27 03:23:37,460 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:37,460 - root - Epoch 2: train_loss: 1.4812, train_acc: 0.2623, dev_loss: 0.9718, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000498, time: 0.1s
+2026-01-27 03:23:37,520 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:37,520 - root - Epoch 3: train_loss: 1.3709, train_acc: 0.2295, dev_loss: 0.9092, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000496, time: 0.1s
+2026-01-27 03:23:37,577 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:37,577 - root - Epoch 4: train_loss: 1.3798, train_acc: 0.2869, dev_loss: 0.8970, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000492, time: 0.1s
+2026-01-27 03:23:37,635 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:37,635 - root - Epoch 5: train_loss: 1.2128, train_acc: 0.3607, dev_loss: 0.9006, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000488, time: 0.1s
+2026-01-27 03:23:37,693 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:37,693 - root - Epoch 6: train_loss: 1.3016, train_acc: 0.3115, dev_loss: 0.9052, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000482, time: 0.1s
+2026-01-27 03:23:37,751 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:37,751 - root - Epoch 7: train_loss: 1.2843, train_acc: 0.3689, dev_loss: 0.9174, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000476, time: 0.1s
+2026-01-27 03:23:37,808 - root - 混淆矩阵:
+[[ 0  9  3]
+ [ 0 16  3]
+ [ 0  0  0]]
+2026-01-27 03:23:37,808 - root - Epoch 8: train_loss: 1.2657, train_acc: 0.3934, dev_loss: 0.9574, dev_acc: 0.5161, f1_weighted: 0.4457, lr: 0.000469, time: 0.1s
+2026-01-27 03:23:37,866 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:37,866 - root - Epoch 9: train_loss: 1.2879, train_acc: 0.3361, dev_loss: 0.9416, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000461, time: 0.1s
+2026-01-27 03:23:37,922 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:37,922 - root - Epoch 10: train_loss: 1.2485, train_acc: 0.2951, dev_loss: 0.9245, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000452, time: 0.1s
+2026-01-27 03:23:37,979 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:37,980 - root - Epoch 11: train_loss: 1.3730, train_acc: 0.2623, dev_loss: 0.9122, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000443, time: 0.1s
+2026-01-27 03:23:38,037 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:38,037 - root - Epoch 12: train_loss: 1.4059, train_acc: 0.2869, dev_loss: 0.9092, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000432, time: 0.1s
+2026-01-27 03:23:38,093 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:38,094 - root - Epoch 13: train_loss: 1.1692, train_acc: 0.2951, dev_loss: 0.8967, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000421, time: 0.1s
+2026-01-27 03:23:38,152 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:38,152 - root - Epoch 14: train_loss: 1.4087, train_acc: 0.2705, dev_loss: 0.8924, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000409, time: 0.1s
+2026-01-27 03:23:38,209 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:38,209 - root - Epoch 15: train_loss: 1.1843, train_acc: 0.3115, dev_loss: 0.8834, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000397, time: 0.1s
+2026-01-27 03:23:38,265 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:38,265 - root - Epoch 16: train_loss: 1.3108, train_acc: 0.2541, dev_loss: 0.8816, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000384, time: 0.1s
+2026-01-27 03:23:38,323 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:38,323 - root - Epoch 17: train_loss: 1.2861, train_acc: 0.2623, dev_loss: 0.8943, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000370, time: 0.1s
+2026-01-27 03:23:38,380 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:38,380 - root - Epoch 18: train_loss: 1.2440, train_acc: 0.2541, dev_loss: 0.9410, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000356, time: 0.1s
+2026-01-27 03:23:38,437 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:38,437 - root - Epoch 19: train_loss: 1.3033, train_acc: 0.3525, dev_loss: 0.9232, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000342, time: 0.1s
+2026-01-27 03:23:38,494 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:38,494 - root - Epoch 20: train_loss: 1.2114, train_acc: 0.3361, dev_loss: 0.9393, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000327, time: 0.1s
+2026-01-27 03:23:38,551 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:38,552 - root - Epoch 21: train_loss: 1.2706, train_acc: 0.3525, dev_loss: 0.9545, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000312, time: 0.1s
+2026-01-27 03:23:38,608 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:38,608 - root - Epoch 22: train_loss: 1.2522, train_acc: 0.3033, dev_loss: 0.9253, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000297, time: 0.1s
+2026-01-27 03:23:38,666 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:38,666 - root - Epoch 23: train_loss: 1.1544, train_acc: 0.3361, dev_loss: 0.9108, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000281, time: 0.1s
+2026-01-27 03:23:38,723 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:38,723 - root - Epoch 24: train_loss: 1.1843, train_acc: 0.3852, dev_loss: 0.9206, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000266, time: 0.1s
+2026-01-27 03:23:38,780 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:38,780 - root - Epoch 25: train_loss: 1.1495, train_acc: 0.3607, dev_loss: 0.8985, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000250, time: 0.1s
+2026-01-27 03:23:38,837 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:38,837 - root - Epoch 26: train_loss: 1.2037, train_acc: 0.2787, dev_loss: 0.9255, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000234, time: 0.1s
+2026-01-27 03:23:38,894 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:38,894 - root - Epoch 27: train_loss: 1.3008, train_acc: 0.3361, dev_loss: 0.9069, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000219, time: 0.1s
+2026-01-27 03:23:38,951 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:38,951 - root - Epoch 28: train_loss: 1.0382, train_acc: 0.3934, dev_loss: 0.8881, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000203, time: 0.1s
+2026-01-27 03:23:39,007 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,008 - root - Epoch 29: train_loss: 1.1323, train_acc: 0.3525, dev_loss: 0.9026, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000188, time: 0.1s
+2026-01-27 03:23:39,067 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,067 - root - Epoch 30: train_loss: 1.2569, train_acc: 0.3033, dev_loss: 0.9171, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000173, time: 0.1s
+2026-01-27 03:23:39,125 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,125 - root - Epoch 31: train_loss: 1.2018, train_acc: 0.3279, dev_loss: 0.8897, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000158, time: 0.1s
+2026-01-27 03:23:39,182 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,182 - root - Epoch 32: train_loss: 1.3274, train_acc: 0.3197, dev_loss: 0.9103, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000144, time: 0.1s
+2026-01-27 03:23:39,239 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,239 - root - Epoch 33: train_loss: 1.2987, train_acc: 0.2705, dev_loss: 0.9077, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000130, time: 0.1s
+2026-01-27 03:23:39,296 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,296 - root - Epoch 34: train_loss: 1.2355, train_acc: 0.3443, dev_loss: 0.8976, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000116, time: 0.1s
+2026-01-27 03:23:39,353 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,354 - root - Epoch 35: train_loss: 1.1810, train_acc: 0.3607, dev_loss: 0.9563, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000103, time: 0.1s
+2026-01-27 03:23:39,411 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,411 - root - Epoch 36: train_loss: 1.0609, train_acc: 0.4098, dev_loss: 0.9294, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000091, time: 0.1s
+2026-01-27 03:23:39,468 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,468 - root - Epoch 37: train_loss: 1.2374, train_acc: 0.3770, dev_loss: 0.9095, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000079, time: 0.1s
+2026-01-27 03:23:39,524 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,524 - root - Epoch 38: train_loss: 1.2386, train_acc: 0.4098, dev_loss: 0.8887, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000068, time: 0.1s
+2026-01-27 03:23:39,582 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,582 - root - Epoch 39: train_loss: 1.1432, train_acc: 0.3443, dev_loss: 0.8864, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000057, time: 0.1s
+2026-01-27 03:23:39,640 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,640 - root - Epoch 40: train_loss: 1.1129, train_acc: 0.3279, dev_loss: 0.9028, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000048, time: 0.1s
+2026-01-27 03:23:39,697 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,697 - root - Epoch 41: train_loss: 1.2076, train_acc: 0.3525, dev_loss: 0.8883, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000039, time: 0.1s
+2026-01-27 03:23:39,754 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,754 - root - Epoch 42: train_loss: 1.1087, train_acc: 0.3689, dev_loss: 0.8925, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000031, time: 0.1s
+2026-01-27 03:23:39,811 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,811 - root - Epoch 43: train_loss: 1.0476, train_acc: 0.4098, dev_loss: 0.9103, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000024, time: 0.1s
+2026-01-27 03:23:39,868 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,868 - root - Epoch 44: train_loss: 1.1608, train_acc: 0.3443, dev_loss: 0.9342, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000018, time: 0.1s
+2026-01-27 03:23:39,926 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,926 - root - Epoch 45: train_loss: 1.2375, train_acc: 0.3607, dev_loss: 0.9332, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000012, time: 0.1s
+2026-01-27 03:23:39,984 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:39,984 - root - Epoch 46: train_loss: 1.1417, train_acc: 0.3689, dev_loss: 0.9534, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000008, time: 0.1s
+2026-01-27 03:23:39,984 - root - Early Stopped. best_epoch: 16, best_dev_acc: 0.6129, best_f1: 0.4658
+2026-01-27 03:23:39,985 - root - Training finished. best_epoch: 16, best_dev_acc: 0.6129, best_f1: 0.4658
+2026-01-27 03:23:39,996 - root - 混淆矩阵:
+[[ 0 15]
+ [ 0 23]]
+2026-01-27 03:23:39,996 - root - rotated0 Seed 2027 Fold 3 Test Results - acc: 0.6053, f1_weighted: 0.4564, kappa: 0.0000, precision: 0.3663
+2026-01-27 03:23:39,996 - root - 
+----- rotated0 Seed 2027 Fold 4 -----
+2026-01-27 03:23:39,998 - root - rotated0 特征维度校验: 160
+2026-01-27 03:23:40,002 - root - 训练集类别分布: {1: 73, 0: 49}
+2026-01-27 03:23:40,004 - root - rotated0 特征维度校验: 160
+2026-01-27 03:23:40,008 - root - rotated0 特征维度校验: 160
+2026-01-27 03:23:40,011 - root - 高级模型维度配置: [160, 128, 64, 32]
+2026-01-27 03:23:40,017 - root - Training on cuda with mixed precision, grad accumulation: 2
+2026-01-27 03:23:40,075 - root - 混淆矩阵:
+[[ 0  9  3]
+ [ 0 15  4]
+ [ 0  0  0]]
+2026-01-27 03:23:40,075 - root - Epoch 1: train_loss: 1.0273, train_acc: 0.4262, dev_loss: 0.9684, dev_acc: 0.4839, f1_weighted: 0.4276, lr: 0.000500, time: 0.1s
+2026-01-27 03:23:40,133 - root - 混淆矩阵:
+[[ 0 12  0]
+ [ 0 18  1]
+ [ 0  0  0]]
+2026-01-27 03:23:40,133 - root - Epoch 2: train_loss: 1.1603, train_acc: 0.3443, dev_loss: 0.9436, dev_acc: 0.5806, f1_weighted: 0.4503, lr: 0.000498, time: 0.1s
+2026-01-27 03:23:40,190 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:40,190 - root - Epoch 3: train_loss: 1.0190, train_acc: 0.3770, dev_loss: 0.9291, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000496, time: 0.1s
+2026-01-27 03:23:40,247 - root - 混淆矩阵:
+[[ 1 11]
+ [ 3 16]]
+2026-01-27 03:23:40,247 - root - Epoch 4: train_loss: 1.0377, train_acc: 0.4344, dev_loss: 0.9296, dev_acc: 0.5484, f1_weighted: 0.4748, lr: 0.000492, time: 0.1s
+2026-01-27 03:23:40,305 - root - 混淆矩阵:
+[[ 9  3]
+ [11  8]]
+2026-01-27 03:23:40,305 - root - Epoch 5: train_loss: 1.0726, train_acc: 0.3852, dev_loss: 0.9389, dev_acc: 0.5484, f1_weighted: 0.5446, lr: 0.000488, time: 0.1s
+2026-01-27 03:23:40,363 - root - 混淆矩阵:
+[[ 1 11]
+ [ 6 13]]
+2026-01-27 03:23:40,363 - root - Epoch 6: train_loss: 0.9972, train_acc: 0.4098, dev_loss: 0.9284, dev_acc: 0.4516, f1_weighted: 0.4113, lr: 0.000482, time: 0.1s
+2026-01-27 03:23:40,422 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:40,422 - root - Epoch 7: train_loss: 1.0601, train_acc: 0.4344, dev_loss: 0.9226, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000476, time: 0.1s
+2026-01-27 03:23:40,480 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:40,480 - root - Epoch 8: train_loss: 0.9751, train_acc: 0.5574, dev_loss: 0.9244, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000469, time: 0.1s
+2026-01-27 03:23:40,538 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:40,538 - root - Epoch 9: train_loss: 1.0290, train_acc: 0.3770, dev_loss: 0.9076, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000461, time: 0.1s
+2026-01-27 03:23:40,596 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:40,596 - root - Epoch 10: train_loss: 1.0571, train_acc: 0.3689, dev_loss: 0.9235, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000452, time: 0.1s
+2026-01-27 03:23:40,653 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:40,653 - root - Epoch 11: train_loss: 1.0017, train_acc: 0.4836, dev_loss: 0.9184, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000443, time: 0.1s
+2026-01-27 03:23:40,711 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:40,711 - root - Epoch 12: train_loss: 1.0052, train_acc: 0.4508, dev_loss: 0.9329, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000432, time: 0.1s
+2026-01-27 03:23:40,770 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:40,770 - root - Epoch 13: train_loss: 0.9946, train_acc: 0.4262, dev_loss: 0.9656, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000421, time: 0.1s
+2026-01-27 03:23:40,827 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:40,827 - root - Epoch 14: train_loss: 1.0615, train_acc: 0.4016, dev_loss: 0.9390, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000409, time: 0.1s
+2026-01-27 03:23:40,883 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:40,884 - root - Epoch 15: train_loss: 0.9854, train_acc: 0.4262, dev_loss: 0.9764, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000397, time: 0.1s
+2026-01-27 03:23:40,941 - root - 混淆矩阵:
+[[ 0 12  0]
+ [ 0 18  1]
+ [ 0  0  0]]
+2026-01-27 03:23:40,942 - root - Epoch 16: train_loss: 1.0214, train_acc: 0.4508, dev_loss: 0.9668, dev_acc: 0.5806, f1_weighted: 0.4503, lr: 0.000384, time: 0.1s
+2026-01-27 03:23:40,999 - root - 混淆矩阵:
+[[ 0  5  7]
+ [ 0 12  7]
+ [ 0  0  0]]
+2026-01-27 03:23:40,999 - root - Epoch 17: train_loss: 1.0045, train_acc: 0.4180, dev_loss: 1.0033, dev_acc: 0.3871, f1_weighted: 0.4086, lr: 0.000370, time: 0.1s
+2026-01-27 03:23:41,060 - root - 混淆矩阵:
+[[ 0  8  4]
+ [ 0 13  6]
+ [ 0  0  0]]
+2026-01-27 03:23:41,061 - root - Epoch 18: train_loss: 1.0723, train_acc: 0.4344, dev_loss: 0.9813, dev_acc: 0.4194, f1_weighted: 0.3984, lr: 0.000356, time: 0.1s
+2026-01-27 03:23:41,118 - root - 混淆矩阵:
+[[ 0 12  0]
+ [ 0 18  1]
+ [ 0  0  0]]
+2026-01-27 03:23:41,118 - root - Epoch 19: train_loss: 0.9793, train_acc: 0.4098, dev_loss: 1.0046, dev_acc: 0.5806, f1_weighted: 0.4503, lr: 0.000342, time: 0.1s
+2026-01-27 03:23:41,176 - root - 混淆矩阵:
+[[ 0  1 11]
+ [ 0  1 18]
+ [ 0  0  0]]
+2026-01-27 03:23:41,176 - root - Epoch 20: train_loss: 0.9929, train_acc: 0.4180, dev_loss: 1.0083, dev_acc: 0.0323, f1_weighted: 0.0584, lr: 0.000327, time: 0.1s
+2026-01-27 03:23:41,232 - root - 混淆矩阵:
+[[ 0  1 11]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:41,233 - root - Epoch 21: train_loss: 1.0077, train_acc: 0.3852, dev_loss: 1.0079, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000312, time: 0.1s
+2026-01-27 03:23:41,291 - root - 混淆矩阵:
+[[ 0 10  2]
+ [ 0 16  3]
+ [ 0  0  0]]
+2026-01-27 03:23:41,291 - root - Epoch 22: train_loss: 1.0548, train_acc: 0.4180, dev_loss: 0.9918, dev_acc: 0.5161, f1_weighted: 0.4358, lr: 0.000297, time: 0.1s
+2026-01-27 03:23:41,349 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  1 18]
+ [ 0  0  0]]
+2026-01-27 03:23:41,349 - root - Epoch 23: train_loss: 0.9576, train_acc: 0.4098, dev_loss: 0.9914, dev_acc: 0.0323, f1_weighted: 0.0613, lr: 0.000281, time: 0.1s
+2026-01-27 03:23:41,406 - root - 混淆矩阵:
+[[ 0  9  3]
+ [ 0 16  3]
+ [ 0  0  0]]
+2026-01-27 03:23:41,406 - root - Epoch 24: train_loss: 1.0807, train_acc: 0.3689, dev_loss: 0.9954, dev_acc: 0.5161, f1_weighted: 0.4457, lr: 0.000266, time: 0.1s
+2026-01-27 03:23:41,463 - root - 混淆矩阵:
+[[ 0  5  7]
+ [ 0  9 10]
+ [ 0  0  0]]
+2026-01-27 03:23:41,463 - root - Epoch 25: train_loss: 0.9937, train_acc: 0.4098, dev_loss: 0.9942, dev_acc: 0.2903, f1_weighted: 0.3343, lr: 0.000250, time: 0.1s
+2026-01-27 03:23:41,521 - root - 混淆矩阵:
+[[ 0  6  6]
+ [ 0 14  5]
+ [ 0  0  0]]
+2026-01-27 03:23:41,521 - root - Epoch 26: train_loss: 0.9443, train_acc: 0.4262, dev_loss: 0.9908, dev_acc: 0.4516, f1_weighted: 0.4400, lr: 0.000234, time: 0.1s
+2026-01-27 03:23:41,579 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:41,579 - root - Epoch 27: train_loss: 1.1005, train_acc: 0.3770, dev_loss: 0.9316, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000219, time: 0.1s
+2026-01-27 03:23:41,637 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:41,637 - root - Epoch 28: train_loss: 0.9396, train_acc: 0.4426, dev_loss: 0.9515, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000203, time: 0.1s
+2026-01-27 03:23:41,695 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:41,696 - root - Epoch 29: train_loss: 0.9823, train_acc: 0.3770, dev_loss: 0.9472, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000188, time: 0.1s
+2026-01-27 03:23:41,753 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:41,753 - root - Epoch 30: train_loss: 0.9913, train_acc: 0.4672, dev_loss: 0.9997, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000173, time: 0.1s
+2026-01-27 03:23:41,811 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:41,811 - root - Epoch 31: train_loss: 0.9687, train_acc: 0.4590, dev_loss: 0.9949, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000158, time: 0.1s
+2026-01-27 03:23:41,870 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:41,870 - root - Epoch 32: train_loss: 1.0234, train_acc: 0.4508, dev_loss: 0.9988, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000144, time: 0.1s
+2026-01-27 03:23:41,927 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:41,927 - root - Epoch 33: train_loss: 1.0108, train_acc: 0.4590, dev_loss: 0.9871, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000130, time: 0.1s
+2026-01-27 03:23:41,984 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:41,984 - root - Epoch 34: train_loss: 0.9829, train_acc: 0.4098, dev_loss: 0.9818, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000116, time: 0.1s
+2026-01-27 03:23:42,042 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:42,042 - root - Epoch 35: train_loss: 0.9817, train_acc: 0.4672, dev_loss: 1.0181, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000103, time: 0.1s
+2026-01-27 03:23:42,101 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:42,101 - root - Epoch 36: train_loss: 1.0092, train_acc: 0.4180, dev_loss: 0.9874, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000091, time: 0.1s
+2026-01-27 03:23:42,158 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:42,158 - root - Epoch 37: train_loss: 1.0092, train_acc: 0.4344, dev_loss: 0.9847, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000079, time: 0.1s
+2026-01-27 03:23:42,215 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:42,215 - root - Epoch 38: train_loss: 1.0042, train_acc: 0.4180, dev_loss: 1.0120, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000068, time: 0.1s
+2026-01-27 03:23:42,273 - root - 混淆矩阵:
+[[ 0 12]
+ [ 0 19]]
+2026-01-27 03:23:42,273 - root - Epoch 39: train_loss: 1.0025, train_acc: 0.4918, dev_loss: 0.9582, dev_acc: 0.6129, f1_weighted: 0.4658, lr: 0.000057, time: 0.1s
+2026-01-27 03:23:42,273 - root - Early Stopped. best_epoch: 9, best_dev_acc: 0.6129, best_f1: 0.4658
+2026-01-27 03:23:42,274 - root - Training finished. best_epoch: 9, best_dev_acc: 0.6129, best_f1: 0.4658
+2026-01-27 03:23:42,285 - root - 混淆矩阵:
+[[ 0 15]
+ [ 0 23]]
+2026-01-27 03:23:42,286 - root - rotated0 Seed 2027 Fold 4 Test Results - acc: 0.6053, f1_weighted: 0.4564, kappa: 0.0000, precision: 0.3663
+2026-01-27 03:23:42,286 - root - 
+----- rotated0 Seed 2027 Fold 5 -----
+2026-01-27 03:23:42,288 - root - rotated0 特征维度校验: 160
+2026-01-27 03:23:42,292 - root - 训练集类别分布: {1: 73, 0: 49}
+2026-01-27 03:23:42,293 - root - rotated0 特征维度校验: 160
+2026-01-27 03:23:42,298 - root - rotated0 特征维度校验: 160
+2026-01-27 03:23:42,301 - root - 高级模型维度配置: [160, 128, 64, 32]
+2026-01-27 03:23:42,306 - root - Training on cuda with mixed precision, grad accumulation: 2
+2026-01-27 03:23:42,365 - root - 混淆矩阵:
+[[ 0  1 11]
+ [ 0  3 16]
+ [ 0  0  0]]
+2026-01-27 03:23:42,366 - root - Epoch 1: train_loss: 1.8693, train_acc: 0.1721, dev_loss: 0.9976, dev_acc: 0.0968, f1_weighted: 0.1599, lr: 0.000500, time: 0.1s
+2026-01-27 03:23:42,423 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:42,423 - root - Epoch 2: train_loss: 1.9010, train_acc: 0.0984, dev_loss: 1.0903, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000498, time: 0.1s
+2026-01-27 03:23:42,480 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:42,480 - root - Epoch 3: train_loss: 1.8097, train_acc: 0.1311, dev_loss: 1.1227, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000496, time: 0.1s
+2026-01-27 03:23:42,543 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:42,543 - root - Epoch 4: train_loss: 1.7844, train_acc: 0.2049, dev_loss: 1.1659, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000492, time: 0.1s
+2026-01-27 03:23:42,600 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:42,601 - root - Epoch 5: train_loss: 1.7585, train_acc: 0.1393, dev_loss: 1.1877, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000488, time: 0.1s
+2026-01-27 03:23:42,657 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:42,657 - root - Epoch 6: train_loss: 1.9431, train_acc: 0.0738, dev_loss: 1.2539, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000482, time: 0.1s
+2026-01-27 03:23:42,714 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:42,715 - root - Epoch 7: train_loss: 1.7862, train_acc: 0.0738, dev_loss: 1.2650, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000476, time: 0.1s
+2026-01-27 03:23:42,771 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:42,772 - root - Epoch 8: train_loss: 1.8021, train_acc: 0.1311, dev_loss: 1.2368, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000469, time: 0.1s
+2026-01-27 03:23:42,828 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:42,828 - root - Epoch 9: train_loss: 1.8343, train_acc: 0.1311, dev_loss: 1.2570, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000461, time: 0.1s
+2026-01-27 03:23:42,886 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:42,886 - root - Epoch 10: train_loss: 1.8085, train_acc: 0.1066, dev_loss: 1.1821, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000452, time: 0.1s
+2026-01-27 03:23:42,944 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:42,944 - root - Epoch 11: train_loss: 1.9482, train_acc: 0.1230, dev_loss: 1.1566, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000443, time: 0.1s
+2026-01-27 03:23:43,001 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,001 - root - Epoch 12: train_loss: 1.8249, train_acc: 0.1148, dev_loss: 1.0846, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000432, time: 0.1s
+2026-01-27 03:23:43,059 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,059 - root - Epoch 13: train_loss: 1.7925, train_acc: 0.1557, dev_loss: 1.1191, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000421, time: 0.1s
+2026-01-27 03:23:43,115 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,115 - root - Epoch 14: train_loss: 1.6728, train_acc: 0.1721, dev_loss: 1.1539, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000409, time: 0.1s
+2026-01-27 03:23:43,173 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,173 - root - Epoch 15: train_loss: 1.7423, train_acc: 0.1148, dev_loss: 1.2326, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000397, time: 0.1s
+2026-01-27 03:23:43,231 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,232 - root - Epoch 16: train_loss: 1.7491, train_acc: 0.1475, dev_loss: 1.1644, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000384, time: 0.1s
+2026-01-27 03:23:43,290 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,291 - root - Epoch 17: train_loss: 1.7711, train_acc: 0.0984, dev_loss: 1.1708, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000370, time: 0.1s
+2026-01-27 03:23:43,347 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,347 - root - Epoch 18: train_loss: 1.6576, train_acc: 0.1721, dev_loss: 1.1598, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000356, time: 0.1s
+2026-01-27 03:23:43,404 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,404 - root - Epoch 19: train_loss: 1.7328, train_acc: 0.1393, dev_loss: 1.1237, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000342, time: 0.1s
+2026-01-27 03:23:43,462 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,462 - root - Epoch 20: train_loss: 1.6844, train_acc: 0.0902, dev_loss: 1.1951, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000327, time: 0.1s
+2026-01-27 03:23:43,519 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,519 - root - Epoch 21: train_loss: 1.7060, train_acc: 0.1475, dev_loss: 1.0828, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000312, time: 0.1s
+2026-01-27 03:23:43,576 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,576 - root - Epoch 22: train_loss: 1.6900, train_acc: 0.1393, dev_loss: 1.0990, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000297, time: 0.1s
+2026-01-27 03:23:43,633 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,633 - root - Epoch 23: train_loss: 1.6824, train_acc: 0.1311, dev_loss: 1.0751, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000281, time: 0.1s
+2026-01-27 03:23:43,690 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,690 - root - Epoch 24: train_loss: 1.7285, train_acc: 0.1230, dev_loss: 1.1640, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000266, time: 0.1s
+2026-01-27 03:23:43,748 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,748 - root - Epoch 25: train_loss: 1.7083, train_acc: 0.1967, dev_loss: 1.1506, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000250, time: 0.1s
+2026-01-27 03:23:43,804 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,805 - root - Epoch 26: train_loss: 1.6856, train_acc: 0.1639, dev_loss: 1.2175, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000234, time: 0.1s
+2026-01-27 03:23:43,862 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,862 - root - Epoch 27: train_loss: 1.7765, train_acc: 0.0984, dev_loss: 1.1889, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000219, time: 0.1s
+2026-01-27 03:23:43,918 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,918 - root - Epoch 28: train_loss: 1.6664, train_acc: 0.1885, dev_loss: 1.0837, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000203, time: 0.1s
+2026-01-27 03:23:43,975 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:43,975 - root - Epoch 29: train_loss: 1.6765, train_acc: 0.0902, dev_loss: 1.1572, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000188, time: 0.1s
+2026-01-27 03:23:44,033 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:44,033 - root - Epoch 30: train_loss: 1.6515, train_acc: 0.1311, dev_loss: 1.1515, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000173, time: 0.1s
+2026-01-27 03:23:44,090 - root - 混淆矩阵:
+[[ 0  0 12]
+ [ 0  0 19]
+ [ 0  0  0]]
+2026-01-27 03:23:44,090 - root - Epoch 31: train_loss: 1.6550, train_acc: 0.1639, dev_loss: 1.0656, dev_acc: 0.0000, f1_weighted: 0.0000, lr: 0.000158, time: 0.1s
+2026-01-27 03:23:44,090 - root - Early Stopped. best_epoch: 1, best_dev_acc: 0.0968, best_f1: 0.1599
+2026-01-27 03:23:44,091 - root - Training finished. best_epoch: 1, best_dev_acc: 0.0968, best_f1: 0.1599
+2026-01-27 03:23:44,102 - root - 混淆矩阵:
+[[ 0  0 15]
+ [ 0  0 23]
+ [ 0  0  0]]
+2026-01-27 03:23:44,102 - root - rotated0 Seed 2027 Fold 5 Test Results - acc: 0.0000, f1_weighted: 0.0000, kappa: 0.0000, precision: 0.0000

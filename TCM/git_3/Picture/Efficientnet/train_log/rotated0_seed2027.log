@@ -1,0 +1,300 @@
+2026-01-26 10:41:22,025 - root - INFO - 
+==================== Start Training (rotated0, seed=2027) ====================
+2026-01-26 10:41:22,025 - root - INFO - 
+----- rotated0 Seed 2027 Fold 1 -----
+2026-01-26 10:41:22,028 - root - INFO - 加载特征数: 191
+2026-01-26 10:41:22,028 - root - INFO - 有效样本数: 191, 类别分布: [ 76 115]
+2026-01-26 10:41:22,030 - root - INFO - 训练集: 129, 验证集: 23, 测试集: 39
+2026-01-26 10:41:22,031 - root - INFO - train dataset - samples: 129, classes: [0 1]
+2026-01-26 10:41:22,032 - root - INFO - val dataset - samples: 23, classes: [0 1]
+2026-01-26 10:41:22,032 - root - INFO - test dataset - samples: 39, classes: [0 1]
+2026-01-26 10:41:22,032 - root - INFO - 当前特征输入维度: 320
+2026-01-26 10:41:22,045 - root - INFO - Training on cuda
+2026-01-26 10:41:22,123 - root - ERROR - 训练失败: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])
+Traceback (most recent call last):
+  File "fracture_estimate.py", line 591, in main
+    trained_net, best_dev_acc, best_epoch = train_model(
+  File "fracture_estimate.py", line 444, in train_model
+    y_hat = net(x)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "fracture_estimate.py", line 123, in forward
+    x = self.backbone(x)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/container.py", line 217, in forward
+    input = module(input)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "fracture_estimate.py", line 73, in forward
+    out = self.bn1(out)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/batchnorm.py", line 171, in forward
+    return F.batch_norm(
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/functional.py", line 2448, in batch_norm
+    _verify_batch_size(input.size())
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/functional.py", line 2416, in _verify_batch_size
+    raise ValueError("Expected more than 1 value per channel when training, got input size {}".format(size))
+ValueError: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])
+2026-01-26 10:41:22,123 - root - INFO - 
+----- rotated0 Seed 2027 Fold 2 -----
+2026-01-26 10:41:22,126 - root - INFO - 加载特征数: 191
+2026-01-26 10:41:22,126 - root - INFO - 有效样本数: 191, 类别分布: [ 76 115]
+2026-01-26 10:41:22,128 - root - INFO - 训练集: 130, 验证集: 23, 测试集: 38
+2026-01-26 10:41:22,129 - root - INFO - train dataset - samples: 130, classes: [0 1]
+2026-01-26 10:41:22,130 - root - INFO - val dataset - samples: 23, classes: [0 1]
+2026-01-26 10:41:22,130 - root - INFO - test dataset - samples: 38, classes: [0 1]
+2026-01-26 10:41:22,130 - root - INFO - 当前特征输入维度: 320
+2026-01-26 10:41:22,143 - root - INFO - Training on cuda
+2026-01-26 10:41:22,230 - root - INFO - 预测分布: [ 9 14  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:22,230 - root - INFO - Epoch 1: train_loss: 0.9735, train_acc: 0.5538, dev_loss: 0.9683, dev_acc: 0.7391, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:22,328 - root - INFO - 预测分布: [13 10  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:22,328 - root - INFO - Epoch 2: train_loss: 0.6071, train_acc: 0.7462, dev_loss: 1.0438, dev_acc: 0.6522, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:22,444 - root - INFO - 预测分布: [13 10  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:22,444 - root - INFO - Epoch 3: train_loss: 0.3750, train_acc: 0.8692, dev_loss: 0.9478, dev_acc: 0.6522, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:22,538 - root - INFO - 预测分布: [14  9  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:22,539 - root - INFO - Epoch 4: train_loss: 0.3598, train_acc: 0.8615, dev_loss: 0.8352, dev_acc: 0.6957, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:22,628 - root - INFO - 预测分布: [11 12  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:22,628 - root - INFO - Epoch 5: train_loss: 0.1832, train_acc: 0.9538, dev_loss: 1.2131, dev_acc: 0.6522, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:22,718 - root - INFO - 预测分布: [11 12  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:22,719 - root - INFO - Epoch 6: train_loss: 0.1570, train_acc: 0.9385, dev_loss: 0.8980, dev_acc: 0.7391, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:22,811 - root - INFO - 预测分布: [13 10  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:22,811 - root - INFO - Epoch 7: train_loss: 0.1502, train_acc: 0.9615, dev_loss: 1.2621, dev_acc: 0.6522, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:22,903 - root - INFO - 预测分布: [13 10  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:22,903 - root - INFO - Epoch 8: train_loss: 0.3525, train_acc: 0.9077, dev_loss: 1.3389, dev_acc: 0.6522, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:22,993 - root - INFO - 预测分布: [12 11  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:22,993 - root - INFO - Epoch 9: train_loss: 0.0835, train_acc: 0.9692, dev_loss: 1.2429, dev_acc: 0.6087, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:23,084 - root - INFO - 预测分布: [12 11  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:23,085 - root - INFO - Epoch 10: train_loss: 0.0729, train_acc: 0.9846, dev_loss: 0.9820, dev_acc: 0.6957, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:23,175 - root - INFO - 预测分布: [13 10  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:23,175 - root - INFO - Epoch 11: train_loss: 0.0173, train_acc: 1.0000, dev_loss: 1.0066, dev_acc: 0.7391, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:23,282 - root - INFO - 预测分布: [12 11  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:23,282 - root - INFO - Epoch 12: train_loss: 0.0645, train_acc: 0.9846, dev_loss: 1.0279, dev_acc: 0.6957, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:23,403 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:23,403 - root - INFO - Epoch 13: train_loss: 0.1054, train_acc: 0.9846, dev_loss: 1.1693, dev_acc: 0.6957, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:23,496 - root - INFO - 预测分布: [11 12  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:23,496 - root - INFO - Epoch 14: train_loss: 0.0380, train_acc: 0.9846, dev_loss: 1.1677, dev_acc: 0.6522, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:23,583 - root - INFO - 预测分布: [12 11  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:23,584 - root - INFO - Epoch 15: train_loss: 0.0255, train_acc: 1.0000, dev_loss: 1.2297, dev_acc: 0.6957, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:23,671 - root - INFO - 预测分布: [12 11  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:23,671 - root - INFO - Epoch 16: train_loss: 0.0166, train_acc: 1.0000, dev_loss: 1.1110, dev_acc: 0.6087, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:23,762 - root - INFO - 预测分布: [11 12  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:23,762 - root - INFO - Epoch 17: train_loss: 0.0563, train_acc: 0.9846, dev_loss: 1.2862, dev_acc: 0.6522, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:23,853 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:23,853 - root - INFO - Epoch 18: train_loss: 0.0512, train_acc: 0.9846, dev_loss: 1.3743, dev_acc: 0.6087, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:23,958 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:23,959 - root - INFO - Epoch 19: train_loss: 0.0394, train_acc: 0.9923, dev_loss: 1.4651, dev_acc: 0.6087, lr: 0.000125, time: 0.1s
+2026-01-26 10:41:24,050 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:24,050 - root - INFO - Epoch 20: train_loss: 0.0164, train_acc: 1.0000, dev_loss: 1.4748, dev_acc: 0.6087, lr: 0.000125, time: 0.1s
+2026-01-26 10:41:24,139 - root - INFO - 预测分布: [12 11  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:24,139 - root - INFO - Epoch 21: train_loss: 0.0310, train_acc: 0.9923, dev_loss: 1.3404, dev_acc: 0.6957, lr: 0.000125, time: 0.1s
+2026-01-26 10:41:24,139 - root - INFO - Early Stopped. best_epoch: 1, best_dev_acc: 0.7391
+2026-01-26 10:41:24,141 - root - INFO - Training finished. best_epoch: 1, best_dev_acc: 0.7391
+2026-01-26 10:41:24,150 - root - INFO - 预测分布: [15 23  0], 真实分布: [15 23  0]
+2026-01-26 10:41:24,155 - root - INFO - Fold 2 Test Results - acc: 0.6316, f1_weighted: 0.6316, kappa: 0.2290
+2026-01-26 10:41:24,155 - root - INFO - 
+----- rotated0 Seed 2027 Fold 3 -----
+2026-01-26 10:41:24,158 - root - INFO - 加载特征数: 191
+2026-01-26 10:41:24,158 - root - INFO - 有效样本数: 191, 类别分布: [ 76 115]
+2026-01-26 10:41:24,160 - root - INFO - 训练集: 130, 验证集: 23, 测试集: 38
+2026-01-26 10:41:24,161 - root - INFO - train dataset - samples: 130, classes: [0 1]
+2026-01-26 10:41:24,161 - root - INFO - val dataset - samples: 23, classes: [0 1]
+2026-01-26 10:41:24,161 - root - INFO - test dataset - samples: 38, classes: [0 1]
+2026-01-26 10:41:24,162 - root - INFO - 当前特征输入维度: 320
+2026-01-26 10:41:24,174 - root - INFO - Training on cuda
+2026-01-26 10:41:24,261 - root - INFO - 预测分布: [7 8 8], 真实分布: [ 9 14  0]
+2026-01-26 10:41:24,261 - root - INFO - Epoch 1: train_loss: 1.5086, train_acc: 0.2692, dev_loss: 1.1408, dev_acc: 0.3478, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:24,352 - root - INFO - 预测分布: [ 9 13  1], 真实分布: [ 9 14  0]
+2026-01-26 10:41:24,352 - root - INFO - Epoch 2: train_loss: 0.9024, train_acc: 0.5615, dev_loss: 1.0322, dev_acc: 0.5652, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:24,463 - root - INFO - 预测分布: [ 9 14  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:24,463 - root - INFO - Epoch 3: train_loss: 0.6481, train_acc: 0.7538, dev_loss: 1.0635, dev_acc: 0.6522, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:24,556 - root - INFO - 预测分布: [ 9 14  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:24,556 - root - INFO - Epoch 4: train_loss: 0.3933, train_acc: 0.8846, dev_loss: 1.3986, dev_acc: 0.5652, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:24,647 - root - INFO - 预测分布: [ 8 15  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:24,647 - root - INFO - Epoch 5: train_loss: 0.3809, train_acc: 0.8692, dev_loss: 1.6577, dev_acc: 0.5217, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:24,738 - root - INFO - 预测分布: [ 8 15  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:24,738 - root - INFO - Epoch 6: train_loss: 0.4037, train_acc: 0.8923, dev_loss: 1.6806, dev_acc: 0.6087, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:24,829 - root - INFO - 预测分布: [ 7 16  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:24,829 - root - INFO - Epoch 7: train_loss: 0.1235, train_acc: 0.9769, dev_loss: 1.8502, dev_acc: 0.6522, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:24,920 - root - INFO - 预测分布: [ 9 14  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:24,920 - root - INFO - Epoch 8: train_loss: 0.2082, train_acc: 0.9462, dev_loss: 2.0224, dev_acc: 0.5652, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:25,011 - root - INFO - 预测分布: [ 9 14  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:25,011 - root - INFO - Epoch 9: train_loss: 0.1174, train_acc: 0.9538, dev_loss: 1.8317, dev_acc: 0.5652, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:25,104 - root - INFO - 预测分布: [11 12  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:25,104 - root - INFO - Epoch 10: train_loss: 0.1204, train_acc: 0.9615, dev_loss: 2.2407, dev_acc: 0.5652, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:25,195 - root - INFO - 预测分布: [ 8 15  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:25,195 - root - INFO - Epoch 11: train_loss: 0.0911, train_acc: 0.9615, dev_loss: 1.5723, dev_acc: 0.6957, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:25,285 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:25,285 - root - INFO - Epoch 12: train_loss: 0.1791, train_acc: 0.9692, dev_loss: 1.7727, dev_acc: 0.6957, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:25,375 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:25,375 - root - INFO - Epoch 13: train_loss: 0.1522, train_acc: 0.9538, dev_loss: 1.8071, dev_acc: 0.6957, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:25,466 - root - INFO - 预测分布: [ 9 14  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:25,466 - root - INFO - Epoch 14: train_loss: 0.0754, train_acc: 0.9923, dev_loss: 1.6116, dev_acc: 0.6522, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:25,564 - root - INFO - 预测分布: [11 12  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:25,564 - root - INFO - Epoch 15: train_loss: 0.1672, train_acc: 0.9385, dev_loss: 1.6277, dev_acc: 0.6522, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:25,656 - root - INFO - 预测分布: [12 11  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:25,656 - root - INFO - Epoch 16: train_loss: 0.1216, train_acc: 0.9769, dev_loss: 2.0167, dev_acc: 0.6087, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:25,743 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:25,743 - root - INFO - Epoch 17: train_loss: 0.1640, train_acc: 0.9538, dev_loss: 1.6717, dev_acc: 0.6957, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:25,833 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:25,834 - root - INFO - Epoch 18: train_loss: 0.1228, train_acc: 0.9615, dev_loss: 1.7475, dev_acc: 0.6957, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:25,924 - root - INFO - 预测分布: [ 9 14  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:25,924 - root - INFO - Epoch 19: train_loss: 0.0430, train_acc: 0.9846, dev_loss: 1.7903, dev_acc: 0.6522, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:26,017 - root - INFO - 预测分布: [ 9 14  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:26,017 - root - INFO - Epoch 20: train_loss: 0.0311, train_acc: 0.9923, dev_loss: 1.7886, dev_acc: 0.6522, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:26,108 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:26,108 - root - INFO - Epoch 21: train_loss: 0.0918, train_acc: 0.9846, dev_loss: 1.8609, dev_acc: 0.6957, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:26,200 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:26,200 - root - INFO - Epoch 22: train_loss: 0.0193, train_acc: 0.9923, dev_loss: 1.7981, dev_acc: 0.6087, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:26,291 - root - INFO - 预测分布: [ 9 14  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:26,291 - root - INFO - Epoch 23: train_loss: 0.0559, train_acc: 0.9923, dev_loss: 1.8527, dev_acc: 0.6522, lr: 0.000125, time: 0.1s
+2026-01-26 10:41:26,382 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:26,382 - root - INFO - Epoch 24: train_loss: 0.0258, train_acc: 0.9923, dev_loss: 1.6217, dev_acc: 0.6087, lr: 0.000125, time: 0.1s
+2026-01-26 10:41:26,474 - root - INFO - 预测分布: [ 9 14  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:26,474 - root - INFO - Epoch 25: train_loss: 0.0383, train_acc: 0.9846, dev_loss: 1.7332, dev_acc: 0.6522, lr: 0.000125, time: 0.1s
+2026-01-26 10:41:26,566 - root - INFO - 预测分布: [ 9 14  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:26,566 - root - INFO - Epoch 26: train_loss: 0.0466, train_acc: 0.9846, dev_loss: 1.6354, dev_acc: 0.6522, lr: 0.000125, time: 0.1s
+2026-01-26 10:41:26,658 - root - INFO - 预测分布: [11 12  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:26,658 - root - INFO - Epoch 27: train_loss: 0.0118, train_acc: 1.0000, dev_loss: 1.6779, dev_acc: 0.6522, lr: 0.000125, time: 0.1s
+2026-01-26 10:41:26,749 - root - INFO - 预测分布: [ 9 14  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:26,750 - root - INFO - Epoch 28: train_loss: 0.0479, train_acc: 0.9769, dev_loss: 1.6575, dev_acc: 0.6522, lr: 0.000125, time: 0.1s
+2026-01-26 10:41:26,841 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:26,841 - root - INFO - Epoch 29: train_loss: 0.0650, train_acc: 0.9923, dev_loss: 1.7526, dev_acc: 0.6957, lr: 0.000063, time: 0.1s
+2026-01-26 10:41:26,932 - root - INFO - 预测分布: [ 9 14  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:26,932 - root - INFO - Epoch 30: train_loss: 0.0409, train_acc: 0.9923, dev_loss: 1.5955, dev_acc: 0.6522, lr: 0.000063, time: 0.1s
+2026-01-26 10:41:27,024 - root - INFO - 预测分布: [12 11  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:27,024 - root - INFO - Epoch 31: train_loss: 0.0440, train_acc: 0.9769, dev_loss: 1.8151, dev_acc: 0.6087, lr: 0.000063, time: 0.1s
+2026-01-26 10:41:27,024 - root - INFO - Early Stopped. best_epoch: 11, best_dev_acc: 0.6957
+2026-01-26 10:41:27,025 - root - INFO - Training finished. best_epoch: 11, best_dev_acc: 0.6957
+2026-01-26 10:41:27,035 - root - INFO - 预测分布: [21 17  0], 真实分布: [15 23  0]
+2026-01-26 10:41:27,040 - root - INFO - Fold 3 Test Results - acc: 0.6316, f1_weighted: 0.6346, kappa: 0.2791
+2026-01-26 10:41:27,040 - root - INFO - 
+----- rotated0 Seed 2027 Fold 4 -----
+2026-01-26 10:41:27,043 - root - INFO - 加载特征数: 191
+2026-01-26 10:41:27,043 - root - INFO - 有效样本数: 191, 类别分布: [ 76 115]
+2026-01-26 10:41:27,045 - root - INFO - 训练集: 130, 验证集: 23, 测试集: 38
+2026-01-26 10:41:27,046 - root - INFO - train dataset - samples: 130, classes: [0 1]
+2026-01-26 10:41:27,047 - root - INFO - val dataset - samples: 23, classes: [0 1]
+2026-01-26 10:41:27,047 - root - INFO - test dataset - samples: 38, classes: [0 1]
+2026-01-26 10:41:27,047 - root - INFO - 当前特征输入维度: 320
+2026-01-26 10:41:27,060 - root - INFO - Training on cuda
+2026-01-26 10:41:27,145 - root - INFO - 预测分布: [14  6  3], 真实分布: [ 9 14  0]
+2026-01-26 10:41:27,145 - root - INFO - Epoch 1: train_loss: 1.0127, train_acc: 0.4846, dev_loss: 0.9486, dev_acc: 0.5217, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:27,235 - root - INFO - 预测分布: [11 10  2], 真实分布: [ 9 14  0]
+2026-01-26 10:41:27,235 - root - INFO - Epoch 2: train_loss: 0.7535, train_acc: 0.7077, dev_loss: 1.0059, dev_acc: 0.6522, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:27,326 - root - INFO - 预测分布: [ 8 15  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:27,326 - root - INFO - Epoch 3: train_loss: 0.5218, train_acc: 0.8308, dev_loss: 0.8602, dev_acc: 0.6957, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:27,418 - root - INFO - 预测分布: [ 7 16  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:27,418 - root - INFO - Epoch 4: train_loss: 0.3704, train_acc: 0.8769, dev_loss: 0.9269, dev_acc: 0.6522, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:27,511 - root - INFO - 预测分布: [11 12  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:27,511 - root - INFO - Epoch 5: train_loss: 0.3018, train_acc: 0.8769, dev_loss: 1.0757, dev_acc: 0.6522, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:27,596 - root - INFO - 预测分布: [ 9 14  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:27,597 - root - INFO - Epoch 6: train_loss: 0.2755, train_acc: 0.9077, dev_loss: 0.9583, dev_acc: 0.8261, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:27,656 - root - INFO - 预测分布: [11 12  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:27,656 - root - INFO - Epoch 7: train_loss: 0.1736, train_acc: 0.9308, dev_loss: 0.8769, dev_acc: 0.7391, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:27,715 - root - INFO - 预测分布: [ 8 15  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:27,715 - root - INFO - Epoch 8: train_loss: 0.2245, train_acc: 0.9000, dev_loss: 1.2035, dev_acc: 0.7826, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:27,774 - root - INFO - 预测分布: [12 11  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:27,774 - root - INFO - Epoch 9: train_loss: 0.2528, train_acc: 0.9538, dev_loss: 1.0734, dev_acc: 0.6957, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:27,832 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:27,832 - root - INFO - Epoch 10: train_loss: 0.2061, train_acc: 0.9231, dev_loss: 1.1596, dev_acc: 0.7826, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:27,891 - root - INFO - 预测分布: [ 8 15  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:27,891 - root - INFO - Epoch 11: train_loss: 0.0634, train_acc: 0.9923, dev_loss: 0.8453, dev_acc: 0.7826, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:27,950 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:27,950 - root - INFO - Epoch 12: train_loss: 0.2687, train_acc: 0.9231, dev_loss: 1.0973, dev_acc: 0.7826, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:28,009 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:28,009 - root - INFO - Epoch 13: train_loss: 0.0524, train_acc: 0.9769, dev_loss: 1.0406, dev_acc: 0.7826, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:28,068 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:28,068 - root - INFO - Epoch 14: train_loss: 0.0794, train_acc: 0.9692, dev_loss: 1.0357, dev_acc: 0.7826, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:28,126 - root - INFO - 预测分布: [ 8 15  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:28,126 - root - INFO - Epoch 15: train_loss: 0.0260, train_acc: 0.9923, dev_loss: 1.0552, dev_acc: 0.7826, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:28,186 - root - INFO - 预测分布: [ 9 14  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:28,186 - root - INFO - Epoch 16: train_loss: 0.0300, train_acc: 0.9923, dev_loss: 1.1531, dev_acc: 0.7391, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:28,244 - root - INFO - 预测分布: [ 9 14  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:28,245 - root - INFO - Epoch 17: train_loss: 0.0198, train_acc: 1.0000, dev_loss: 0.9828, dev_acc: 0.7391, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:28,303 - root - INFO - 预测分布: [ 8 15  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:28,303 - root - INFO - Epoch 18: train_loss: 0.1346, train_acc: 0.9769, dev_loss: 1.0733, dev_acc: 0.7826, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:28,365 - root - INFO - 预测分布: [ 8 15  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:28,365 - root - INFO - Epoch 19: train_loss: 0.0419, train_acc: 0.9923, dev_loss: 1.1437, dev_acc: 0.7826, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:28,450 - root - INFO - 预测分布: [ 8 15  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:28,450 - root - INFO - Epoch 20: train_loss: 0.0347, train_acc: 0.9923, dev_loss: 1.0828, dev_acc: 0.7826, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:28,541 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:28,541 - root - INFO - Epoch 21: train_loss: 0.0434, train_acc: 0.9846, dev_loss: 1.0784, dev_acc: 0.7826, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:28,630 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:28,630 - root - INFO - Epoch 22: train_loss: 0.0459, train_acc: 0.9923, dev_loss: 1.1618, dev_acc: 0.7826, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:28,719 - root - INFO - 预测分布: [10 13  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:28,719 - root - INFO - Epoch 23: train_loss: 0.0785, train_acc: 0.9923, dev_loss: 1.1434, dev_acc: 0.7826, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:28,806 - root - INFO - 预测分布: [ 9 14  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:28,806 - root - INFO - Epoch 24: train_loss: 0.1121, train_acc: 0.9692, dev_loss: 1.0871, dev_acc: 0.7391, lr: 0.000125, time: 0.1s
+2026-01-26 10:41:28,897 - root - INFO - 预测分布: [ 7 16  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:28,897 - root - INFO - Epoch 25: train_loss: 0.0611, train_acc: 0.9923, dev_loss: 1.0411, dev_acc: 0.7391, lr: 0.000125, time: 0.1s
+2026-01-26 10:41:28,999 - root - INFO - 预测分布: [ 7 16  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:29,000 - root - INFO - Epoch 26: train_loss: 0.0589, train_acc: 0.9923, dev_loss: 1.1336, dev_acc: 0.7391, lr: 0.000125, time: 0.1s
+2026-01-26 10:41:29,000 - root - INFO - Early Stopped. best_epoch: 6, best_dev_acc: 0.8261
+2026-01-26 10:41:29,001 - root - INFO - Training finished. best_epoch: 6, best_dev_acc: 0.8261
+2026-01-26 10:41:29,010 - root - INFO - 预测分布: [10 28  0], 真实分布: [15 23  0]
+2026-01-26 10:41:29,015 - root - INFO - Fold 4 Test Results - acc: 0.8158, f1_weighted: 0.8064, kappa: 0.5908
+2026-01-26 10:41:29,015 - root - INFO - 
+----- rotated0 Seed 2027 Fold 5 -----
+2026-01-26 10:41:29,018 - root - INFO - 加载特征数: 191
+2026-01-26 10:41:29,019 - root - INFO - 有效样本数: 191, 类别分布: [ 76 115]
+2026-01-26 10:41:29,020 - root - INFO - 训练集: 130, 验证集: 23, 测试集: 38
+2026-01-26 10:41:29,021 - root - INFO - train dataset - samples: 130, classes: [0 1]
+2026-01-26 10:41:29,022 - root - INFO - val dataset - samples: 23, classes: [0 1]
+2026-01-26 10:41:29,022 - root - INFO - test dataset - samples: 38, classes: [0 1]
+2026-01-26 10:41:29,022 - root - INFO - 当前特征输入维度: 320
+2026-01-26 10:41:29,035 - root - INFO - Training on cuda
+2026-01-26 10:41:29,122 - root - INFO - 预测分布: [14  9  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:29,122 - root - INFO - Epoch 1: train_loss: 1.2114, train_acc: 0.4385, dev_loss: 0.9569, dev_acc: 0.5217, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:29,213 - root - INFO - 预测分布: [13 10  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:29,213 - root - INFO - Epoch 2: train_loss: 0.8333, train_acc: 0.6846, dev_loss: 0.6507, dev_acc: 0.7391, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:29,305 - root - INFO - 预测分布: [14  9  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:29,305 - root - INFO - Epoch 3: train_loss: 0.6002, train_acc: 0.7462, dev_loss: 0.9643, dev_acc: 0.6087, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:29,405 - root - INFO - 预测分布: [13 10  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:29,406 - root - INFO - Epoch 4: train_loss: 0.3072, train_acc: 0.8923, dev_loss: 1.1772, dev_acc: 0.5652, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:29,506 - root - INFO - 预测分布: [12 11  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:29,506 - root - INFO - Epoch 5: train_loss: 0.2845, train_acc: 0.9154, dev_loss: 1.1445, dev_acc: 0.6957, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:29,598 - root - INFO - 预测分布: [12 11  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:29,598 - root - INFO - Epoch 6: train_loss: 0.2115, train_acc: 0.9385, dev_loss: 1.1912, dev_acc: 0.6957, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:29,692 - root - INFO - 预测分布: [13 10  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:29,692 - root - INFO - Epoch 7: train_loss: 0.1035, train_acc: 0.9692, dev_loss: 1.7049, dev_acc: 0.5652, lr: 0.001000, time: 0.1s
+2026-01-26 10:41:29,782 - root - INFO - 预测分布: [14  9  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:29,782 - root - INFO - Epoch 8: train_loss: 0.1674, train_acc: 0.9692, dev_loss: 2.0235, dev_acc: 0.5217, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:29,872 - root - INFO - 预测分布: [14  9  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:29,872 - root - INFO - Epoch 9: train_loss: 0.1747, train_acc: 0.9462, dev_loss: 1.5818, dev_acc: 0.6087, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:29,964 - root - INFO - 预测分布: [15  8  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:29,964 - root - INFO - Epoch 10: train_loss: 0.0859, train_acc: 0.9692, dev_loss: 1.5002, dev_acc: 0.5652, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:30,057 - root - INFO - 预测分布: [12 11  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:30,057 - root - INFO - Epoch 11: train_loss: 0.0330, train_acc: 0.9923, dev_loss: 1.0096, dev_acc: 0.6957, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:30,148 - root - INFO - 预测分布: [12 11  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:30,148 - root - INFO - Epoch 12: train_loss: 0.0402, train_acc: 0.9923, dev_loss: 1.3804, dev_acc: 0.6957, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:30,258 - root - INFO - 预测分布: [12 11  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:30,258 - root - INFO - Epoch 13: train_loss: 0.0531, train_acc: 0.9923, dev_loss: 1.6547, dev_acc: 0.6087, lr: 0.000500, time: 0.1s
+2026-01-26 10:41:30,350 - root - INFO - 预测分布: [14  9  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:30,351 - root - INFO - Epoch 14: train_loss: 0.0377, train_acc: 0.9923, dev_loss: 1.6941, dev_acc: 0.6087, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:30,442 - root - INFO - 预测分布: [12 11  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:30,442 - root - INFO - Epoch 15: train_loss: 0.0143, train_acc: 1.0000, dev_loss: 1.4345, dev_acc: 0.6087, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:30,533 - root - INFO - 预测分布: [13 10  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:30,533 - root - INFO - Epoch 16: train_loss: 0.0170, train_acc: 1.0000, dev_loss: 1.6002, dev_acc: 0.5652, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:30,625 - root - INFO - 预测分布: [15  8  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:30,625 - root - INFO - Epoch 17: train_loss: 0.0542, train_acc: 0.9923, dev_loss: 1.3896, dev_acc: 0.5652, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:30,716 - root - INFO - 预测分布: [15  8  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:30,716 - root - INFO - Epoch 18: train_loss: 0.0715, train_acc: 0.9846, dev_loss: 1.4526, dev_acc: 0.5652, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:30,809 - root - INFO - 预测分布: [14  9  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:30,809 - root - INFO - Epoch 19: train_loss: 0.0453, train_acc: 0.9923, dev_loss: 1.3942, dev_acc: 0.6087, lr: 0.000250, time: 0.1s
+2026-01-26 10:41:30,901 - root - INFO - 预测分布: [14  9  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:30,901 - root - INFO - Epoch 20: train_loss: 0.0363, train_acc: 0.9923, dev_loss: 1.4283, dev_acc: 0.6087, lr: 0.000125, time: 0.1s
+2026-01-26 10:41:30,992 - root - INFO - 预测分布: [13 10  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:30,992 - root - INFO - Epoch 21: train_loss: 0.0613, train_acc: 0.9692, dev_loss: 1.3849, dev_acc: 0.6522, lr: 0.000125, time: 0.1s
+2026-01-26 10:41:31,083 - root - INFO - 预测分布: [11 12  0], 真实分布: [ 9 14  0]
+2026-01-26 10:41:31,083 - root - INFO - Epoch 22: train_loss: 0.0537, train_acc: 0.9923, dev_loss: 1.2832, dev_acc: 0.7391, lr: 0.000125, time: 0.1s
+2026-01-26 10:41:31,083 - root - INFO - Early Stopped. best_epoch: 2, best_dev_acc: 0.7391
+2026-01-26 10:41:31,084 - root - INFO - Training finished. best_epoch: 2, best_dev_acc: 0.7391
+2026-01-26 10:41:31,094 - root - INFO - 预测分布: [12 26  0], 真实分布: [15 23  0]
+2026-01-26 10:41:31,099 - root - INFO - Fold 5 Test Results - acc: 0.6053, f1_weighted: 0.5954, kappa: 0.1441
+2026-01-26 10:41:31,099 - root - INFO - 
+Seed 2027 平均准确率: 0.6711 ± 0.0843
+2026-01-26 10:41:31,099 - root - INFO - 各折准确率: ['0.6316', '0.6316', '0.8158', '0.6053']
+2026-01-26 10:41:31,099 - root - INFO - 
+所有实验完成！结果已保存到: /home/zhangxiaohan/Picture/Efficientnet/rotated0_result.csv

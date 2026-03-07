@@ -1,0 +1,11 @@
+acc,f1,prec,rec,weighted_f1,weighted_prec,weighted_rec,eval_f1,dataset,method,text_backbone,seed,log_id,eval_monitor,nheads,n_levels,attn_dropout,attn_dropout_v,attn_dropout_a,grad_clip,conv1d_kernel_size_l,conv1d_kernel_size_v,conv1d_kernel_size_a,lr
+58.95,50.38,52.52,49.58,58.31,58.4,58.95,0.4985,MELD,mult,bert-base-uncased,0,mult_MELD_multi-class_0_2025-12-08-14-50-14,f1,8,8,0,0.2,0.2,0.5,5,1,1,2.9999999999999997e-05
+55.66,48.95,51.25,48.99,55.61,57.37,55.66,0.5118,MELD,mult,bert-base-uncased,1,mult_MELD_multi-class_1_2025-12-08-15-42-46,f1,8,8,0,0.2,0.2,0.5,5,1,1,3e-05
+58.37,53.46,55.97,52.44,58.24,58.75,58.37,0.5042,MELD,mult,bert-base-uncased,2,mult_MELD_multi-class_2_2025-12-08-16-39-32,f1,8,8,0,0.2,0.2,0.5,5,1,1,2.9999999999999997e-05
+59.47,52.03,54.52,52.82,58.49,58.74,59.47,0.5156,MELD,mult,bert-base-uncased,3,mult_MELD_multi-class_3_2025-12-08-18-07-24,f1,8,8,0,0.2,0.2,0.5,5,1,1,3e-05
+59.36,51.01,52.83,51.01,57.94,58.09,59.36,0.5389,MELD,mult,bert-base-uncased,4,mult_MELD_multi-class_4_2025-12-08-19-24-10,f1,8,8,0,0.2,0.2,0.5,5,1,1,2.9999999999999997e-05
+58.58,50.57,49.88,53.28,57.97,58.25,58.58,0.5116,MELD,mult,bert-base-uncased,5,mult_MELD_multi-class_5_2025-12-08-20-52-46,f1,8,8,0,0.2,0.2,0.5,5,1,1,3e-05
+60.77,50.86,51.78,51.72,59.0,58.84,60.77,0.4983,MELD,mult,bert-base-uncased,6,mult_MELD_multi-class_6_2025-12-08-22-20-36,f1,8,8,0,0.2,0.2,0.5,5,1,1,2.9999999999999997e-05
+59.68,49.69,51.84,49.62,57.92,58.25,59.68,0.5109,MELD,mult,bert-base-uncased,7,mult_MELD_multi-class_7_2025-12-08-23-34-11,f1,8,8,0,0.2,0.2,0.5,5,1,1,3e-05
+58.95,50.75,54.21,49.18,58.39,58.63,58.95,0.5253,MELD,mult,bert-base-uncased,8,mult_MELD_multi-class_8_2025-12-09-00-46-47,f1,8,8,0,0.2,0.2,0.5,5,1,1,2.9999999999999997e-05
+56.39,50.5,54.34,50.91,55.48,60.09,56.39,0.4918,MELD,mult,bert-base-uncased,9,mult_MELD_multi-class_9_2025-12-09-02-35-03,f1,8,8,0,0.2,0.2,0.5,5,1,1,3e-05

@@ -1,0 +1,480 @@
+2026-01-26 10:25:23,443 - root - INFO - 
+==================== Start Training (closeup, seed=2023) ====================
+2026-01-26 10:25:23,443 - root - INFO - 
+----- closeup Seed 2023 Fold 1 -----
+2026-01-26 10:25:23,448 - root - INFO - 加载特征数: 73
+2026-01-26 10:25:23,448 - root - INFO - 有效样本数: 73, 类别分布: [ 0 47 26]
+2026-01-26 10:25:23,450 - root - INFO - 训练集: 49, 验证集: 9, 测试集: 15
+2026-01-26 10:25:23,451 - root - INFO - train dataset - samples: 49, classes: [1 2]
+2026-01-26 10:25:23,451 - root - INFO - val dataset - samples: 9, classes: [1 2]
+2026-01-26 10:25:23,452 - root - INFO - test dataset - samples: 15, classes: [1 2]
+2026-01-26 10:25:23,452 - root - INFO - 当前特征输入维度: 320
+2026-01-26 10:25:23,464 - root - INFO - Training on cuda
+2026-01-26 10:25:23,492 - root - ERROR - 训练失败: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])
+Traceback (most recent call last):
+  File "guizhou_estimate.py", line 591, in main
+    trained_net, best_dev_acc, best_epoch = train_model(
+  File "guizhou_estimate.py", line 444, in train_model
+    y_hat = net(x)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "guizhou_estimate.py", line 123, in forward
+    x = self.backbone(x)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/container.py", line 217, in forward
+    input = module(input)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "guizhou_estimate.py", line 73, in forward
+    out = self.bn1(out)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/batchnorm.py", line 171, in forward
+    return F.batch_norm(
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/functional.py", line 2448, in batch_norm
+    _verify_batch_size(input.size())
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/functional.py", line 2416, in _verify_batch_size
+    raise ValueError("Expected more than 1 value per channel when training, got input size {}".format(size))
+ValueError: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])
+2026-01-26 10:25:23,493 - root - INFO - 
+----- closeup Seed 2023 Fold 2 -----
+2026-01-26 10:25:23,497 - root - INFO - 加载特征数: 73
+2026-01-26 10:25:23,498 - root - INFO - 有效样本数: 73, 类别分布: [ 0 47 26]
+2026-01-26 10:25:23,500 - root - INFO - 训练集: 49, 验证集: 9, 测试集: 15
+2026-01-26 10:25:23,501 - root - INFO - train dataset - samples: 49, classes: [1 2]
+2026-01-26 10:25:23,501 - root - INFO - val dataset - samples: 9, classes: [1 2]
+2026-01-26 10:25:23,501 - root - INFO - test dataset - samples: 15, classes: [1 2]
+2026-01-26 10:25:23,501 - root - INFO - 当前特征输入维度: 320
+2026-01-26 10:25:23,514 - root - INFO - Training on cuda
+2026-01-26 10:25:23,542 - root - ERROR - 训练失败: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])
+Traceback (most recent call last):
+  File "guizhou_estimate.py", line 591, in main
+    trained_net, best_dev_acc, best_epoch = train_model(
+  File "guizhou_estimate.py", line 444, in train_model
+    y_hat = net(x)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "guizhou_estimate.py", line 123, in forward
+    x = self.backbone(x)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/container.py", line 217, in forward
+    input = module(input)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "guizhou_estimate.py", line 73, in forward
+    out = self.bn1(out)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/batchnorm.py", line 171, in forward
+    return F.batch_norm(
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/functional.py", line 2448, in batch_norm
+    _verify_batch_size(input.size())
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/functional.py", line 2416, in _verify_batch_size
+    raise ValueError("Expected more than 1 value per channel when training, got input size {}".format(size))
+ValueError: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])
+2026-01-26 10:25:23,542 - root - INFO - 
+----- closeup Seed 2023 Fold 3 -----
+2026-01-26 10:25:23,547 - root - INFO - 加载特征数: 73
+2026-01-26 10:25:23,547 - root - INFO - 有效样本数: 73, 类别分布: [ 0 47 26]
+2026-01-26 10:25:23,549 - root - INFO - 训练集: 49, 验证集: 9, 测试集: 15
+2026-01-26 10:25:23,550 - root - INFO - train dataset - samples: 49, classes: [1 2]
+2026-01-26 10:25:23,550 - root - INFO - val dataset - samples: 9, classes: [1 2]
+2026-01-26 10:25:23,551 - root - INFO - test dataset - samples: 15, classes: [1 2]
+2026-01-26 10:25:23,551 - root - INFO - 当前特征输入维度: 320
+2026-01-26 10:25:23,563 - root - INFO - Training on cuda
+2026-01-26 10:25:23,595 - root - ERROR - 训练失败: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])
+Traceback (most recent call last):
+  File "guizhou_estimate.py", line 591, in main
+    trained_net, best_dev_acc, best_epoch = train_model(
+  File "guizhou_estimate.py", line 444, in train_model
+    y_hat = net(x)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "guizhou_estimate.py", line 123, in forward
+    x = self.backbone(x)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/container.py", line 217, in forward
+    input = module(input)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "guizhou_estimate.py", line 73, in forward
+    out = self.bn1(out)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/batchnorm.py", line 171, in forward
+    return F.batch_norm(
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/functional.py", line 2448, in batch_norm
+    _verify_batch_size(input.size())
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/functional.py", line 2416, in _verify_batch_size
+    raise ValueError("Expected more than 1 value per channel when training, got input size {}".format(size))
+ValueError: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])
+2026-01-26 10:25:23,596 - root - INFO - 
+----- closeup Seed 2023 Fold 4 -----
+2026-01-26 10:25:23,608 - root - INFO - 加载特征数: 73
+2026-01-26 10:25:23,609 - root - INFO - 有效样本数: 73, 类别分布: [ 0 47 26]
+2026-01-26 10:25:23,612 - root - INFO - 训练集: 50, 验证集: 9, 测试集: 14
+2026-01-26 10:25:23,613 - root - INFO - train dataset - samples: 50, classes: [1 2]
+2026-01-26 10:25:23,614 - root - INFO - val dataset - samples: 9, classes: [1 2]
+2026-01-26 10:25:23,614 - root - INFO - test dataset - samples: 14, classes: [1 2]
+2026-01-26 10:25:23,615 - root - INFO - 当前特征输入维度: 320
+2026-01-26 10:25:23,641 - root - INFO - Training on cuda
+2026-01-26 10:25:23,697 - root - INFO - 预测分布: [0 5 4], 真实分布: [0 6 3]
+2026-01-26 10:25:23,697 - root - INFO - Epoch 1: train_loss: 0.9715, train_acc: 0.5000, dev_loss: 0.9658, dev_acc: 0.4444, lr: 0.001000, time: 0.1s
+2026-01-26 10:25:23,742 - root - INFO - 预测分布: [0 5 4], 真实分布: [0 6 3]
+2026-01-26 10:25:23,742 - root - INFO - Epoch 2: train_loss: 0.6375, train_acc: 0.6800, dev_loss: 0.9655, dev_acc: 0.4444, lr: 0.001000, time: 0.0s
+2026-01-26 10:25:23,783 - root - INFO - 预测分布: [0 5 4], 真实分布: [0 6 3]
+2026-01-26 10:25:23,784 - root - INFO - Epoch 3: train_loss: 0.5775, train_acc: 0.7200, dev_loss: 1.2588, dev_acc: 0.4444, lr: 0.001000, time: 0.0s
+2026-01-26 10:25:23,824 - root - INFO - 预测分布: [0 6 3], 真实分布: [0 6 3]
+2026-01-26 10:25:23,824 - root - INFO - Epoch 4: train_loss: 0.4381, train_acc: 0.8600, dev_loss: 1.2081, dev_acc: 0.5556, lr: 0.001000, time: 0.0s
+2026-01-26 10:25:23,883 - root - INFO - 预测分布: [0 6 3], 真实分布: [0 6 3]
+2026-01-26 10:25:23,883 - root - INFO - Epoch 5: train_loss: 0.4073, train_acc: 0.8600, dev_loss: 0.7102, dev_acc: 0.7778, lr: 0.001000, time: 0.1s
+2026-01-26 10:25:23,932 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:23,932 - root - INFO - Epoch 6: train_loss: 0.2206, train_acc: 0.8800, dev_loss: 0.5141, dev_acc: 0.8889, lr: 0.001000, time: 0.0s
+2026-01-26 10:25:23,976 - root - INFO - 预测分布: [0 6 3], 真实分布: [0 6 3]
+2026-01-26 10:25:23,976 - root - INFO - Epoch 7: train_loss: 0.1843, train_acc: 1.0000, dev_loss: 0.3098, dev_acc: 1.0000, lr: 0.001000, time: 0.0s
+2026-01-26 10:25:24,016 - root - INFO - 预测分布: [0 5 4], 真实分布: [0 6 3]
+2026-01-26 10:25:24,016 - root - INFO - Epoch 8: train_loss: 0.2150, train_acc: 0.9000, dev_loss: 0.3974, dev_acc: 0.8889, lr: 0.001000, time: 0.0s
+2026-01-26 10:25:24,054 - root - INFO - 预测分布: [0 4 5], 真实分布: [0 6 3]
+2026-01-26 10:25:24,054 - root - INFO - Epoch 9: train_loss: 0.1771, train_acc: 0.9400, dev_loss: 0.5073, dev_acc: 0.7778, lr: 0.001000, time: 0.0s
+2026-01-26 10:25:24,098 - root - INFO - 预测分布: [0 3 6], 真实分布: [0 6 3]
+2026-01-26 10:25:24,098 - root - INFO - Epoch 10: train_loss: 0.1424, train_acc: 0.9600, dev_loss: 0.6695, dev_acc: 0.6667, lr: 0.001000, time: 0.0s
+2026-01-26 10:25:24,149 - root - INFO - 预测分布: [0 3 6], 真实分布: [0 6 3]
+2026-01-26 10:25:24,149 - root - INFO - Epoch 11: train_loss: 0.2556, train_acc: 0.9200, dev_loss: 0.4558, dev_acc: 0.6667, lr: 0.001000, time: 0.1s
+2026-01-26 10:25:24,197 - root - INFO - 预测分布: [0 5 4], 真实分布: [0 6 3]
+2026-01-26 10:25:24,197 - root - INFO - Epoch 12: train_loss: 0.1208, train_acc: 0.9800, dev_loss: 0.7506, dev_acc: 0.6667, lr: 0.001000, time: 0.0s
+2026-01-26 10:25:24,243 - root - INFO - 预测分布: [0 5 4], 真实分布: [0 6 3]
+2026-01-26 10:25:24,243 - root - INFO - Epoch 13: train_loss: 0.1566, train_acc: 0.9800, dev_loss: 0.3439, dev_acc: 0.8889, lr: 0.000500, time: 0.0s
+2026-01-26 10:25:24,290 - root - INFO - 预测分布: [0 8 1], 真实分布: [0 6 3]
+2026-01-26 10:25:24,291 - root - INFO - Epoch 14: train_loss: 0.1140, train_acc: 0.9800, dev_loss: 0.7066, dev_acc: 0.7778, lr: 0.000500, time: 0.0s
+2026-01-26 10:25:24,339 - root - INFO - 预测分布: [0 8 1], 真实分布: [0 6 3]
+2026-01-26 10:25:24,339 - root - INFO - Epoch 15: train_loss: 0.0888, train_acc: 0.9800, dev_loss: 0.5919, dev_acc: 0.7778, lr: 0.000500, time: 0.0s
+2026-01-26 10:25:24,385 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:24,385 - root - INFO - Epoch 16: train_loss: 0.1244, train_acc: 0.9800, dev_loss: 0.5555, dev_acc: 0.8889, lr: 0.000500, time: 0.0s
+2026-01-26 10:25:24,427 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:24,427 - root - INFO - Epoch 17: train_loss: 0.1021, train_acc: 0.9800, dev_loss: 0.4620, dev_acc: 0.8889, lr: 0.000500, time: 0.0s
+2026-01-26 10:25:24,467 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:24,467 - root - INFO - Epoch 18: train_loss: 0.1537, train_acc: 0.9600, dev_loss: 0.3536, dev_acc: 0.8889, lr: 0.000500, time: 0.0s
+2026-01-26 10:25:24,507 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:24,507 - root - INFO - Epoch 19: train_loss: 0.0683, train_acc: 0.9600, dev_loss: 0.2250, dev_acc: 0.8889, lr: 0.000250, time: 0.0s
+2026-01-26 10:25:24,547 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:24,548 - root - INFO - Epoch 20: train_loss: 0.0299, train_acc: 1.0000, dev_loss: 0.4368, dev_acc: 0.8889, lr: 0.000250, time: 0.0s
+2026-01-26 10:25:24,595 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:24,595 - root - INFO - Epoch 21: train_loss: 0.0358, train_acc: 1.0000, dev_loss: 0.4040, dev_acc: 0.8889, lr: 0.000250, time: 0.0s
+2026-01-26 10:25:24,644 - root - INFO - 预测分布: [0 8 1], 真实分布: [0 6 3]
+2026-01-26 10:25:24,644 - root - INFO - Epoch 22: train_loss: 0.0163, train_acc: 1.0000, dev_loss: 0.4831, dev_acc: 0.7778, lr: 0.000250, time: 0.0s
+2026-01-26 10:25:24,690 - root - INFO - 预测分布: [0 8 1], 真实分布: [0 6 3]
+2026-01-26 10:25:24,690 - root - INFO - Epoch 23: train_loss: 0.1343, train_acc: 0.9800, dev_loss: 0.4350, dev_acc: 0.7778, lr: 0.000250, time: 0.0s
+2026-01-26 10:25:24,731 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:24,731 - root - INFO - Epoch 24: train_loss: 0.1373, train_acc: 0.9600, dev_loss: 0.3763, dev_acc: 0.8889, lr: 0.000250, time: 0.0s
+2026-01-26 10:25:24,772 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:24,772 - root - INFO - Epoch 25: train_loss: 0.0176, train_acc: 1.0000, dev_loss: 0.2941, dev_acc: 0.8889, lr: 0.000125, time: 0.0s
+2026-01-26 10:25:24,813 - root - INFO - 预测分布: [0 8 1], 真实分布: [0 6 3]
+2026-01-26 10:25:24,813 - root - INFO - Epoch 26: train_loss: 0.0970, train_acc: 0.9800, dev_loss: 0.3368, dev_acc: 0.7778, lr: 0.000125, time: 0.0s
+2026-01-26 10:25:24,853 - root - INFO - 预测分布: [0 8 1], 真实分布: [0 6 3]
+2026-01-26 10:25:24,853 - root - INFO - Epoch 27: train_loss: 0.0158, train_acc: 1.0000, dev_loss: 0.4109, dev_acc: 0.7778, lr: 0.000125, time: 0.0s
+2026-01-26 10:25:24,853 - root - INFO - Early Stopped. best_epoch: 7, best_dev_acc: 1.0000
+2026-01-26 10:25:24,854 - root - INFO - Training finished. best_epoch: 7, best_dev_acc: 1.0000
+2026-01-26 10:25:24,859 - root - INFO - 预测分布: [0 9 5], 真实分布: [0 9 5]
+2026-01-26 10:25:24,864 - root - INFO - Fold 4 Test Results - acc: 0.5714, f1_weighted: 0.5714, kappa: 0.0667
+2026-01-26 10:25:24,864 - root - INFO - 
+----- closeup Seed 2023 Fold 5 -----
+2026-01-26 10:25:24,869 - root - INFO - 加载特征数: 73
+2026-01-26 10:25:24,870 - root - INFO - 有效样本数: 73, 类别分布: [ 0 47 26]
+2026-01-26 10:25:24,872 - root - INFO - 训练集: 50, 验证集: 9, 测试集: 14
+2026-01-26 10:25:24,873 - root - INFO - train dataset - samples: 50, classes: [1 2]
+2026-01-26 10:25:24,873 - root - INFO - val dataset - samples: 9, classes: [1 2]
+2026-01-26 10:25:24,873 - root - INFO - test dataset - samples: 14, classes: [1 2]
+2026-01-26 10:25:24,874 - root - INFO - 当前特征输入维度: 320
+2026-01-26 10:25:24,887 - root - INFO - Training on cuda
+2026-01-26 10:25:24,925 - root - INFO - 预测分布: [3 4 2], 真实分布: [0 6 3]
+2026-01-26 10:25:24,925 - root - INFO - Epoch 1: train_loss: 1.3539, train_acc: 0.3000, dev_loss: 1.0705, dev_acc: 0.4444, lr: 0.001000, time: 0.0s
+2026-01-26 10:25:24,964 - root - INFO - 预测分布: [5 0 4], 真实分布: [0 6 3]
+2026-01-26 10:25:24,964 - root - INFO - Epoch 2: train_loss: 1.2492, train_acc: 0.4200, dev_loss: 1.2262, dev_acc: 0.1111, lr: 0.001000, time: 0.0s
+2026-01-26 10:25:25,005 - root - INFO - 预测分布: [2 4 3], 真实分布: [0 6 3]
+2026-01-26 10:25:25,005 - root - INFO - Epoch 3: train_loss: 0.8588, train_acc: 0.5400, dev_loss: 1.3839, dev_acc: 0.2222, lr: 0.001000, time: 0.0s
+2026-01-26 10:25:25,047 - root - INFO - 预测分布: [1 5 3], 真实分布: [0 6 3]
+2026-01-26 10:25:25,047 - root - INFO - Epoch 4: train_loss: 0.5749, train_acc: 0.8000, dev_loss: 1.4043, dev_acc: 0.2222, lr: 0.001000, time: 0.0s
+2026-01-26 10:25:25,089 - root - INFO - 预测分布: [0 5 4], 真实分布: [0 6 3]
+2026-01-26 10:25:25,089 - root - INFO - Epoch 5: train_loss: 0.4991, train_acc: 0.8400, dev_loss: 1.7698, dev_acc: 0.2222, lr: 0.001000, time: 0.0s
+2026-01-26 10:25:25,129 - root - INFO - 预测分布: [2 3 4], 真实分布: [0 6 3]
+2026-01-26 10:25:25,129 - root - INFO - Epoch 6: train_loss: 0.2772, train_acc: 0.9600, dev_loss: 1.8684, dev_acc: 0.0000, lr: 0.001000, time: 0.0s
+2026-01-26 10:25:25,170 - root - INFO - 预测分布: [0 4 5], 真实分布: [0 6 3]
+2026-01-26 10:25:25,170 - root - INFO - Epoch 7: train_loss: 0.2481, train_acc: 0.9800, dev_loss: 1.8736, dev_acc: 0.3333, lr: 0.000500, time: 0.0s
+2026-01-26 10:25:25,211 - root - INFO - 预测分布: [0 4 5], 真实分布: [0 6 3]
+2026-01-26 10:25:25,211 - root - INFO - Epoch 8: train_loss: 0.2406, train_acc: 0.9400, dev_loss: 1.8962, dev_acc: 0.3333, lr: 0.000500, time: 0.0s
+2026-01-26 10:25:25,252 - root - INFO - 预测分布: [0 4 5], 真实分布: [0 6 3]
+2026-01-26 10:25:25,252 - root - INFO - Epoch 9: train_loss: 0.2090, train_acc: 0.9400, dev_loss: 2.0682, dev_acc: 0.3333, lr: 0.000500, time: 0.0s
+2026-01-26 10:25:25,291 - root - INFO - 预测分布: [0 6 3], 真实分布: [0 6 3]
+2026-01-26 10:25:25,291 - root - INFO - Epoch 10: train_loss: 0.1925, train_acc: 0.9400, dev_loss: 2.6322, dev_acc: 0.3333, lr: 0.000500, time: 0.0s
+2026-01-26 10:25:25,332 - root - INFO - 预测分布: [0 6 3], 真实分布: [0 6 3]
+2026-01-26 10:25:25,332 - root - INFO - Epoch 11: train_loss: 0.1917, train_acc: 0.9400, dev_loss: 2.7400, dev_acc: 0.3333, lr: 0.000500, time: 0.0s
+2026-01-26 10:25:25,374 - root - INFO - 预测分布: [0 6 3], 真实分布: [0 6 3]
+2026-01-26 10:25:25,374 - root - INFO - Epoch 12: train_loss: 0.1432, train_acc: 0.9800, dev_loss: 2.5658, dev_acc: 0.3333, lr: 0.000500, time: 0.0s
+2026-01-26 10:25:25,416 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:25,416 - root - INFO - Epoch 13: train_loss: 0.0907, train_acc: 0.9800, dev_loss: 2.6761, dev_acc: 0.4444, lr: 0.000250, time: 0.0s
+2026-01-26 10:25:25,456 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:25,456 - root - INFO - Epoch 14: train_loss: 0.1808, train_acc: 0.9600, dev_loss: 2.5125, dev_acc: 0.4444, lr: 0.000250, time: 0.0s
+2026-01-26 10:25:25,497 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:25,497 - root - INFO - Epoch 15: train_loss: 0.0447, train_acc: 1.0000, dev_loss: 2.2909, dev_acc: 0.4444, lr: 0.000250, time: 0.0s
+2026-01-26 10:25:25,544 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:25,544 - root - INFO - Epoch 16: train_loss: 0.0492, train_acc: 1.0000, dev_loss: 2.2331, dev_acc: 0.4444, lr: 0.000250, time: 0.0s
+2026-01-26 10:25:25,590 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:25,590 - root - INFO - Epoch 17: train_loss: 0.0827, train_acc: 1.0000, dev_loss: 2.1682, dev_acc: 0.4444, lr: 0.000250, time: 0.0s
+2026-01-26 10:25:25,631 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:25,631 - root - INFO - Epoch 18: train_loss: 0.1112, train_acc: 0.9800, dev_loss: 2.4455, dev_acc: 0.4444, lr: 0.000250, time: 0.0s
+2026-01-26 10:25:25,671 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:25,671 - root - INFO - Epoch 19: train_loss: 0.0482, train_acc: 1.0000, dev_loss: 2.1824, dev_acc: 0.4444, lr: 0.000125, time: 0.0s
+2026-01-26 10:25:25,710 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:25,710 - root - INFO - Epoch 20: train_loss: 0.0443, train_acc: 1.0000, dev_loss: 1.9976, dev_acc: 0.4444, lr: 0.000125, time: 0.0s
+2026-01-26 10:25:25,749 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 10:25:25,749 - root - INFO - Epoch 21: train_loss: 0.0745, train_acc: 1.0000, dev_loss: 2.1115, dev_acc: 0.4444, lr: 0.000125, time: 0.0s
+2026-01-26 10:25:25,749 - root - INFO - Early Stopped. best_epoch: 1, best_dev_acc: 0.4444
+2026-01-26 10:25:25,750 - root - INFO - Training finished. best_epoch: 1, best_dev_acc: 0.4444
+2026-01-26 10:25:25,756 - root - INFO - 预测分布: [0 9 5], 真实分布: [0 9 5]
+2026-01-26 10:25:25,761 - root - INFO - Fold 5 Test Results - acc: 0.2857, f1_weighted: 0.2857, kappa: -0.5556
+2026-01-26 10:25:25,761 - root - INFO - 
+Seed 2023 平均准确率: 0.4286 ± 0.1429
+2026-01-26 10:25:25,761 - root - INFO - 各折准确率: ['0.5714', '0.2857']
+2026-01-26 12:46:11,507 - root - INFO - 
+==================== Start Training (closeup, seed=2023) ====================
+2026-01-26 12:46:11,507 - root - INFO - 
+----- closeup Seed 2023 Fold 1 -----
+2026-01-26 12:46:11,513 - root - INFO - 加载特征数: 73
+2026-01-26 12:46:11,513 - root - INFO - 有效样本数: 73, 类别分布: [ 0 47 26]
+2026-01-26 12:46:11,515 - root - INFO - 训练集: 49, 验证集: 9, 测试集: 15
+2026-01-26 12:46:11,516 - root - INFO - train dataset - samples: 49, classes: [1 2]
+2026-01-26 12:46:11,516 - root - INFO - val dataset - samples: 9, classes: [1 2]
+2026-01-26 12:46:11,517 - root - INFO - test dataset - samples: 15, classes: [1 2]
+2026-01-26 12:46:11,517 - root - INFO - 当前特征输入维度: 320
+2026-01-26 12:46:11,530 - root - INFO - Training on cuda
+2026-01-26 12:46:11,576 - root - ERROR - 训练失败: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])
+Traceback (most recent call last):
+  File "guizhou_estimate.py", line 591, in main
+    trained_net, best_dev_acc, best_epoch = train_model(
+  File "guizhou_estimate.py", line 444, in train_model
+    y_hat = net(x)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "guizhou_estimate.py", line 123, in forward
+    x = self.backbone(x)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/container.py", line 217, in forward
+    input = module(input)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "guizhou_estimate.py", line 73, in forward
+    out = self.bn1(out)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/batchnorm.py", line 171, in forward
+    return F.batch_norm(
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/functional.py", line 2448, in batch_norm
+    _verify_batch_size(input.size())
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/functional.py", line 2416, in _verify_batch_size
+    raise ValueError("Expected more than 1 value per channel when training, got input size {}".format(size))
+ValueError: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])
+2026-01-26 12:46:11,577 - root - INFO - 
+----- closeup Seed 2023 Fold 2 -----
+2026-01-26 12:46:11,588 - root - INFO - 加载特征数: 73
+2026-01-26 12:46:11,589 - root - INFO - 有效样本数: 73, 类别分布: [ 0 47 26]
+2026-01-26 12:46:11,593 - root - INFO - 训练集: 49, 验证集: 9, 测试集: 15
+2026-01-26 12:46:11,594 - root - INFO - train dataset - samples: 49, classes: [1 2]
+2026-01-26 12:46:11,594 - root - INFO - val dataset - samples: 9, classes: [1 2]
+2026-01-26 12:46:11,595 - root - INFO - test dataset - samples: 15, classes: [1 2]
+2026-01-26 12:46:11,595 - root - INFO - 当前特征输入维度: 320
+2026-01-26 12:46:11,610 - root - INFO - Training on cuda
+2026-01-26 12:46:11,640 - root - ERROR - 训练失败: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])
+Traceback (most recent call last):
+  File "guizhou_estimate.py", line 591, in main
+    trained_net, best_dev_acc, best_epoch = train_model(
+  File "guizhou_estimate.py", line 444, in train_model
+    y_hat = net(x)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "guizhou_estimate.py", line 123, in forward
+    x = self.backbone(x)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/container.py", line 217, in forward
+    input = module(input)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "guizhou_estimate.py", line 73, in forward
+    out = self.bn1(out)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/batchnorm.py", line 171, in forward
+    return F.batch_norm(
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/functional.py", line 2448, in batch_norm
+    _verify_batch_size(input.size())
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/functional.py", line 2416, in _verify_batch_size
+    raise ValueError("Expected more than 1 value per channel when training, got input size {}".format(size))
+ValueError: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])
+2026-01-26 12:46:11,640 - root - INFO - 
+----- closeup Seed 2023 Fold 3 -----
+2026-01-26 12:46:11,645 - root - INFO - 加载特征数: 73
+2026-01-26 12:46:11,646 - root - INFO - 有效样本数: 73, 类别分布: [ 0 47 26]
+2026-01-26 12:46:11,648 - root - INFO - 训练集: 49, 验证集: 9, 测试集: 15
+2026-01-26 12:46:11,648 - root - INFO - train dataset - samples: 49, classes: [1 2]
+2026-01-26 12:46:11,649 - root - INFO - val dataset - samples: 9, classes: [1 2]
+2026-01-26 12:46:11,649 - root - INFO - test dataset - samples: 15, classes: [1 2]
+2026-01-26 12:46:11,649 - root - INFO - 当前特征输入维度: 320
+2026-01-26 12:46:11,662 - root - INFO - Training on cuda
+2026-01-26 12:46:11,691 - root - ERROR - 训练失败: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])
+Traceback (most recent call last):
+  File "guizhou_estimate.py", line 591, in main
+    trained_net, best_dev_acc, best_epoch = train_model(
+  File "guizhou_estimate.py", line 444, in train_model
+    y_hat = net(x)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "guizhou_estimate.py", line 123, in forward
+    x = self.backbone(x)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/container.py", line 217, in forward
+    input = module(input)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "guizhou_estimate.py", line 73, in forward
+    out = self.bn1(out)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/modules/batchnorm.py", line 171, in forward
+    return F.batch_norm(
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/functional.py", line 2448, in batch_norm
+    _verify_batch_size(input.size())
+  File "/home/zhangxiaohan/anaconda3/envs/MedFlamingo/lib/python3.8/site-packages/torch/nn/functional.py", line 2416, in _verify_batch_size
+    raise ValueError("Expected more than 1 value per channel when training, got input size {}".format(size))
+ValueError: Expected more than 1 value per channel when training, got input size torch.Size([1, 512])
+2026-01-26 12:46:11,691 - root - INFO - 
+----- closeup Seed 2023 Fold 4 -----
+2026-01-26 12:46:11,696 - root - INFO - 加载特征数: 73
+2026-01-26 12:46:11,696 - root - INFO - 有效样本数: 73, 类别分布: [ 0 47 26]
+2026-01-26 12:46:11,698 - root - INFO - 训练集: 50, 验证集: 9, 测试集: 14
+2026-01-26 12:46:11,699 - root - INFO - train dataset - samples: 50, classes: [1 2]
+2026-01-26 12:46:11,699 - root - INFO - val dataset - samples: 9, classes: [1 2]
+2026-01-26 12:46:11,700 - root - INFO - test dataset - samples: 14, classes: [1 2]
+2026-01-26 12:46:11,700 - root - INFO - 当前特征输入维度: 320
+2026-01-26 12:46:11,713 - root - INFO - Training on cuda
+2026-01-26 12:46:11,750 - root - INFO - 预测分布: [0 5 4], 真实分布: [0 6 3]
+2026-01-26 12:46:11,750 - root - INFO - Epoch 1: train_loss: 0.9715, train_acc: 0.5000, dev_loss: 0.9658, dev_acc: 0.4444, lr: 0.001000, time: 0.0s
+2026-01-26 12:46:11,791 - root - INFO - 预测分布: [0 5 4], 真实分布: [0 6 3]
+2026-01-26 12:46:11,791 - root - INFO - Epoch 2: train_loss: 0.6375, train_acc: 0.6800, dev_loss: 0.9655, dev_acc: 0.4444, lr: 0.001000, time: 0.0s
+2026-01-26 12:46:11,831 - root - INFO - 预测分布: [0 5 4], 真实分布: [0 6 3]
+2026-01-26 12:46:11,831 - root - INFO - Epoch 3: train_loss: 0.5775, train_acc: 0.7200, dev_loss: 1.2588, dev_acc: 0.4444, lr: 0.001000, time: 0.0s
+2026-01-26 12:46:11,872 - root - INFO - 预测分布: [0 6 3], 真实分布: [0 6 3]
+2026-01-26 12:46:11,872 - root - INFO - Epoch 4: train_loss: 0.4381, train_acc: 0.8600, dev_loss: 1.2081, dev_acc: 0.5556, lr: 0.001000, time: 0.0s
+2026-01-26 12:46:11,911 - root - INFO - 预测分布: [0 6 3], 真实分布: [0 6 3]
+2026-01-26 12:46:11,911 - root - INFO - Epoch 5: train_loss: 0.4073, train_acc: 0.8600, dev_loss: 0.7102, dev_acc: 0.7778, lr: 0.001000, time: 0.0s
+2026-01-26 12:46:11,950 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:11,950 - root - INFO - Epoch 6: train_loss: 0.2206, train_acc: 0.8800, dev_loss: 0.5141, dev_acc: 0.8889, lr: 0.001000, time: 0.0s
+2026-01-26 12:46:11,988 - root - INFO - 预测分布: [0 6 3], 真实分布: [0 6 3]
+2026-01-26 12:46:11,988 - root - INFO - Epoch 7: train_loss: 0.1843, train_acc: 1.0000, dev_loss: 0.3098, dev_acc: 1.0000, lr: 0.001000, time: 0.0s
+2026-01-26 12:46:12,027 - root - INFO - 预测分布: [0 5 4], 真实分布: [0 6 3]
+2026-01-26 12:46:12,028 - root - INFO - Epoch 8: train_loss: 0.2150, train_acc: 0.9000, dev_loss: 0.3974, dev_acc: 0.8889, lr: 0.001000, time: 0.0s
+2026-01-26 12:46:12,068 - root - INFO - 预测分布: [0 4 5], 真实分布: [0 6 3]
+2026-01-26 12:46:12,068 - root - INFO - Epoch 9: train_loss: 0.1771, train_acc: 0.9400, dev_loss: 0.5073, dev_acc: 0.7778, lr: 0.001000, time: 0.0s
+2026-01-26 12:46:12,108 - root - INFO - 预测分布: [0 3 6], 真实分布: [0 6 3]
+2026-01-26 12:46:12,108 - root - INFO - Epoch 10: train_loss: 0.1424, train_acc: 0.9600, dev_loss: 0.6695, dev_acc: 0.6667, lr: 0.001000, time: 0.0s
+2026-01-26 12:46:12,149 - root - INFO - 预测分布: [0 3 6], 真实分布: [0 6 3]
+2026-01-26 12:46:12,149 - root - INFO - Epoch 11: train_loss: 0.2556, train_acc: 0.9200, dev_loss: 0.4558, dev_acc: 0.6667, lr: 0.001000, time: 0.0s
+2026-01-26 12:46:12,190 - root - INFO - 预测分布: [0 5 4], 真实分布: [0 6 3]
+2026-01-26 12:46:12,190 - root - INFO - Epoch 12: train_loss: 0.1208, train_acc: 0.9800, dev_loss: 0.7506, dev_acc: 0.6667, lr: 0.001000, time: 0.0s
+2026-01-26 12:46:12,230 - root - INFO - 预测分布: [0 5 4], 真实分布: [0 6 3]
+2026-01-26 12:46:12,230 - root - INFO - Epoch 13: train_loss: 0.1566, train_acc: 0.9800, dev_loss: 0.3439, dev_acc: 0.8889, lr: 0.000500, time: 0.0s
+2026-01-26 12:46:12,270 - root - INFO - 预测分布: [0 8 1], 真实分布: [0 6 3]
+2026-01-26 12:46:12,270 - root - INFO - Epoch 14: train_loss: 0.1140, train_acc: 0.9800, dev_loss: 0.7066, dev_acc: 0.7778, lr: 0.000500, time: 0.0s
+2026-01-26 12:46:12,309 - root - INFO - 预测分布: [0 8 1], 真实分布: [0 6 3]
+2026-01-26 12:46:12,309 - root - INFO - Epoch 15: train_loss: 0.0888, train_acc: 0.9800, dev_loss: 0.5919, dev_acc: 0.7778, lr: 0.000500, time: 0.0s
+2026-01-26 12:46:12,358 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:12,359 - root - INFO - Epoch 16: train_loss: 0.1244, train_acc: 0.9800, dev_loss: 0.5555, dev_acc: 0.8889, lr: 0.000500, time: 0.0s
+2026-01-26 12:46:12,413 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:12,413 - root - INFO - Epoch 17: train_loss: 0.1021, train_acc: 0.9800, dev_loss: 0.4620, dev_acc: 0.8889, lr: 0.000500, time: 0.1s
+2026-01-26 12:46:12,462 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:12,462 - root - INFO - Epoch 18: train_loss: 0.1537, train_acc: 0.9600, dev_loss: 0.3536, dev_acc: 0.8889, lr: 0.000500, time: 0.0s
+2026-01-26 12:46:12,505 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:12,506 - root - INFO - Epoch 19: train_loss: 0.0683, train_acc: 0.9600, dev_loss: 0.2250, dev_acc: 0.8889, lr: 0.000250, time: 0.0s
+2026-01-26 12:46:12,546 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:12,546 - root - INFO - Epoch 20: train_loss: 0.0299, train_acc: 1.0000, dev_loss: 0.4368, dev_acc: 0.8889, lr: 0.000250, time: 0.0s
+2026-01-26 12:46:12,584 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:12,584 - root - INFO - Epoch 21: train_loss: 0.0358, train_acc: 1.0000, dev_loss: 0.4040, dev_acc: 0.8889, lr: 0.000250, time: 0.0s
+2026-01-26 12:46:12,622 - root - INFO - 预测分布: [0 8 1], 真实分布: [0 6 3]
+2026-01-26 12:46:12,622 - root - INFO - Epoch 22: train_loss: 0.0163, train_acc: 1.0000, dev_loss: 0.4831, dev_acc: 0.7778, lr: 0.000250, time: 0.0s
+2026-01-26 12:46:12,661 - root - INFO - 预测分布: [0 8 1], 真实分布: [0 6 3]
+2026-01-26 12:46:12,661 - root - INFO - Epoch 23: train_loss: 0.1343, train_acc: 0.9800, dev_loss: 0.4350, dev_acc: 0.7778, lr: 0.000250, time: 0.0s
+2026-01-26 12:46:12,704 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:12,704 - root - INFO - Epoch 24: train_loss: 0.1373, train_acc: 0.9600, dev_loss: 0.3763, dev_acc: 0.8889, lr: 0.000250, time: 0.0s
+2026-01-26 12:46:12,743 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:12,743 - root - INFO - Epoch 25: train_loss: 0.0176, train_acc: 1.0000, dev_loss: 0.2941, dev_acc: 0.8889, lr: 0.000125, time: 0.0s
+2026-01-26 12:46:12,803 - root - INFO - 预测分布: [0 8 1], 真实分布: [0 6 3]
+2026-01-26 12:46:12,803 - root - INFO - Epoch 26: train_loss: 0.0970, train_acc: 0.9800, dev_loss: 0.3368, dev_acc: 0.7778, lr: 0.000125, time: 0.1s
+2026-01-26 12:46:12,847 - root - INFO - 预测分布: [0 8 1], 真实分布: [0 6 3]
+2026-01-26 12:46:12,847 - root - INFO - Epoch 27: train_loss: 0.0158, train_acc: 1.0000, dev_loss: 0.4109, dev_acc: 0.7778, lr: 0.000125, time: 0.0s
+2026-01-26 12:46:12,847 - root - INFO - Early Stopped. best_epoch: 7, best_dev_acc: 1.0000
+2026-01-26 12:46:12,848 - root - INFO - Training finished. best_epoch: 7, best_dev_acc: 1.0000
+2026-01-26 12:46:12,853 - root - INFO - 预测分布: [0 9 5], 真实分布: [0 9 5]
+2026-01-26 12:46:12,859 - root - INFO - Fold 4 Test Results - acc: 0.5714, f1_weighted: 0.5714, kappa: 0.0667
+2026-01-26 12:46:12,859 - root - INFO - 
+----- closeup Seed 2023 Fold 5 -----
+2026-01-26 12:46:12,864 - root - INFO - 加载特征数: 73
+2026-01-26 12:46:12,865 - root - INFO - 有效样本数: 73, 类别分布: [ 0 47 26]
+2026-01-26 12:46:12,867 - root - INFO - 训练集: 50, 验证集: 9, 测试集: 14
+2026-01-26 12:46:12,867 - root - INFO - train dataset - samples: 50, classes: [1 2]
+2026-01-26 12:46:12,868 - root - INFO - val dataset - samples: 9, classes: [1 2]
+2026-01-26 12:46:12,868 - root - INFO - test dataset - samples: 14, classes: [1 2]
+2026-01-26 12:46:12,868 - root - INFO - 当前特征输入维度: 320
+2026-01-26 12:46:12,880 - root - INFO - Training on cuda
+2026-01-26 12:46:12,918 - root - INFO - 预测分布: [3 4 2], 真实分布: [0 6 3]
+2026-01-26 12:46:12,918 - root - INFO - Epoch 1: train_loss: 1.3539, train_acc: 0.3000, dev_loss: 1.0705, dev_acc: 0.4444, lr: 0.001000, time: 0.0s
+2026-01-26 12:46:12,967 - root - INFO - 预测分布: [5 0 4], 真实分布: [0 6 3]
+2026-01-26 12:46:12,967 - root - INFO - Epoch 2: train_loss: 1.2492, train_acc: 0.4200, dev_loss: 1.2262, dev_acc: 0.1111, lr: 0.001000, time: 0.0s
+2026-01-26 12:46:13,018 - root - INFO - 预测分布: [2 4 3], 真实分布: [0 6 3]
+2026-01-26 12:46:13,018 - root - INFO - Epoch 3: train_loss: 0.8588, train_acc: 0.5400, dev_loss: 1.3839, dev_acc: 0.2222, lr: 0.001000, time: 0.1s
+2026-01-26 12:46:13,060 - root - INFO - 预测分布: [1 5 3], 真实分布: [0 6 3]
+2026-01-26 12:46:13,061 - root - INFO - Epoch 4: train_loss: 0.5749, train_acc: 0.8000, dev_loss: 1.4043, dev_acc: 0.2222, lr: 0.001000, time: 0.0s
+2026-01-26 12:46:13,102 - root - INFO - 预测分布: [0 5 4], 真实分布: [0 6 3]
+2026-01-26 12:46:13,102 - root - INFO - Epoch 5: train_loss: 0.4991, train_acc: 0.8400, dev_loss: 1.7698, dev_acc: 0.2222, lr: 0.001000, time: 0.0s
+2026-01-26 12:46:13,142 - root - INFO - 预测分布: [2 3 4], 真实分布: [0 6 3]
+2026-01-26 12:46:13,143 - root - INFO - Epoch 6: train_loss: 0.2772, train_acc: 0.9600, dev_loss: 1.8684, dev_acc: 0.0000, lr: 0.001000, time: 0.0s
+2026-01-26 12:46:13,183 - root - INFO - 预测分布: [0 4 5], 真实分布: [0 6 3]
+2026-01-26 12:46:13,184 - root - INFO - Epoch 7: train_loss: 0.2481, train_acc: 0.9800, dev_loss: 1.8736, dev_acc: 0.3333, lr: 0.000500, time: 0.0s
+2026-01-26 12:46:13,230 - root - INFO - 预测分布: [0 4 5], 真实分布: [0 6 3]
+2026-01-26 12:46:13,230 - root - INFO - Epoch 8: train_loss: 0.2406, train_acc: 0.9400, dev_loss: 1.8962, dev_acc: 0.3333, lr: 0.000500, time: 0.0s
+2026-01-26 12:46:13,277 - root - INFO - 预测分布: [0 4 5], 真实分布: [0 6 3]
+2026-01-26 12:46:13,277 - root - INFO - Epoch 9: train_loss: 0.2090, train_acc: 0.9400, dev_loss: 2.0682, dev_acc: 0.3333, lr: 0.000500, time: 0.0s
+2026-01-26 12:46:13,323 - root - INFO - 预测分布: [0 6 3], 真实分布: [0 6 3]
+2026-01-26 12:46:13,323 - root - INFO - Epoch 10: train_loss: 0.1925, train_acc: 0.9400, dev_loss: 2.6322, dev_acc: 0.3333, lr: 0.000500, time: 0.0s
+2026-01-26 12:46:13,395 - root - INFO - 预测分布: [0 6 3], 真实分布: [0 6 3]
+2026-01-26 12:46:13,396 - root - INFO - Epoch 11: train_loss: 0.1917, train_acc: 0.9400, dev_loss: 2.7400, dev_acc: 0.3333, lr: 0.000500, time: 0.1s
+2026-01-26 12:46:13,447 - root - INFO - 预测分布: [0 6 3], 真实分布: [0 6 3]
+2026-01-26 12:46:13,447 - root - INFO - Epoch 12: train_loss: 0.1432, train_acc: 0.9800, dev_loss: 2.5658, dev_acc: 0.3333, lr: 0.000500, time: 0.1s
+2026-01-26 12:46:13,491 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:13,491 - root - INFO - Epoch 13: train_loss: 0.0907, train_acc: 0.9800, dev_loss: 2.6761, dev_acc: 0.4444, lr: 0.000250, time: 0.0s
+2026-01-26 12:46:13,533 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:13,533 - root - INFO - Epoch 14: train_loss: 0.1808, train_acc: 0.9600, dev_loss: 2.5125, dev_acc: 0.4444, lr: 0.000250, time: 0.0s
+2026-01-26 12:46:13,573 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:13,573 - root - INFO - Epoch 15: train_loss: 0.0447, train_acc: 1.0000, dev_loss: 2.2909, dev_acc: 0.4444, lr: 0.000250, time: 0.0s
+2026-01-26 12:46:13,613 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:13,613 - root - INFO - Epoch 16: train_loss: 0.0492, train_acc: 1.0000, dev_loss: 2.2331, dev_acc: 0.4444, lr: 0.000250, time: 0.0s
+2026-01-26 12:46:13,653 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:13,653 - root - INFO - Epoch 17: train_loss: 0.0827, train_acc: 1.0000, dev_loss: 2.1682, dev_acc: 0.4444, lr: 0.000250, time: 0.0s
+2026-01-26 12:46:13,700 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:13,701 - root - INFO - Epoch 18: train_loss: 0.1112, train_acc: 0.9800, dev_loss: 2.4455, dev_acc: 0.4444, lr: 0.000250, time: 0.0s
+2026-01-26 12:46:13,753 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:13,754 - root - INFO - Epoch 19: train_loss: 0.0482, train_acc: 1.0000, dev_loss: 2.1824, dev_acc: 0.4444, lr: 0.000125, time: 0.1s
+2026-01-26 12:46:13,796 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:13,797 - root - INFO - Epoch 20: train_loss: 0.0443, train_acc: 1.0000, dev_loss: 1.9976, dev_acc: 0.4444, lr: 0.000125, time: 0.0s
+2026-01-26 12:46:13,837 - root - INFO - 预测分布: [0 7 2], 真实分布: [0 6 3]
+2026-01-26 12:46:13,837 - root - INFO - Epoch 21: train_loss: 0.0745, train_acc: 1.0000, dev_loss: 2.1115, dev_acc: 0.4444, lr: 0.000125, time: 0.0s
+2026-01-26 12:46:13,837 - root - INFO - Early Stopped. best_epoch: 1, best_dev_acc: 0.4444
+2026-01-26 12:46:13,838 - root - INFO - Training finished. best_epoch: 1, best_dev_acc: 0.4444
+2026-01-26 12:46:13,843 - root - INFO - 预测分布: [0 9 5], 真实分布: [0 9 5]
+2026-01-26 12:46:13,848 - root - INFO - Fold 5 Test Results - acc: 0.2857, f1_weighted: 0.2857, kappa: -0.5556
+2026-01-26 12:46:13,848 - root - INFO - 
+Seed 2023 平均准确率: 0.4286 ± 0.1429
+2026-01-26 12:46:13,848 - root - INFO - 各折准确率: ['0.5714', '0.2857']

@@ -1,0 +1,11 @@
+acc,f1,prec,rec,weighted_f1,weighted_prec,weighted_rec,eval_f1,dataset,method,text_backbone,seed,log_id,eval_monitor,aligned_method,nheads,n_levels,attn_dropout,attn_dropout_v,attn_dropout_a,beta_shift,grad_clip,conv1d_kernel_size_l,conv1d_kernel_size_v,conv1d_kernel_size_a,temperature,lr
+59.57,49.48,49.45,52.12,56.82,56.81,59.57,0.5059,MELD,mult_bert,bert-base-uncased,0,mult_bert_MELD_multi-class_0_2025-12-06-09-45-28,f1,sim,8,8,0.2,0.4,0.2,0.4,0.3,5,1,1,0.2,2e-05
+60.51,52.24,53.9,51.42,59.15,58.7,60.51,0.5018,MELD,mult_bert,bert-base-uncased,1,mult_bert_MELD_multi-class_1_2025-12-06-10-42-13,f1,sim,8,8,0.2,0.4,0.2,0.4,0.3,5,1,1,0.2,2e-05
+59.26,50.63,50.64,52.15,57.39,57.07,59.26,0.5198,MELD,mult_bert,bert-base-uncased,2,mult_bert_MELD_multi-class_2_2025-12-06-11-52-54,f1,sim,8,8,0.2,0.4,0.2,0.4,0.3,5,1,1,0.2,2e-05
+60.3,50.71,52.39,50.0,58.72,58.04,60.3,0.5039,MELD,mult_bert,bert-base-uncased,3,mult_bert_MELD_multi-class_3_2025-12-06-13-14-55,f1,sim,8,8,0.2,0.4,0.2,0.4,0.3,5,1,1,0.2,2e-05
+59.31,49.64,51.19,49.57,58.04,57.65,59.31,0.4966,MELD,mult_bert,bert-base-uncased,4,mult_bert_MELD_multi-class_4_2025-12-06-14-26-29,f1,sim,8,8,0.2,0.4,0.2,0.4,0.3,5,1,1,0.2,2e-05
+59.36,51.69,54.2,50.9,58.3,58.01,59.36,0.5148,MELD,mult_bert,bert-base-uncased,5,mult_bert_MELD_multi-class_5_2025-12-06-15-44-47,f1,sim,8,8,0.2,0.4,0.2,0.4,0.3,5,1,1,0.2,2e-05
+57.8,50.33,51.01,50.9,57.57,58.07,57.8,0.4999,MELD,mult_bert,bert-base-uncased,6,mult_bert_MELD_multi-class_6_2025-12-06-17-06-17,f1,sim,8,8,0.2,0.4,0.2,0.4,0.3,5,1,1,0.2,2e-05
+57.8,49.35,50.92,48.43,57.25,57.02,57.8,0.5071,MELD,mult_bert,bert-base-uncased,7,mult_bert_MELD_multi-class_7_2025-12-06-18-41-10,f1,sim,8,8,0.2,0.4,0.2,0.4,0.3,5,1,1,0.2,2e-05
+57.28,49.68,50.42,50.18,56.69,56.73,57.28,0.5117,MELD,mult_bert,bert-base-uncased,8,mult_bert_MELD_multi-class_8_2025-12-06-20-06-56,f1,sim,8,8,0.2,0.4,0.2,0.4,0.3,5,1,1,0.2,2e-05
+57.07,50.87,51.73,51.46,57.13,58.14,57.07,0.5178,MELD,mult_bert,bert-base-uncased,9,mult_bert_MELD_multi-class_9_2025-12-06-21-21-31,f1,sim,8,8,0.2,0.4,0.2,0.4,0.3,5,1,1,0.2,2e-05

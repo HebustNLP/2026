@@ -1,0 +1,20 @@
+{
+    "eval_loss": 0.5460718274116516,
+    "eval_accuracy": 0.8005,
+    "eval_f1_weighted": 0.8015170858401138,
+    "eval_f1_macro": 0.8015170858401139,
+    "eval_precision": 0.8043520481897662,
+    "eval_recall": 0.8005,
+    "eval_runtime": 7.3778,
+    "eval_samples_per_second": 271.085,
+    "eval_steps_per_second": 16.943,
+    "epoch": 4.0,
+    "train_time": "2026-01-16 14:07:15",
+    "num_classes": 4,
+    "classes": [
+        "儿科",
+        "内科",
+        "外科",
+        "妇产科"
+    ]
+}

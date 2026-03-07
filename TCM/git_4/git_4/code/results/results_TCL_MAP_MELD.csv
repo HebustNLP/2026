@@ -1,0 +1,11 @@
+acc,f1,prec,rec,weighted_f1,weighted_prec,weighted_rec,eval_f1,dataset,method,text_backbone,seed,log_id,eval_monitor,grad_clip,lr,mag_aligned_method,aligned_method,shared_dim,temperature,beta_shift,dropout_prob,nheads,n_levels,attn_dropout,embed_dropout
+58.56,49.21,49.8,49.97,57.26,56.99,58.56,0.4868,MELD,tcl_map,bert-base-uncased,0,tcl_map_MELD_multi-class_0_2025-12-01-02-08-42,f1,0.4,2e-05,ctc,sim,256,0.7,0.006,0.5,8,5,0.1,0.2
+60.46,52.58,62.86,50.46,59.75,60.95,60.46,0.4884,MELD,tcl_map,bert-base-uncased,1,tcl_map_MELD_multi-class_1_2025-12-01-03-11-17,f1,0.4,2e-05,ctc,sim,256,0.7,0.006,0.5,8,5,0.1,0.2
+57.91,50.7,52.71,50.58,57.14,57.26,57.91,0.4908,MELD,tcl_map,bert-base-uncased,2,tcl_map_MELD_multi-class_2_2025-12-01-04-16-46,f1,0.4,2e-05,ctc,sim,256,0.7,0.006,0.5,8,5,0.1,0.2
+61.41,49.74,53.65,48.43,59.67,59.99,61.41,0.4913,MELD,tcl_map,bert-base-uncased,3,tcl_map_MELD_multi-class_3_2025-12-01-05-42-29,f1,0.4,2e-05,ctc,sim,256,0.7,0.006,0.5,8,5,0.1,0.2
+58.16,50.22,52.75,51.14,58.0,59.44,58.16,0.4877,MELD,tcl_map,bert-base-uncased,4,tcl_map_MELD_multi-class_4_2025-12-01-06-48-16,f1,0.4,2e-05,ctc,sim,256,0.7,0.006,0.5,8,5,0.1,0.2
+59.61,50.42,51.87,50.83,58.31,58.16,59.61,0.4871,MELD,tcl_map,bert-base-uncased,5,tcl_map_MELD_multi-class_5_2025-12-01-08-07-24,f1,0.4,2e-05,ctc,sim,256,0.7,0.006,0.5,8,5,0.1,0.2
+59.21,50.43,54.73,50.53,58.37,59.03,59.21,0.4977,MELD,tcl_map,bert-base-uncased,6,tcl_map_MELD_multi-class_6_2025-12-01-09-18-23,f1,0.4,2e-05,ctc,sim,256,0.7,0.006,0.5,8,5,0.1,0.2
+60.51,49.92,52.99,48.89,59.01,58.98,60.51,0.48,MELD,tcl_map,bert-base-uncased,7,tcl_map_MELD_multi-class_7_2025-12-01-10-36-49,f1,0.4,2e-05,ctc,sim,256,0.7,0.006,0.5,8,5,0.1,0.2
+62.16,53.57,59.86,51.83,60.93,61.23,62.16,0.508,MELD,tcl_map,bert-base-uncased,8,tcl_map_MELD_multi-class_8_2025-12-01-11-39-05,f1,0.4,2e-05,ctc,sim,256,0.7,0.006,0.5,8,5,0.1,0.2
+61.41,48.3,50.66,48.77,59.24,59.32,61.41,0.4917,MELD,tcl_map,bert-base-uncased,9,tcl_map_MELD_multi-class_9_2025-12-01-12-44-20,f1,0.4,2e-05,ctc,sim,256,0.7,0.006,0.5,8,5,0.1,0.2

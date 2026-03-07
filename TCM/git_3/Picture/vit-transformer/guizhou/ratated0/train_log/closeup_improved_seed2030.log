@@ -1,0 +1,846 @@
+2026-01-28 02:40:15 - INFO - 
+============================================================
+2026-01-28 02:40:15 - INFO - Start Improved Training (closeup, seed=2030)
+2026-01-28 02:40:15 - INFO - ============================================================
+2026-01-28 02:40:15 - INFO - 
+----------------------------------------
+2026-01-28 02:40:15 - INFO - Fold 1/5 (Seed 2030)
+2026-01-28 02:40:15 - INFO - ----------------------------------------
+2026-01-28 02:40:15 - INFO - Epoch   1 | Train Loss: 3.3686 | Train Acc: 0.5612 | Dev Loss: 1.9129 | Dev Acc: 0.5556 | Dev F1: 0.5778 | LR: 0.000054 | Time: 0.1s
+2026-01-28 02:40:15 - INFO - Epoch   2 | Train Loss: 2.9139 | Train Acc: 0.5918 | Dev Loss: 2.7772 | Dev Acc: 0.5556 | Dev F1: 0.6182 | LR: 0.000104 | Time: 0.1s
+2026-01-28 02:40:15 - INFO - Epoch   3 | Train Loss: 2.2563 | Train Acc: 0.6735 | Dev Loss: 2.6911 | Dev Acc: 0.5556 | Dev F1: 0.5128 | LR: 0.000153 | Time: 0.1s
+2026-01-28 02:40:15 - INFO - Epoch   4 | Train Loss: 2.2292 | Train Acc: 0.6122 | Dev Loss: 1.6430 | Dev Acc: 0.6667 | Dev F1: 0.5333 | LR: 0.000203 | Time: 0.1s
+2026-01-28 02:40:15 - INFO - Epoch   5 | Train Loss: 2.7328 | Train Acc: 0.6429 | Dev Loss: 2.5254 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000252 | Time: 0.1s
+2026-01-28 02:40:15 - INFO - Epoch   6 | Train Loss: 1.5224 | Train Acc: 0.7347 | Dev Loss: 2.1856 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000302 | Time: 0.1s
+2026-01-28 02:40:15 - INFO - Epoch   7 | Train Loss: 1.5788 | Train Acc: 0.7653 | Dev Loss: 3.5688 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000351 | Time: 0.1s
+2026-01-28 02:40:15 - INFO - Epoch   8 | Train Loss: 0.9142 | Train Acc: 0.8265 | Dev Loss: 2.6857 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000401 | Time: 0.1s
+2026-01-28 02:40:15 - INFO - Epoch   9 | Train Loss: 1.1783 | Train Acc: 0.7653 | Dev Loss: 3.0793 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000450 | Time: 0.1s
+2026-01-28 02:40:15 - INFO - Epoch  10 | Train Loss: 1.4285 | Train Acc: 0.6837 | Dev Loss: 3.4435 | Dev Acc: 0.5556 | Dev F1: 0.5778 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:15 - INFO - Epoch  11 | Train Loss: 1.3680 | Train Acc: 0.6837 | Dev Loss: 2.1328 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:16 - INFO - Epoch  12 | Train Loss: 1.5409 | Train Acc: 0.7551 | Dev Loss: 3.2952 | Dev Acc: 0.5556 | Dev F1: 0.5960 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:16 - INFO - Epoch  13 | Train Loss: 0.9973 | Train Acc: 0.7959 | Dev Loss: 6.3957 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:16 - INFO - Epoch  14 | Train Loss: 1.5417 | Train Acc: 0.6735 | Dev Loss: 3.0141 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:16 - INFO - Epoch  15 | Train Loss: 1.2320 | Train Acc: 0.6837 | Dev Loss: 0.9044 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:16 - INFO - Epoch  16 | Train Loss: 1.2556 | Train Acc: 0.7449 | Dev Loss: 1.4312 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:16 - INFO - Epoch  17 | Train Loss: 1.3982 | Train Acc: 0.6837 | Dev Loss: 0.3578 | Dev Acc: 0.8889 | Dev F1: 0.8918 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:16 - INFO - Epoch  18 | Train Loss: 1.7949 | Train Acc: 0.6633 | Dev Loss: 6.6127 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:16 - INFO - Epoch  19 | Train Loss: 0.9975 | Train Acc: 0.8061 | Dev Loss: 0.5824 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:16 - INFO - Epoch  20 | Train Loss: 0.9201 | Train Acc: 0.7551 | Dev Loss: 1.5686 | Dev Acc: 0.6667 | Dev F1: 0.6667 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:16 - INFO - Epoch  21 | Train Loss: 1.2082 | Train Acc: 0.6837 | Dev Loss: 2.0230 | Dev Acc: 0.5556 | Dev F1: 0.5778 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:40:16 - INFO - Epoch  22 | Train Loss: 0.8086 | Train Acc: 0.7959 | Dev Loss: 2.6813 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:40:16 - INFO - Epoch  23 | Train Loss: 0.8174 | Train Acc: 0.8061 | Dev Loss: 3.1604 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:40:16 - INFO - Epoch  24 | Train Loss: 0.9464 | Train Acc: 0.7551 | Dev Loss: 1.4101 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:40:16 - INFO - Epoch  25 | Train Loss: 1.1331 | Train Acc: 0.7653 | Dev Loss: 2.6334 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:40:16 - INFO - Epoch  26 | Train Loss: 0.7299 | Train Acc: 0.8163 | Dev Loss: 2.1125 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:40:17 - INFO - Epoch  27 | Train Loss: 0.7903 | Train Acc: 0.7959 | Dev Loss: 2.7206 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:40:17 - INFO - Epoch  28 | Train Loss: 0.7625 | Train Acc: 0.7449 | Dev Loss: 2.1281 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:40:17 - INFO - Epoch  29 | Train Loss: 0.9270 | Train Acc: 0.7245 | Dev Loss: 3.7182 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:40:17 - INFO - Epoch  30 | Train Loss: 0.9006 | Train Acc: 0.7041 | Dev Loss: 3.6510 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:40:17 - INFO - Epoch  31 | Train Loss: 0.6877 | Train Acc: 0.6837 | Dev Loss: 3.3506 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:40:17 - INFO - Epoch  32 | Train Loss: 0.9151 | Train Acc: 0.6837 | Dev Loss: 1.4959 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000493 | Time: 0.1s
+2026-01-28 02:40:17 - INFO - Epoch  33 | Train Loss: 0.9019 | Train Acc: 0.7653 | Dev Loss: 2.3157 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:40:17 - INFO - Epoch  34 | Train Loss: 0.9131 | Train Acc: 0.8469 | Dev Loss: 2.0188 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:40:17 - INFO - Epoch  35 | Train Loss: 0.4613 | Train Acc: 0.8061 | Dev Loss: 1.7807 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000491 | Time: 0.1s
+2026-01-28 02:40:17 - INFO - Epoch  36 | Train Loss: 0.5403 | Train Acc: 0.8776 | Dev Loss: 1.6628 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000490 | Time: 0.1s
+2026-01-28 02:40:17 - INFO - Epoch  37 | Train Loss: 0.7824 | Train Acc: 0.7653 | Dev Loss: 0.8247 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:40:17 - INFO - Epoch  38 | Train Loss: 0.7878 | Train Acc: 0.7551 | Dev Loss: 3.4499 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:40:17 - INFO - Epoch  39 | Train Loss: 0.7697 | Train Acc: 0.7245 | Dev Loss: 2.2887 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000488 | Time: 0.1s
+2026-01-28 02:40:17 - INFO - Epoch  40 | Train Loss: 0.7647 | Train Acc: 0.7347 | Dev Loss: 1.4308 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000487 | Time: 0.1s
+2026-01-28 02:40:18 - INFO - Epoch  41 | Train Loss: 0.5180 | Train Acc: 0.7551 | Dev Loss: 1.8898 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000486 | Time: 0.1s
+2026-01-28 02:40:18 - INFO - Epoch  42 | Train Loss: 0.4400 | Train Acc: 0.8878 | Dev Loss: 1.1853 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000485 | Time: 0.1s
+2026-01-28 02:40:18 - INFO - Epoch  43 | Train Loss: 0.6444 | Train Acc: 0.8061 | Dev Loss: 1.7262 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000484 | Time: 0.1s
+2026-01-28 02:40:18 - INFO - Epoch  44 | Train Loss: 0.5032 | Train Acc: 0.7857 | Dev Loss: 2.2939 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000483 | Time: 0.1s
+2026-01-28 02:40:18 - INFO - Epoch  45 | Train Loss: 0.5582 | Train Acc: 0.7551 | Dev Loss: 2.1865 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000482 | Time: 0.1s
+2026-01-28 02:40:18 - INFO - Epoch  46 | Train Loss: 0.6410 | Train Acc: 0.7143 | Dev Loss: 1.4580 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000481 | Time: 0.1s
+2026-01-28 02:40:18 - INFO - Epoch  47 | Train Loss: 0.6251 | Train Acc: 0.7347 | Dev Loss: 1.5934 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000480 | Time: 0.1s
+2026-01-28 02:40:18 - INFO - Epoch  48 | Train Loss: 0.6114 | Train Acc: 0.7653 | Dev Loss: 0.8567 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000479 | Time: 0.1s
+2026-01-28 02:40:18 - INFO - Epoch  49 | Train Loss: 0.5883 | Train Acc: 0.8163 | Dev Loss: 1.6249 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000478 | Time: 0.1s
+2026-01-28 02:40:18 - INFO - Epoch  50 | Train Loss: 0.7840 | Train Acc: 0.7551 | Dev Loss: 1.6245 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000477 | Time: 0.1s
+2026-01-28 02:40:18 - INFO - Epoch  51 | Train Loss: 0.5140 | Train Acc: 0.7857 | Dev Loss: 1.5046 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000476 | Time: 0.1s
+2026-01-28 02:40:18 - INFO - Epoch  52 | Train Loss: 0.4333 | Train Acc: 0.8265 | Dev Loss: 1.1265 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000475 | Time: 0.1s
+2026-01-28 02:40:18 - INFO - Epoch  53 | Train Loss: 0.4595 | Train Acc: 0.7347 | Dev Loss: 1.0185 | Dev Acc: 0.6667 | Dev F1: 0.5333 | LR: 0.000473 | Time: 0.1s
+2026-01-28 02:40:18 - INFO - Epoch  54 | Train Loss: 0.4508 | Train Acc: 0.7857 | Dev Loss: 2.0174 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000472 | Time: 0.1s
+2026-01-28 02:40:18 - INFO - Epoch  55 | Train Loss: 0.4824 | Train Acc: 0.8571 | Dev Loss: 1.4704 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000471 | Time: 0.1s
+2026-01-28 02:40:19 - INFO - Epoch  56 | Train Loss: 0.4311 | Train Acc: 0.8571 | Dev Loss: 1.2864 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000470 | Time: 0.1s
+2026-01-28 02:40:19 - INFO - Epoch  57 | Train Loss: 0.6774 | Train Acc: 0.7245 | Dev Loss: 2.5673 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000468 | Time: 0.1s
+2026-01-28 02:40:19 - INFO - Epoch  58 | Train Loss: 0.6470 | Train Acc: 0.7959 | Dev Loss: 2.8984 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000467 | Time: 0.1s
+2026-01-28 02:40:19 - INFO - Epoch  59 | Train Loss: 0.5531 | Train Acc: 0.8265 | Dev Loss: 1.6390 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000466 | Time: 0.1s
+2026-01-28 02:40:19 - INFO - Epoch  60 | Train Loss: 0.3958 | Train Acc: 0.8367 | Dev Loss: 1.6869 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000464 | Time: 0.1s
+2026-01-28 02:40:19 - INFO - Epoch  61 | Train Loss: 0.3718 | Train Acc: 0.8878 | Dev Loss: 1.6891 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000463 | Time: 0.1s
+2026-01-28 02:40:19 - INFO - Epoch  62 | Train Loss: 0.6095 | Train Acc: 0.7041 | Dev Loss: 1.4057 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000461 | Time: 0.1s
+2026-01-28 02:40:19 - INFO - Epoch  63 | Train Loss: 0.4648 | Train Acc: 0.7959 | Dev Loss: 2.0635 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000460 | Time: 0.1s
+2026-01-28 02:40:19 - INFO - Epoch  64 | Train Loss: 0.4946 | Train Acc: 0.7857 | Dev Loss: 0.8295 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000459 | Time: 0.1s
+2026-01-28 02:40:19 - INFO - Epoch  65 | Train Loss: 0.4006 | Train Acc: 0.7551 | Dev Loss: 0.7084 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000457 | Time: 0.1s
+2026-01-28 02:40:19 - INFO - Epoch  66 | Train Loss: 0.5283 | Train Acc: 0.8265 | Dev Loss: 1.5513 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000455 | Time: 0.1s
+2026-01-28 02:40:19 - INFO - Epoch  67 | Train Loss: 0.5044 | Train Acc: 0.7653 | Dev Loss: 0.9421 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000454 | Time: 0.1s
+2026-01-28 02:40:19 - INFO - Early Stopped at epoch 67. Best epoch: 17, Best Dev F1: 0.8918
+2026-01-28 02:40:19 - INFO - Training finished. Best epoch: 17, Best Dev Acc: 0.8889, Best Dev F1: 0.8918
+2026-01-28 02:40:19 - INFO - 
+Fold 1 Results:
+2026-01-28 02:40:19 - INFO - Single Acc: 0.6000 | Single F1: 0.5682
+2026-01-28 02:40:19 - INFO - Ensemble Acc: 0.6000 | Ensemble F1: 0.5682
+2026-01-28 02:40:19 - INFO - Kappa: 0.0000 | F1 Macro: 0.4886
+2026-01-28 02:40:19 - INFO - 
+----------------------------------------
+2026-01-28 02:40:19 - INFO - Fold 2/5 (Seed 2030)
+2026-01-28 02:40:19 - INFO - ----------------------------------------
+2026-01-28 02:40:20 - INFO - Epoch   1 | Train Loss: 7.7995 | Train Acc: 0.1837 | Dev Loss: 8.3156 | Dev Acc: 0.2222 | Dev F1: 0.2963 | LR: 0.000054 | Time: 0.1s
+2026-01-28 02:40:20 - INFO - Epoch   2 | Train Loss: 6.1811 | Train Acc: 0.2041 | Dev Loss: 7.5796 | Dev Acc: 0.1111 | Dev F1: 0.1905 | LR: 0.000104 | Time: 0.1s
+2026-01-28 02:40:20 - INFO - Epoch   3 | Train Loss: 5.1541 | Train Acc: 0.2245 | Dev Loss: 6.4637 | Dev Acc: 0.1111 | Dev F1: 0.1905 | LR: 0.000153 | Time: 0.1s
+2026-01-28 02:40:20 - INFO - Epoch   4 | Train Loss: 4.1552 | Train Acc: 0.3571 | Dev Loss: 7.0897 | Dev Acc: 0.2222 | Dev F1: 0.3333 | LR: 0.000203 | Time: 0.1s
+2026-01-28 02:40:20 - INFO - Epoch   5 | Train Loss: 4.7496 | Train Acc: 0.3571 | Dev Loss: 5.5293 | Dev Acc: 0.2222 | Dev F1: 0.2963 | LR: 0.000252 | Time: 0.1s
+2026-01-28 02:40:20 - INFO - Epoch   6 | Train Loss: 3.4087 | Train Acc: 0.5000 | Dev Loss: 3.1324 | Dev Acc: 0.3333 | Dev F1: 0.3636 | LR: 0.000302 | Time: 0.2s
+2026-01-28 02:40:20 - INFO - Epoch   7 | Train Loss: 2.4014 | Train Acc: 0.5408 | Dev Loss: 3.4963 | Dev Acc: 0.3333 | Dev F1: 0.4000 | LR: 0.000351 | Time: 0.1s
+2026-01-28 02:40:21 - INFO - Epoch   8 | Train Loss: 2.6766 | Train Acc: 0.6429 | Dev Loss: 4.7589 | Dev Acc: 0.5556 | Dev F1: 0.6182 | LR: 0.000401 | Time: 0.1s
+2026-01-28 02:40:21 - INFO - Epoch   9 | Train Loss: 1.9780 | Train Acc: 0.6939 | Dev Loss: 6.4485 | Dev Acc: 0.4444 | Dev F1: 0.5778 | LR: 0.000450 | Time: 0.1s
+2026-01-28 02:40:21 - INFO - Epoch  10 | Train Loss: 2.4817 | Train Acc: 0.6531 | Dev Loss: 2.1771 | Dev Acc: 0.5556 | Dev F1: 0.6222 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:21 - INFO - Epoch  11 | Train Loss: 2.3007 | Train Acc: 0.6429 | Dev Loss: 3.5121 | Dev Acc: 0.6667 | Dev F1: 0.6889 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:21 - INFO - Epoch  12 | Train Loss: 3.1181 | Train Acc: 0.6327 | Dev Loss: 2.4247 | Dev Acc: 0.7778 | Dev F1: 0.8222 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:21 - INFO - Epoch  13 | Train Loss: 1.8615 | Train Acc: 0.6224 | Dev Loss: 5.5554 | Dev Acc: 0.6667 | Dev F1: 0.6889 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:21 - INFO - Epoch  14 | Train Loss: 1.6088 | Train Acc: 0.7959 | Dev Loss: 5.0946 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:21 - INFO - Epoch  15 | Train Loss: 1.4844 | Train Acc: 0.6837 | Dev Loss: 3.7036 | Dev Acc: 0.2222 | Dev F1: 0.1212 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:22 - INFO - Epoch  16 | Train Loss: 1.6801 | Train Acc: 0.7653 | Dev Loss: 2.3892 | Dev Acc: 0.7778 | Dev F1: 0.8283 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:22 - INFO - Epoch  17 | Train Loss: 1.5664 | Train Acc: 0.7041 | Dev Loss: 1.8274 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:22 - INFO - Epoch  18 | Train Loss: 1.2392 | Train Acc: 0.6224 | Dev Loss: 3.8065 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:22 - INFO - Epoch  19 | Train Loss: 1.2135 | Train Acc: 0.7755 | Dev Loss: 1.6116 | Dev Acc: 0.5556 | Dev F1: 0.5778 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:22 - INFO - Epoch  20 | Train Loss: 1.2082 | Train Acc: 0.8367 | Dev Loss: 3.3357 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:22 - INFO - Epoch  21 | Train Loss: 1.5696 | Train Acc: 0.7143 | Dev Loss: 2.7309 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000498 | Time: 0.2s
+2026-01-28 02:40:22 - INFO - Epoch  22 | Train Loss: 1.1353 | Train Acc: 0.7449 | Dev Loss: 1.3391 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:40:23 - INFO - Epoch  23 | Train Loss: 0.7087 | Train Acc: 0.8061 | Dev Loss: 2.6219 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:40:23 - INFO - Epoch  24 | Train Loss: 0.6790 | Train Acc: 0.7857 | Dev Loss: 2.0329 | Dev Acc: 0.6667 | Dev F1: 0.5333 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:40:23 - INFO - Epoch  25 | Train Loss: 0.7667 | Train Acc: 0.7653 | Dev Loss: 1.4364 | Dev Acc: 0.6667 | Dev F1: 0.5333 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:40:23 - INFO - Epoch  26 | Train Loss: 0.6740 | Train Acc: 0.7959 | Dev Loss: 2.4427 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:40:23 - INFO - Epoch  27 | Train Loss: 0.8406 | Train Acc: 0.8469 | Dev Loss: 0.7387 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:40:23 - INFO - Epoch  28 | Train Loss: 0.7300 | Train Acc: 0.7959 | Dev Loss: 1.6995 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:40:23 - INFO - Epoch  29 | Train Loss: 0.8376 | Train Acc: 0.6939 | Dev Loss: 0.5054 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:40:23 - INFO - Epoch  30 | Train Loss: 1.0167 | Train Acc: 0.7041 | Dev Loss: 0.3808 | Dev Acc: 0.8889 | Dev F1: 0.8821 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:40:24 - INFO - Epoch  31 | Train Loss: 0.5069 | Train Acc: 0.8163 | Dev Loss: 0.8420 | Dev Acc: 0.8889 | Dev F1: 0.8821 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:40:24 - INFO - Epoch  32 | Train Loss: 0.7624 | Train Acc: 0.7551 | Dev Loss: 0.9102 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000493 | Time: 0.1s
+2026-01-28 02:40:24 - INFO - Epoch  33 | Train Loss: 0.6671 | Train Acc: 0.7551 | Dev Loss: 0.0972 | Dev Acc: 0.8889 | Dev F1: 0.8918 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:40:24 - INFO - Epoch  34 | Train Loss: 0.9261 | Train Acc: 0.7653 | Dev Loss: 0.3787 | Dev Acc: 0.7778 | Dev F1: 0.7778 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:40:24 - INFO - Epoch  35 | Train Loss: 0.7772 | Train Acc: 0.7959 | Dev Loss: 1.6729 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000491 | Time: 0.1s
+2026-01-28 02:40:24 - INFO - Epoch  36 | Train Loss: 0.7200 | Train Acc: 0.7755 | Dev Loss: 1.3889 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000490 | Time: 0.1s
+2026-01-28 02:40:24 - INFO - Epoch  37 | Train Loss: 0.5835 | Train Acc: 0.7653 | Dev Loss: 1.5995 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:40:25 - INFO - Epoch  38 | Train Loss: 0.6234 | Train Acc: 0.8061 | Dev Loss: 0.5608 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:40:25 - INFO - Epoch  39 | Train Loss: 0.8140 | Train Acc: 0.7653 | Dev Loss: 0.4941 | Dev Acc: 0.6667 | Dev F1: 0.6667 | LR: 0.000488 | Time: 0.1s
+2026-01-28 02:40:25 - INFO - Epoch  40 | Train Loss: 0.5891 | Train Acc: 0.7653 | Dev Loss: 0.0750 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000487 | Time: 0.1s
+2026-01-28 02:40:25 - INFO - Epoch  41 | Train Loss: 0.5465 | Train Acc: 0.8265 | Dev Loss: 0.5790 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000486 | Time: 0.1s
+2026-01-28 02:40:25 - INFO - Epoch  42 | Train Loss: 0.4834 | Train Acc: 0.7755 | Dev Loss: 0.2682 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000485 | Time: 0.1s
+2026-01-28 02:40:25 - INFO - Epoch  43 | Train Loss: 0.5795 | Train Acc: 0.7551 | Dev Loss: 0.9825 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000484 | Time: 0.1s
+2026-01-28 02:40:25 - INFO - Epoch  44 | Train Loss: 0.3835 | Train Acc: 0.8061 | Dev Loss: 0.2335 | Dev Acc: 0.7778 | Dev F1: 0.7833 | LR: 0.000483 | Time: 0.1s
+2026-01-28 02:40:25 - INFO - Epoch  45 | Train Loss: 0.4484 | Train Acc: 0.8367 | Dev Loss: 0.2590 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000482 | Time: 0.1s
+2026-01-28 02:40:26 - INFO - Epoch  46 | Train Loss: 0.5126 | Train Acc: 0.8265 | Dev Loss: 1.0452 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000481 | Time: 0.1s
+2026-01-28 02:40:26 - INFO - Epoch  47 | Train Loss: 0.4354 | Train Acc: 0.7755 | Dev Loss: 1.2643 | Dev Acc: 0.7778 | Dev F1: 0.7778 | LR: 0.000480 | Time: 0.1s
+2026-01-28 02:40:26 - INFO - Epoch  48 | Train Loss: 0.2349 | Train Acc: 0.8163 | Dev Loss: 1.0221 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000479 | Time: 0.1s
+2026-01-28 02:40:26 - INFO - Epoch  49 | Train Loss: 0.4493 | Train Acc: 0.8061 | Dev Loss: 0.4894 | Dev Acc: 0.6667 | Dev F1: 0.5333 | LR: 0.000478 | Time: 0.1s
+2026-01-28 02:40:26 - INFO - Epoch  50 | Train Loss: 0.5053 | Train Acc: 0.8571 | Dev Loss: 0.8455 | Dev Acc: 0.2222 | Dev F1: 0.2222 | LR: 0.000477 | Time: 0.1s
+2026-01-28 02:40:26 - INFO - Epoch  51 | Train Loss: 0.6237 | Train Acc: 0.7143 | Dev Loss: 0.9666 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000476 | Time: 0.1s
+2026-01-28 02:40:26 - INFO - Epoch  52 | Train Loss: 0.6039 | Train Acc: 0.7959 | Dev Loss: 0.6167 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000475 | Time: 0.1s
+2026-01-28 02:40:27 - INFO - Epoch  53 | Train Loss: 0.4797 | Train Acc: 0.8163 | Dev Loss: 1.0149 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000473 | Time: 0.1s
+2026-01-28 02:40:27 - INFO - Epoch  54 | Train Loss: 0.3153 | Train Acc: 0.8163 | Dev Loss: 0.6549 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000472 | Time: 0.1s
+2026-01-28 02:40:27 - INFO - Epoch  55 | Train Loss: 0.4624 | Train Acc: 0.8163 | Dev Loss: 0.7487 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000471 | Time: 0.1s
+2026-01-28 02:40:27 - INFO - Epoch  56 | Train Loss: 0.4640 | Train Acc: 0.7755 | Dev Loss: 0.7393 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000470 | Time: 0.1s
+2026-01-28 02:40:27 - INFO - Epoch  57 | Train Loss: 0.3623 | Train Acc: 0.8163 | Dev Loss: 0.5612 | Dev Acc: 0.7778 | Dev F1: 0.7778 | LR: 0.000468 | Time: 0.1s
+2026-01-28 02:40:27 - INFO - Epoch  58 | Train Loss: 0.5058 | Train Acc: 0.7857 | Dev Loss: 0.9023 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000467 | Time: 0.1s
+2026-01-28 02:40:27 - INFO - Epoch  59 | Train Loss: 0.4161 | Train Acc: 0.7959 | Dev Loss: 0.7915 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000466 | Time: 0.1s
+2026-01-28 02:40:27 - INFO - Epoch  60 | Train Loss: 0.4171 | Train Acc: 0.8878 | Dev Loss: 0.8712 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000464 | Time: 0.1s
+2026-01-28 02:40:28 - INFO - Epoch  61 | Train Loss: 0.4743 | Train Acc: 0.8163 | Dev Loss: 1.4217 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000463 | Time: 0.1s
+2026-01-28 02:40:28 - INFO - Epoch  62 | Train Loss: 0.3882 | Train Acc: 0.8163 | Dev Loss: 0.8297 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000461 | Time: 0.1s
+2026-01-28 02:40:28 - INFO - Epoch  63 | Train Loss: 0.4547 | Train Acc: 0.8163 | Dev Loss: 1.0827 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000460 | Time: 0.1s
+2026-01-28 02:40:28 - INFO - Epoch  64 | Train Loss: 0.3833 | Train Acc: 0.8163 | Dev Loss: 1.4872 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000459 | Time: 0.1s
+2026-01-28 02:40:28 - INFO - Epoch  65 | Train Loss: 0.3760 | Train Acc: 0.8367 | Dev Loss: 0.6190 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000457 | Time: 0.1s
+2026-01-28 02:40:28 - INFO - Epoch  66 | Train Loss: 0.5817 | Train Acc: 0.8367 | Dev Loss: 1.1136 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000455 | Time: 0.1s
+2026-01-28 02:40:28 - INFO - Epoch  67 | Train Loss: 0.3980 | Train Acc: 0.7755 | Dev Loss: 1.4414 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000454 | Time: 0.1s
+2026-01-28 02:40:28 - INFO - Epoch  68 | Train Loss: 0.3981 | Train Acc: 0.8571 | Dev Loss: 1.1144 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000452 | Time: 0.1s
+2026-01-28 02:40:29 - INFO - Epoch  69 | Train Loss: 0.3414 | Train Acc: 0.8673 | Dev Loss: 0.9266 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000451 | Time: 0.1s
+2026-01-28 02:40:29 - INFO - Epoch  70 | Train Loss: 0.4268 | Train Acc: 0.7551 | Dev Loss: 1.2706 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000449 | Time: 0.1s
+2026-01-28 02:40:29 - INFO - Epoch  71 | Train Loss: 0.3438 | Train Acc: 0.8469 | Dev Loss: 1.2179 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000447 | Time: 0.1s
+2026-01-28 02:40:29 - INFO - Epoch  72 | Train Loss: 0.2066 | Train Acc: 0.9286 | Dev Loss: 0.9071 | Dev Acc: 0.7778 | Dev F1: 0.7381 | LR: 0.000446 | Time: 0.1s
+2026-01-28 02:40:29 - INFO - Epoch  73 | Train Loss: 0.2581 | Train Acc: 0.8878 | Dev Loss: 0.8050 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000444 | Time: 0.1s
+2026-01-28 02:40:29 - INFO - Epoch  74 | Train Loss: 0.2373 | Train Acc: 0.8673 | Dev Loss: 0.7954 | Dev Acc: 0.7778 | Dev F1: 0.7778 | LR: 0.000442 | Time: 0.1s
+2026-01-28 02:40:29 - INFO - Epoch  75 | Train Loss: 0.3545 | Train Acc: 0.9388 | Dev Loss: 1.1609 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000441 | Time: 0.1s
+2026-01-28 02:40:30 - INFO - Epoch  76 | Train Loss: 0.3523 | Train Acc: 0.8469 | Dev Loss: 1.2097 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000439 | Time: 0.1s
+2026-01-28 02:40:30 - INFO - Epoch  77 | Train Loss: 0.2537 | Train Acc: 0.8061 | Dev Loss: 0.7513 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000437 | Time: 0.2s
+2026-01-28 02:40:30 - INFO - Epoch  78 | Train Loss: 0.3836 | Train Acc: 0.7755 | Dev Loss: 1.0182 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000435 | Time: 0.1s
+2026-01-28 02:40:30 - INFO - Epoch  79 | Train Loss: 0.4068 | Train Acc: 0.8776 | Dev Loss: 1.4490 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000433 | Time: 0.1s
+2026-01-28 02:40:30 - INFO - Epoch  80 | Train Loss: 0.3995 | Train Acc: 0.8571 | Dev Loss: 1.5011 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000432 | Time: 0.1s
+2026-01-28 02:40:30 - INFO - Epoch  81 | Train Loss: 0.4010 | Train Acc: 0.8265 | Dev Loss: 0.9718 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000430 | Time: 0.1s
+2026-01-28 02:40:30 - INFO - Epoch  82 | Train Loss: 0.3679 | Train Acc: 0.8265 | Dev Loss: 0.9840 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000428 | Time: 0.1s
+2026-01-28 02:40:31 - INFO - Epoch  83 | Train Loss: 0.3903 | Train Acc: 0.8571 | Dev Loss: 1.1727 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000426 | Time: 0.1s
+2026-01-28 02:40:31 - INFO - Early Stopped at epoch 83. Best epoch: 33, Best Dev F1: 0.8918
+2026-01-28 02:40:31 - INFO - Training finished. Best epoch: 33, Best Dev Acc: 0.8889, Best Dev F1: 0.8918
+2026-01-28 02:40:31 - INFO - 
+Fold 2 Results:
+2026-01-28 02:40:31 - INFO - Single Acc: 0.4667 | Single F1: 0.4667
+2026-01-28 02:40:31 - INFO - Ensemble Acc: 0.4667 | Ensemble F1: 0.4667
+2026-01-28 02:40:31 - INFO - Kappa: -0.2000 | F1 Macro: 0.4000
+2026-01-28 02:40:31 - INFO - 
+----------------------------------------
+2026-01-28 02:40:31 - INFO - Fold 3/5 (Seed 2030)
+2026-01-28 02:40:31 - INFO - ----------------------------------------
+2026-01-28 02:40:31 - INFO - Epoch   1 | Train Loss: 3.4011 | Train Acc: 0.3469 | Dev Loss: 3.3372 | Dev Acc: 0.6667 | Dev F1: 0.5333 | LR: 0.000054 | Time: 0.1s
+2026-01-28 02:40:31 - INFO - Epoch   2 | Train Loss: 2.8312 | Train Acc: 0.4388 | Dev Loss: 2.8547 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000104 | Time: 0.1s
+2026-01-28 02:40:31 - INFO - Epoch   3 | Train Loss: 1.6815 | Train Acc: 0.6327 | Dev Loss: 2.7388 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000153 | Time: 0.2s
+2026-01-28 02:40:31 - INFO - Epoch   4 | Train Loss: 1.7672 | Train Acc: 0.6735 | Dev Loss: 3.2259 | Dev Acc: 0.6667 | Dev F1: 0.6795 | LR: 0.000203 | Time: 0.1s
+2026-01-28 02:40:31 - INFO - Epoch   5 | Train Loss: 1.4796 | Train Acc: 0.7041 | Dev Loss: 1.7784 | Dev Acc: 0.6667 | Dev F1: 0.6795 | LR: 0.000252 | Time: 0.1s
+2026-01-28 02:40:31 - INFO - Epoch   6 | Train Loss: 1.3129 | Train Acc: 0.7449 | Dev Loss: 3.7968 | Dev Acc: 0.5556 | Dev F1: 0.6182 | LR: 0.000302 | Time: 0.1s
+2026-01-28 02:40:32 - INFO - Epoch   7 | Train Loss: 2.1073 | Train Acc: 0.6837 | Dev Loss: 3.5615 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000351 | Time: 0.1s
+2026-01-28 02:40:32 - INFO - Epoch   8 | Train Loss: 1.4801 | Train Acc: 0.6939 | Dev Loss: 2.1628 | Dev Acc: 0.6667 | Dev F1: 0.7071 | LR: 0.000401 | Time: 0.1s
+2026-01-28 02:40:32 - INFO - Epoch   9 | Train Loss: 1.8563 | Train Acc: 0.6939 | Dev Loss: 2.0990 | Dev Acc: 0.6667 | Dev F1: 0.7071 | LR: 0.000450 | Time: 0.2s
+2026-01-28 02:40:32 - INFO - Epoch  10 | Train Loss: 1.2960 | Train Acc: 0.6735 | Dev Loss: 3.3304 | Dev Acc: 0.4444 | Dev F1: 0.4747 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:32 - INFO - Epoch  11 | Train Loss: 1.8909 | Train Acc: 0.6837 | Dev Loss: 2.1532 | Dev Acc: 0.3333 | Dev F1: 0.3619 | LR: 0.000500 | Time: 0.2s
+2026-01-28 02:40:32 - INFO - Epoch  12 | Train Loss: 1.4159 | Train Acc: 0.7245 | Dev Loss: 0.8994 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000500 | Time: 0.2s
+2026-01-28 02:40:32 - INFO - Epoch  13 | Train Loss: 1.9503 | Train Acc: 0.6122 | Dev Loss: 1.2216 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:33 - INFO - Epoch  14 | Train Loss: 0.9612 | Train Acc: 0.7449 | Dev Loss: 3.3467 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:33 - INFO - Epoch  15 | Train Loss: 1.3718 | Train Acc: 0.6735 | Dev Loss: 3.2916 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:33 - INFO - Epoch  16 | Train Loss: 1.6734 | Train Acc: 0.7653 | Dev Loss: 2.7223 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:33 - INFO - Epoch  17 | Train Loss: 1.1430 | Train Acc: 0.7959 | Dev Loss: 2.4402 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:33 - INFO - Epoch  18 | Train Loss: 0.9937 | Train Acc: 0.7857 | Dev Loss: 1.2940 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:33 - INFO - Epoch  19 | Train Loss: 1.1909 | Train Acc: 0.6735 | Dev Loss: 1.4123 | Dev Acc: 0.3333 | Dev F1: 0.3148 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:33 - INFO - Epoch  20 | Train Loss: 1.0337 | Train Acc: 0.7347 | Dev Loss: 1.9474 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:34 - INFO - Epoch  21 | Train Loss: 1.3659 | Train Acc: 0.6939 | Dev Loss: 1.5865 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:40:34 - INFO - Epoch  22 | Train Loss: 0.9579 | Train Acc: 0.8061 | Dev Loss: 1.9250 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:40:34 - INFO - Epoch  23 | Train Loss: 1.2842 | Train Acc: 0.7245 | Dev Loss: 1.8451 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:40:34 - INFO - Epoch  24 | Train Loss: 0.5651 | Train Acc: 0.7857 | Dev Loss: 1.4800 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:40:34 - INFO - Epoch  25 | Train Loss: 0.8622 | Train Acc: 0.7857 | Dev Loss: 0.6291 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:40:34 - INFO - Epoch  26 | Train Loss: 1.0572 | Train Acc: 0.7653 | Dev Loss: 1.1772 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:40:34 - INFO - Epoch  27 | Train Loss: 0.8456 | Train Acc: 0.7449 | Dev Loss: 1.3320 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:40:34 - INFO - Epoch  28 | Train Loss: 1.0537 | Train Acc: 0.7449 | Dev Loss: 0.8215 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:40:35 - INFO - Epoch  29 | Train Loss: 0.6922 | Train Acc: 0.8673 | Dev Loss: 1.0623 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:40:35 - INFO - Epoch  30 | Train Loss: 0.4424 | Train Acc: 0.8061 | Dev Loss: 0.9854 | Dev Acc: 0.7778 | Dev F1: 0.7778 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:40:35 - INFO - Epoch  31 | Train Loss: 0.8146 | Train Acc: 0.7347 | Dev Loss: 1.6562 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:40:35 - INFO - Epoch  32 | Train Loss: 0.8643 | Train Acc: 0.7041 | Dev Loss: 1.6823 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000493 | Time: 0.1s
+2026-01-28 02:40:35 - INFO - Epoch  33 | Train Loss: 0.9494 | Train Acc: 0.7551 | Dev Loss: 2.2824 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:40:35 - INFO - Epoch  34 | Train Loss: 0.8509 | Train Acc: 0.7449 | Dev Loss: 1.0562 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:40:35 - INFO - Epoch  35 | Train Loss: 0.7669 | Train Acc: 0.7551 | Dev Loss: 1.3054 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000491 | Time: 0.1s
+2026-01-28 02:40:36 - INFO - Epoch  36 | Train Loss: 0.9360 | Train Acc: 0.6735 | Dev Loss: 1.5056 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000490 | Time: 0.1s
+2026-01-28 02:40:36 - INFO - Epoch  37 | Train Loss: 0.8676 | Train Acc: 0.7755 | Dev Loss: 2.4443 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:40:36 - INFO - Epoch  38 | Train Loss: 0.4879 | Train Acc: 0.8163 | Dev Loss: 2.4225 | Dev Acc: 0.5556 | Dev F1: 0.5778 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:40:36 - INFO - Epoch  39 | Train Loss: 0.6170 | Train Acc: 0.7245 | Dev Loss: 2.4289 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000488 | Time: 0.1s
+2026-01-28 02:40:36 - INFO - Epoch  40 | Train Loss: 0.3854 | Train Acc: 0.8673 | Dev Loss: 1.9926 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000487 | Time: 0.1s
+2026-01-28 02:40:36 - INFO - Epoch  41 | Train Loss: 0.4440 | Train Acc: 0.8265 | Dev Loss: 1.8766 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000486 | Time: 0.1s
+2026-01-28 02:40:36 - INFO - Epoch  42 | Train Loss: 0.3943 | Train Acc: 0.7959 | Dev Loss: 1.4447 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000485 | Time: 0.1s
+2026-01-28 02:40:36 - INFO - Epoch  43 | Train Loss: 0.6095 | Train Acc: 0.7959 | Dev Loss: 1.8541 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000484 | Time: 0.1s
+2026-01-28 02:40:37 - INFO - Epoch  44 | Train Loss: 0.5560 | Train Acc: 0.7959 | Dev Loss: 1.9933 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000483 | Time: 0.1s
+2026-01-28 02:40:37 - INFO - Epoch  45 | Train Loss: 0.5845 | Train Acc: 0.7653 | Dev Loss: 1.1201 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000482 | Time: 0.1s
+2026-01-28 02:40:37 - INFO - Epoch  46 | Train Loss: 0.5393 | Train Acc: 0.8163 | Dev Loss: 2.0543 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000481 | Time: 0.1s
+2026-01-28 02:40:37 - INFO - Epoch  47 | Train Loss: 0.5838 | Train Acc: 0.7755 | Dev Loss: 1.0698 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000480 | Time: 0.1s
+2026-01-28 02:40:37 - INFO - Epoch  48 | Train Loss: 0.4316 | Train Acc: 0.8571 | Dev Loss: 0.4521 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000479 | Time: 0.1s
+2026-01-28 02:40:37 - INFO - Epoch  49 | Train Loss: 0.5333 | Train Acc: 0.7245 | Dev Loss: 1.2885 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000478 | Time: 0.1s
+2026-01-28 02:40:37 - INFO - Epoch  50 | Train Loss: 0.5886 | Train Acc: 0.7755 | Dev Loss: 1.0370 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000477 | Time: 0.1s
+2026-01-28 02:40:38 - INFO - Epoch  51 | Train Loss: 0.4340 | Train Acc: 0.8776 | Dev Loss: 0.5929 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000476 | Time: 0.1s
+2026-01-28 02:40:38 - INFO - Epoch  52 | Train Loss: 0.6125 | Train Acc: 0.7245 | Dev Loss: 1.0447 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000475 | Time: 0.2s
+2026-01-28 02:40:38 - INFO - Epoch  53 | Train Loss: 0.4487 | Train Acc: 0.7959 | Dev Loss: 0.5755 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000473 | Time: 0.1s
+2026-01-28 02:40:38 - INFO - Epoch  54 | Train Loss: 0.3202 | Train Acc: 0.8980 | Dev Loss: 0.5392 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000472 | Time: 0.1s
+2026-01-28 02:40:38 - INFO - Epoch  55 | Train Loss: 0.3444 | Train Acc: 0.8571 | Dev Loss: 0.9592 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000471 | Time: 0.1s
+2026-01-28 02:40:38 - INFO - Epoch  56 | Train Loss: 0.6338 | Train Acc: 0.7755 | Dev Loss: 0.7451 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000470 | Time: 0.1s
+2026-01-28 02:40:38 - INFO - Epoch  57 | Train Loss: 0.3068 | Train Acc: 0.8265 | Dev Loss: 1.2600 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000468 | Time: 0.1s
+2026-01-28 02:40:39 - INFO - Epoch  58 | Train Loss: 0.5650 | Train Acc: 0.7755 | Dev Loss: 1.0825 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000467 | Time: 0.1s
+2026-01-28 02:40:39 - INFO - Epoch  59 | Train Loss: 0.5000 | Train Acc: 0.8061 | Dev Loss: 1.3847 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000466 | Time: 0.1s
+2026-01-28 02:40:39 - INFO - Epoch  60 | Train Loss: 0.5403 | Train Acc: 0.7755 | Dev Loss: 1.0770 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000464 | Time: 0.1s
+2026-01-28 02:40:39 - INFO - Epoch  61 | Train Loss: 0.4334 | Train Acc: 0.8673 | Dev Loss: 1.0736 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000463 | Time: 0.1s
+2026-01-28 02:40:39 - INFO - Epoch  62 | Train Loss: 0.4433 | Train Acc: 0.7755 | Dev Loss: 0.8234 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000461 | Time: 0.1s
+2026-01-28 02:40:39 - INFO - Epoch  63 | Train Loss: 0.3198 | Train Acc: 0.8061 | Dev Loss: 0.8984 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000460 | Time: 0.2s
+2026-01-28 02:40:39 - INFO - Epoch  64 | Train Loss: 0.4437 | Train Acc: 0.7755 | Dev Loss: 1.3224 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000459 | Time: 0.1s
+2026-01-28 02:40:40 - INFO - Epoch  65 | Train Loss: 0.5158 | Train Acc: 0.7653 | Dev Loss: 0.9211 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000457 | Time: 0.1s
+2026-01-28 02:40:40 - INFO - Epoch  66 | Train Loss: 0.4113 | Train Acc: 0.7551 | Dev Loss: 1.0099 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000455 | Time: 0.2s
+2026-01-28 02:40:40 - INFO - Epoch  67 | Train Loss: 0.6027 | Train Acc: 0.7959 | Dev Loss: 1.0476 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000454 | Time: 0.2s
+2026-01-28 02:40:40 - INFO - Epoch  68 | Train Loss: 0.2937 | Train Acc: 0.8673 | Dev Loss: 1.2333 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000452 | Time: 0.1s
+2026-01-28 02:40:40 - INFO - Epoch  69 | Train Loss: 0.4081 | Train Acc: 0.8469 | Dev Loss: 1.2156 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000451 | Time: 0.1s
+2026-01-28 02:40:40 - INFO - Epoch  70 | Train Loss: 0.3692 | Train Acc: 0.8163 | Dev Loss: 0.7780 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000449 | Time: 0.1s
+2026-01-28 02:40:40 - INFO - Epoch  71 | Train Loss: 0.3989 | Train Acc: 0.6939 | Dev Loss: 0.4802 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000447 | Time: 0.1s
+2026-01-28 02:40:41 - INFO - Epoch  72 | Train Loss: 0.3404 | Train Acc: 0.7959 | Dev Loss: 1.0744 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000446 | Time: 0.1s
+2026-01-28 02:40:41 - INFO - Epoch  73 | Train Loss: 0.2784 | Train Acc: 0.8367 | Dev Loss: 1.2516 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000444 | Time: 0.1s
+2026-01-28 02:40:41 - INFO - Epoch  74 | Train Loss: 0.4119 | Train Acc: 0.8469 | Dev Loss: 1.3818 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000442 | Time: 0.1s
+2026-01-28 02:40:41 - INFO - Epoch  75 | Train Loss: 0.3799 | Train Acc: 0.8673 | Dev Loss: 1.4191 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000441 | Time: 0.1s
+2026-01-28 02:40:41 - INFO - Epoch  76 | Train Loss: 0.4022 | Train Acc: 0.8469 | Dev Loss: 1.3334 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000439 | Time: 0.1s
+2026-01-28 02:40:41 - INFO - Epoch  77 | Train Loss: 0.5085 | Train Acc: 0.7959 | Dev Loss: 1.1183 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000437 | Time: 0.1s
+2026-01-28 02:40:41 - INFO - Epoch  78 | Train Loss: 0.4476 | Train Acc: 0.8061 | Dev Loss: 0.7911 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000435 | Time: 0.1s
+2026-01-28 02:40:42 - INFO - Epoch  79 | Train Loss: 0.4364 | Train Acc: 0.8265 | Dev Loss: 0.9268 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000433 | Time: 0.1s
+2026-01-28 02:40:42 - INFO - Epoch  80 | Train Loss: 0.3340 | Train Acc: 0.8367 | Dev Loss: 0.6590 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000432 | Time: 0.1s
+2026-01-28 02:40:42 - INFO - Early Stopped at epoch 80. Best epoch: 30, Best Dev F1: 0.7778
+2026-01-28 02:40:42 - INFO - Training finished. Best epoch: 30, Best Dev Acc: 0.7778, Best Dev F1: 0.7778
+2026-01-28 02:40:42 - INFO - 
+Fold 3 Results:
+2026-01-28 02:40:42 - INFO - Single Acc: 0.4667 | Single F1: 0.4667
+2026-01-28 02:40:42 - INFO - Ensemble Acc: 0.8000 | Ensemble F1: 0.7962
+2026-01-28 02:40:42 - INFO - Kappa: 0.5714 | F1 Macro: 0.7847
+2026-01-28 02:40:42 - INFO - 
+----------------------------------------
+2026-01-28 02:40:42 - INFO - Fold 4/5 (Seed 2030)
+2026-01-28 02:40:42 - INFO - ----------------------------------------
+2026-01-28 02:40:42 - INFO - Epoch   1 | Train Loss: 3.7078 | Train Acc: 0.3200 | Dev Loss: 6.1626 | Dev Acc: 0.0000 | Dev F1: 0.0000 | LR: 0.000054 | Time: 0.1s
+2026-01-28 02:40:42 - INFO - Epoch   2 | Train Loss: 3.4556 | Train Acc: 0.3300 | Dev Loss: 4.3481 | Dev Acc: 0.1111 | Dev F1: 0.0952 | LR: 0.000104 | Time: 0.1s
+2026-01-28 02:40:42 - INFO - Epoch   3 | Train Loss: 2.7334 | Train Acc: 0.4000 | Dev Loss: 2.4384 | Dev Acc: 0.3333 | Dev F1: 0.4000 | LR: 0.000153 | Time: 0.1s
+2026-01-28 02:40:42 - INFO - Epoch   4 | Train Loss: 2.8863 | Train Acc: 0.4400 | Dev Loss: 4.1356 | Dev Acc: 0.3333 | Dev F1: 0.3636 | LR: 0.000203 | Time: 0.1s
+2026-01-28 02:40:42 - INFO - Epoch   5 | Train Loss: 2.5950 | Train Acc: 0.5400 | Dev Loss: 3.6878 | Dev Acc: 0.6667 | Dev F1: 0.7222 | LR: 0.000252 | Time: 0.1s
+2026-01-28 02:40:43 - INFO - Epoch   6 | Train Loss: 1.6732 | Train Acc: 0.6100 | Dev Loss: 1.7721 | Dev Acc: 0.4444 | Dev F1: 0.5111 | LR: 0.000302 | Time: 0.1s
+2026-01-28 02:40:43 - INFO - Epoch   7 | Train Loss: 1.9337 | Train Acc: 0.6600 | Dev Loss: 3.8075 | Dev Acc: 0.5556 | Dev F1: 0.5833 | LR: 0.000351 | Time: 0.1s
+2026-01-28 02:40:43 - INFO - Epoch   8 | Train Loss: 1.9291 | Train Acc: 0.5600 | Dev Loss: 2.4997 | Dev Acc: 0.4444 | Dev F1: 0.3905 | LR: 0.000401 | Time: 0.1s
+2026-01-28 02:40:43 - INFO - Epoch   9 | Train Loss: 1.9588 | Train Acc: 0.5700 | Dev Loss: 3.5574 | Dev Acc: 0.4444 | Dev F1: 0.3905 | LR: 0.000450 | Time: 0.1s
+2026-01-28 02:40:43 - INFO - Epoch  10 | Train Loss: 1.8594 | Train Acc: 0.6000 | Dev Loss: 2.3836 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:43 - INFO - Epoch  11 | Train Loss: 0.9856 | Train Acc: 0.7400 | Dev Loss: 2.2351 | Dev Acc: 0.3333 | Dev F1: 0.3619 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:43 - INFO - Epoch  12 | Train Loss: 1.2833 | Train Acc: 0.7800 | Dev Loss: 1.7245 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:44 - INFO - Epoch  13 | Train Loss: 1.4090 | Train Acc: 0.6900 | Dev Loss: 0.7774 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:44 - INFO - Epoch  14 | Train Loss: 1.0899 | Train Acc: 0.7200 | Dev Loss: 2.9009 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:44 - INFO - Epoch  15 | Train Loss: 0.9301 | Train Acc: 0.7700 | Dev Loss: 4.2130 | Dev Acc: 0.1111 | Dev F1: 0.1333 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:44 - INFO - Epoch  16 | Train Loss: 1.5920 | Train Acc: 0.6600 | Dev Loss: 5.1204 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:44 - INFO - Epoch  17 | Train Loss: 0.8741 | Train Acc: 0.8000 | Dev Loss: 2.5424 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:44 - INFO - Epoch  18 | Train Loss: 1.0983 | Train Acc: 0.6700 | Dev Loss: 1.6107 | Dev Acc: 0.3333 | Dev F1: 0.3619 | LR: 0.000499 | Time: 0.2s
+2026-01-28 02:40:44 - INFO - Epoch  19 | Train Loss: 1.2140 | Train Acc: 0.7400 | Dev Loss: 3.1387 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:44 - INFO - Epoch  20 | Train Loss: 1.2454 | Train Acc: 0.7200 | Dev Loss: 1.4376 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:45 - INFO - Epoch  21 | Train Loss: 1.1769 | Train Acc: 0.6800 | Dev Loss: 1.7706 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:40:45 - INFO - Epoch  22 | Train Loss: 1.0098 | Train Acc: 0.6400 | Dev Loss: 1.9798 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:40:45 - INFO - Epoch  23 | Train Loss: 0.5936 | Train Acc: 0.8200 | Dev Loss: 1.6701 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:40:45 - INFO - Epoch  24 | Train Loss: 0.8046 | Train Acc: 0.7100 | Dev Loss: 1.2544 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:40:45 - INFO - Epoch  25 | Train Loss: 0.8805 | Train Acc: 0.7600 | Dev Loss: 1.4284 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:40:45 - INFO - Epoch  26 | Train Loss: 0.7861 | Train Acc: 0.7700 | Dev Loss: 2.5895 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:40:45 - INFO - Epoch  27 | Train Loss: 0.7352 | Train Acc: 0.7900 | Dev Loss: 0.9054 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:40:46 - INFO - Epoch  28 | Train Loss: 0.6466 | Train Acc: 0.7600 | Dev Loss: 0.9242 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000495 | Time: 0.2s
+2026-01-28 02:40:46 - INFO - Epoch  29 | Train Loss: 1.0721 | Train Acc: 0.7300 | Dev Loss: 0.8764 | Dev Acc: 0.5556 | Dev F1: 0.5905 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:40:46 - INFO - Epoch  30 | Train Loss: 0.8559 | Train Acc: 0.6800 | Dev Loss: 1.4915 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:40:46 - INFO - Epoch  31 | Train Loss: 0.6494 | Train Acc: 0.7500 | Dev Loss: 1.0622 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:40:46 - INFO - Epoch  32 | Train Loss: 0.5012 | Train Acc: 0.8200 | Dev Loss: 1.1778 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000493 | Time: 0.1s
+2026-01-28 02:40:46 - INFO - Epoch  33 | Train Loss: 0.9861 | Train Acc: 0.7700 | Dev Loss: 1.2505 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:40:46 - INFO - Epoch  34 | Train Loss: 0.4705 | Train Acc: 0.8400 | Dev Loss: 1.3030 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:40:47 - INFO - Epoch  35 | Train Loss: 0.5316 | Train Acc: 0.8100 | Dev Loss: 0.6351 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000491 | Time: 0.1s
+2026-01-28 02:40:47 - INFO - Epoch  36 | Train Loss: 0.8276 | Train Acc: 0.6600 | Dev Loss: 3.1441 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000490 | Time: 0.1s
+2026-01-28 02:40:47 - INFO - Epoch  37 | Train Loss: 0.6009 | Train Acc: 0.7500 | Dev Loss: 1.5591 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:40:47 - INFO - Epoch  38 | Train Loss: 0.7763 | Train Acc: 0.6700 | Dev Loss: 2.1915 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:40:47 - INFO - Epoch  39 | Train Loss: 0.5034 | Train Acc: 0.7600 | Dev Loss: 0.7064 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000488 | Time: 0.1s
+2026-01-28 02:40:47 - INFO - Epoch  40 | Train Loss: 0.4711 | Train Acc: 0.7600 | Dev Loss: 0.8341 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000487 | Time: 0.2s
+2026-01-28 02:40:47 - INFO - Epoch  41 | Train Loss: 0.7507 | Train Acc: 0.7800 | Dev Loss: 1.3722 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000486 | Time: 0.1s
+2026-01-28 02:40:48 - INFO - Epoch  42 | Train Loss: 0.6730 | Train Acc: 0.7600 | Dev Loss: 0.7919 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000485 | Time: 0.2s
+2026-01-28 02:40:48 - INFO - Epoch  43 | Train Loss: 0.5444 | Train Acc: 0.7600 | Dev Loss: 0.7276 | Dev Acc: 0.4444 | Dev F1: 0.3723 | LR: 0.000484 | Time: 0.2s
+2026-01-28 02:40:48 - INFO - Epoch  44 | Train Loss: 0.5111 | Train Acc: 0.7900 | Dev Loss: 0.8661 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000483 | Time: 0.1s
+2026-01-28 02:40:48 - INFO - Epoch  45 | Train Loss: 0.5327 | Train Acc: 0.7800 | Dev Loss: 0.8024 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000482 | Time: 0.2s
+2026-01-28 02:40:48 - INFO - Epoch  46 | Train Loss: 0.5487 | Train Acc: 0.7900 | Dev Loss: 1.3632 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000481 | Time: 0.1s
+2026-01-28 02:40:48 - INFO - Epoch  47 | Train Loss: 0.6525 | Train Acc: 0.7100 | Dev Loss: 0.7535 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000480 | Time: 0.1s
+2026-01-28 02:40:48 - INFO - Epoch  48 | Train Loss: 0.3192 | Train Acc: 0.8000 | Dev Loss: 0.3793 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000479 | Time: 0.1s
+2026-01-28 02:40:48 - INFO - Epoch  49 | Train Loss: 0.6424 | Train Acc: 0.7500 | Dev Loss: 0.7127 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000478 | Time: 0.1s
+2026-01-28 02:40:48 - INFO - Epoch  50 | Train Loss: 0.4836 | Train Acc: 0.7600 | Dev Loss: 0.6005 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000477 | Time: 0.1s
+2026-01-28 02:40:48 - INFO - Epoch  51 | Train Loss: 0.4675 | Train Acc: 0.8200 | Dev Loss: 0.5258 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000476 | Time: 0.1s
+2026-01-28 02:40:48 - INFO - Epoch  52 | Train Loss: 0.4982 | Train Acc: 0.8100 | Dev Loss: 1.3072 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000475 | Time: 0.1s
+2026-01-28 02:40:49 - INFO - Epoch  53 | Train Loss: 0.4514 | Train Acc: 0.8000 | Dev Loss: 0.9325 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000473 | Time: 0.1s
+2026-01-28 02:40:49 - INFO - Epoch  54 | Train Loss: 0.3366 | Train Acc: 0.8000 | Dev Loss: 0.8855 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000472 | Time: 0.1s
+2026-01-28 02:40:49 - INFO - Epoch  55 | Train Loss: 0.5263 | Train Acc: 0.7900 | Dev Loss: 0.6321 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000471 | Time: 0.1s
+2026-01-28 02:40:49 - INFO - Early Stopped at epoch 55. Best epoch: 5, Best Dev F1: 0.7222
+2026-01-28 02:40:49 - INFO - Training finished. Best epoch: 5, Best Dev Acc: 0.6667, Best Dev F1: 0.7222
+2026-01-28 02:40:49 - INFO - 
+Fold 4 Results:
+2026-01-28 02:40:49 - INFO - Single Acc: 0.7143 | Single F1: 0.6929
+2026-01-28 02:40:49 - INFO - Ensemble Acc: 0.8571 | Ensemble F1: 0.8571
+2026-01-28 02:40:49 - INFO - Kappa: 0.6889 | F1 Macro: 0.8444
+2026-01-28 02:40:49 - INFO - 
+----------------------------------------
+2026-01-28 02:40:49 - INFO - Fold 5/5 (Seed 2030)
+2026-01-28 02:40:49 - INFO - ----------------------------------------
+2026-01-28 02:40:49 - INFO - Epoch   1 | Train Loss: 3.7916 | Train Acc: 0.3900 | Dev Loss: 4.6146 | Dev Acc: 0.0000 | Dev F1: 0.0000 | LR: 0.000054 | Time: 0.1s
+2026-01-28 02:40:49 - INFO - Epoch   2 | Train Loss: 3.2034 | Train Acc: 0.4100 | Dev Loss: 3.2577 | Dev Acc: 0.2222 | Dev F1: 0.3000 | LR: 0.000104 | Time: 0.1s
+2026-01-28 02:40:49 - INFO - Epoch   3 | Train Loss: 2.5625 | Train Acc: 0.5200 | Dev Loss: 3.3593 | Dev Acc: 0.2222 | Dev F1: 0.2815 | LR: 0.000153 | Time: 0.1s
+2026-01-28 02:40:49 - INFO - Epoch   4 | Train Loss: 2.6497 | Train Acc: 0.5500 | Dev Loss: 3.4528 | Dev Acc: 0.3333 | Dev F1: 0.3636 | LR: 0.000203 | Time: 0.1s
+2026-01-28 02:40:49 - INFO - Epoch   5 | Train Loss: 2.5487 | Train Acc: 0.5900 | Dev Loss: 4.2153 | Dev Acc: 0.3333 | Dev F1: 0.4074 | LR: 0.000252 | Time: 0.1s
+2026-01-28 02:40:49 - INFO - Epoch   6 | Train Loss: 2.2206 | Train Acc: 0.6100 | Dev Loss: 3.5305 | Dev Acc: 0.4444 | Dev F1: 0.4970 | LR: 0.000302 | Time: 0.1s
+2026-01-28 02:40:49 - INFO - Epoch   7 | Train Loss: 2.6672 | Train Acc: 0.5700 | Dev Loss: 2.3402 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000351 | Time: 0.1s
+2026-01-28 02:40:49 - INFO - Epoch   8 | Train Loss: 1.6697 | Train Acc: 0.7500 | Dev Loss: 2.3220 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000401 | Time: 0.1s
+2026-01-28 02:40:49 - INFO - Epoch   9 | Train Loss: 2.0759 | Train Acc: 0.6400 | Dev Loss: 0.7440 | Dev Acc: 0.7778 | Dev F1: 0.8283 | LR: 0.000450 | Time: 0.1s
+2026-01-28 02:40:49 - INFO - Epoch  10 | Train Loss: 1.4808 | Train Acc: 0.6600 | Dev Loss: 2.1165 | Dev Acc: 0.5556 | Dev F1: 0.5905 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:50 - INFO - Epoch  11 | Train Loss: 1.2773 | Train Acc: 0.7100 | Dev Loss: 2.1049 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:50 - INFO - Epoch  12 | Train Loss: 1.9653 | Train Acc: 0.7100 | Dev Loss: 0.6683 | Dev Acc: 0.8889 | Dev F1: 0.8821 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:50 - INFO - Epoch  13 | Train Loss: 1.6966 | Train Acc: 0.7000 | Dev Loss: 1.5759 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:50 - INFO - Epoch  14 | Train Loss: 1.6397 | Train Acc: 0.7100 | Dev Loss: 4.3669 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:50 - INFO - Epoch  15 | Train Loss: 2.4045 | Train Acc: 0.5900 | Dev Loss: 3.3051 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:40:50 - INFO - Epoch  16 | Train Loss: 1.3806 | Train Acc: 0.7300 | Dev Loss: 2.0540 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:50 - INFO - Epoch  17 | Train Loss: 1.3365 | Train Acc: 0.6600 | Dev Loss: 3.3797 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:50 - INFO - Epoch  18 | Train Loss: 1.2894 | Train Acc: 0.7100 | Dev Loss: 1.7424 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:50 - INFO - Epoch  19 | Train Loss: 0.9840 | Train Acc: 0.7500 | Dev Loss: 3.2891 | Dev Acc: 0.1111 | Dev F1: 0.1333 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:50 - INFO - Epoch  20 | Train Loss: 1.1140 | Train Acc: 0.6700 | Dev Loss: 2.9813 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:40:50 - INFO - Epoch  21 | Train Loss: 1.3925 | Train Acc: 0.6500 | Dev Loss: 1.9205 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:40:50 - INFO - Epoch  22 | Train Loss: 0.9574 | Train Acc: 0.6900 | Dev Loss: 2.1136 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:40:50 - INFO - Epoch  23 | Train Loss: 1.2628 | Train Acc: 0.7000 | Dev Loss: 1.3538 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:40:50 - INFO - Epoch  24 | Train Loss: 1.2612 | Train Acc: 0.7100 | Dev Loss: 2.2725 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:40:50 - INFO - Epoch  25 | Train Loss: 0.7982 | Train Acc: 0.7900 | Dev Loss: 1.5481 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:40:51 - INFO - Epoch  26 | Train Loss: 0.8221 | Train Acc: 0.8000 | Dev Loss: 1.3618 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:40:51 - INFO - Epoch  27 | Train Loss: 0.8079 | Train Acc: 0.7500 | Dev Loss: 0.8827 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:40:51 - INFO - Epoch  28 | Train Loss: 0.7721 | Train Acc: 0.7600 | Dev Loss: 0.9645 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:40:51 - INFO - Epoch  29 | Train Loss: 1.2293 | Train Acc: 0.6900 | Dev Loss: 2.2446 | Dev Acc: 0.2222 | Dev F1: 0.2222 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:40:51 - INFO - Epoch  30 | Train Loss: 0.4114 | Train Acc: 0.7900 | Dev Loss: 1.9276 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:40:51 - INFO - Epoch  31 | Train Loss: 0.8636 | Train Acc: 0.8500 | Dev Loss: 1.2847 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:40:51 - INFO - Epoch  32 | Train Loss: 0.6170 | Train Acc: 0.8000 | Dev Loss: 1.2084 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000493 | Time: 0.1s
+2026-01-28 02:40:51 - INFO - Epoch  33 | Train Loss: 0.5475 | Train Acc: 0.7100 | Dev Loss: 1.5204 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:40:51 - INFO - Epoch  34 | Train Loss: 0.7015 | Train Acc: 0.7700 | Dev Loss: 1.4738 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:40:52 - INFO - Epoch  35 | Train Loss: 0.7671 | Train Acc: 0.7200 | Dev Loss: 0.6133 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000491 | Time: 0.1s
+2026-01-28 02:40:52 - INFO - Epoch  36 | Train Loss: 0.4190 | Train Acc: 0.8100 | Dev Loss: 0.2007 | Dev Acc: 0.7778 | Dev F1: 0.7778 | LR: 0.000490 | Time: 0.1s
+2026-01-28 02:40:52 - INFO - Epoch  37 | Train Loss: 0.8992 | Train Acc: 0.7400 | Dev Loss: 0.8874 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:40:52 - INFO - Epoch  38 | Train Loss: 0.4350 | Train Acc: 0.8000 | Dev Loss: 1.8413 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:40:52 - INFO - Epoch  39 | Train Loss: 0.7821 | Train Acc: 0.7700 | Dev Loss: 0.7012 | Dev Acc: 0.7778 | Dev F1: 0.7381 | LR: 0.000488 | Time: 0.1s
+2026-01-28 02:40:52 - INFO - Epoch  40 | Train Loss: 0.7456 | Train Acc: 0.8100 | Dev Loss: 0.6974 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000487 | Time: 0.1s
+2026-01-28 02:40:52 - INFO - Epoch  41 | Train Loss: 0.4375 | Train Acc: 0.8400 | Dev Loss: 1.1797 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000486 | Time: 0.1s
+2026-01-28 02:40:53 - INFO - Epoch  42 | Train Loss: 0.4650 | Train Acc: 0.7800 | Dev Loss: 1.1654 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000485 | Time: 0.1s
+2026-01-28 02:40:53 - INFO - Epoch  43 | Train Loss: 0.8874 | Train Acc: 0.7100 | Dev Loss: 1.4852 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000484 | Time: 0.1s
+2026-01-28 02:40:53 - INFO - Epoch  44 | Train Loss: 0.4411 | Train Acc: 0.8200 | Dev Loss: 1.0898 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000483 | Time: 0.1s
+2026-01-28 02:40:53 - INFO - Epoch  45 | Train Loss: 0.5268 | Train Acc: 0.7800 | Dev Loss: 0.7749 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000482 | Time: 0.2s
+2026-01-28 02:40:53 - INFO - Epoch  46 | Train Loss: 0.6801 | Train Acc: 0.7400 | Dev Loss: 0.2808 | Dev Acc: 0.6667 | Dev F1: 0.6667 | LR: 0.000481 | Time: 0.1s
+2026-01-28 02:40:53 - INFO - Epoch  47 | Train Loss: 0.5673 | Train Acc: 0.7200 | Dev Loss: 1.4103 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000480 | Time: 0.2s
+2026-01-28 02:40:53 - INFO - Epoch  48 | Train Loss: 0.7312 | Train Acc: 0.7500 | Dev Loss: 0.5188 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000479 | Time: 0.1s
+2026-01-28 02:40:54 - INFO - Epoch  49 | Train Loss: 0.5299 | Train Acc: 0.8300 | Dev Loss: 1.0700 | Dev Acc: 0.6667 | Dev F1: 0.6667 | LR: 0.000478 | Time: 0.1s
+2026-01-28 02:40:54 - INFO - Epoch  50 | Train Loss: 0.5924 | Train Acc: 0.8200 | Dev Loss: 1.2639 | Dev Acc: 0.6667 | Dev F1: 0.6667 | LR: 0.000477 | Time: 0.1s
+2026-01-28 02:40:54 - INFO - Epoch  51 | Train Loss: 0.7772 | Train Acc: 0.7200 | Dev Loss: 0.5894 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000476 | Time: 0.1s
+2026-01-28 02:40:54 - INFO - Epoch  52 | Train Loss: 0.4365 | Train Acc: 0.8000 | Dev Loss: 0.4975 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000475 | Time: 0.1s
+2026-01-28 02:40:54 - INFO - Epoch  53 | Train Loss: 0.4451 | Train Acc: 0.7900 | Dev Loss: 0.4958 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000473 | Time: 0.2s
+2026-01-28 02:40:54 - INFO - Epoch  54 | Train Loss: 0.4302 | Train Acc: 0.8300 | Dev Loss: 0.8567 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000472 | Time: 0.2s
+2026-01-28 02:40:54 - INFO - Epoch  55 | Train Loss: 0.2641 | Train Acc: 0.8500 | Dev Loss: 0.9420 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000471 | Time: 0.1s
+2026-01-28 02:40:54 - INFO - Epoch  56 | Train Loss: 0.5383 | Train Acc: 0.8100 | Dev Loss: 0.5968 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000470 | Time: 0.1s
+2026-01-28 02:40:55 - INFO - Epoch  57 | Train Loss: 0.4678 | Train Acc: 0.7800 | Dev Loss: 1.0307 | Dev Acc: 0.4444 | Dev F1: 0.3723 | LR: 0.000468 | Time: 0.1s
+2026-01-28 02:40:55 - INFO - Epoch  58 | Train Loss: 0.5170 | Train Acc: 0.8000 | Dev Loss: 0.5188 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000467 | Time: 0.1s
+2026-01-28 02:40:55 - INFO - Epoch  59 | Train Loss: 0.5637 | Train Acc: 0.7500 | Dev Loss: 0.7573 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000466 | Time: 0.1s
+2026-01-28 02:40:55 - INFO - Epoch  60 | Train Loss: 0.4022 | Train Acc: 0.8400 | Dev Loss: 0.7877 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000464 | Time: 0.1s
+2026-01-28 02:40:55 - INFO - Epoch  61 | Train Loss: 0.4484 | Train Acc: 0.7700 | Dev Loss: 0.6710 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000463 | Time: 0.1s
+2026-01-28 02:40:55 - INFO - Epoch  62 | Train Loss: 0.4883 | Train Acc: 0.8200 | Dev Loss: 0.7095 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000461 | Time: 0.1s
+2026-01-28 02:40:55 - INFO - Early Stopped at epoch 62. Best epoch: 12, Best Dev F1: 0.8821
+2026-01-28 02:40:55 - INFO - Training finished. Best epoch: 12, Best Dev Acc: 0.8889, Best Dev F1: 0.8821
+2026-01-28 02:40:55 - INFO - 
+Fold 5 Results:
+2026-01-28 02:40:55 - INFO - Single Acc: 0.5000 | Single F1: 0.4854
+2026-01-28 02:40:55 - INFO - Ensemble Acc: 0.9286 | Ensemble F1: 0.9265
+2026-01-28 02:40:55 - INFO - Kappa: 0.8372 | F1 Macro: 0.9181
+2026-01-28 02:40:55 - INFO - 
+========================================
+2026-01-28 02:40:55 - INFO - Seed 2030 Summary:
+2026-01-28 02:40:55 - INFO - Average Single Acc: 0.5495
+2026-01-28 02:40:55 - INFO - Average Single F1: 0.5360
+2026-01-28 02:40:55 - INFO - Average Ensemble Acc: 0.7305
+2026-01-28 02:40:55 - INFO - Average Ensemble F1: 0.7229
+2026-01-28 02:40:55 - INFO - Average Kappa: 0.3795
+2026-01-28 02:40:55 - INFO - ========================================
+2026-01-28 02:40:55 - INFO - 
+============================================================
+2026-01-28 02:40:55 - INFO - Final Results for closeup:
+2026-01-28 02:40:55 - INFO - Average Ensemble Accuracy: 0.7164
+2026-01-28 02:40:55 - INFO - Average Ensemble F1 Score: 0.7129
+2026-01-28 02:40:55 - INFO - ============================================================
+2026-01-28 02:40:55 - INFO - 
+所有实验完成！结果已保存到: /home/zhangxiaohan/Picture/vit-transformer/guizhou/ratated0/closeup_improved_result.csv
+2026-01-28 02:47:26 - INFO - 
+============================================================
+2026-01-28 02:47:26 - INFO - Start Improved Training (closeup, seed=2030)
+2026-01-28 02:47:26 - INFO - ============================================================
+2026-01-28 02:47:26 - INFO - 
+----------------------------------------
+2026-01-28 02:47:26 - INFO - Fold 1/5 (Seed 2030)
+2026-01-28 02:47:26 - INFO - ----------------------------------------
+2026-01-28 02:47:26 - INFO - Epoch   1 | Train Loss: 3.3686 | Train Acc: 0.5612 | Dev Loss: 1.9129 | Dev Acc: 0.5556 | Dev F1: 0.5778 | LR: 0.000054 | Time: 0.1s
+2026-01-28 02:47:26 - INFO - Epoch   2 | Train Loss: 2.9139 | Train Acc: 0.5918 | Dev Loss: 2.7772 | Dev Acc: 0.5556 | Dev F1: 0.6182 | LR: 0.000104 | Time: 0.1s
+2026-01-28 02:47:26 - INFO - Epoch   3 | Train Loss: 2.2563 | Train Acc: 0.6735 | Dev Loss: 2.6911 | Dev Acc: 0.5556 | Dev F1: 0.5128 | LR: 0.000153 | Time: 0.1s
+2026-01-28 02:47:26 - INFO - Epoch   4 | Train Loss: 2.2292 | Train Acc: 0.6122 | Dev Loss: 1.6430 | Dev Acc: 0.6667 | Dev F1: 0.5333 | LR: 0.000203 | Time: 0.1s
+2026-01-28 02:47:26 - INFO - Epoch   5 | Train Loss: 2.7328 | Train Acc: 0.6429 | Dev Loss: 2.5254 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000252 | Time: 0.1s
+2026-01-28 02:47:27 - INFO - Epoch   6 | Train Loss: 1.5224 | Train Acc: 0.7347 | Dev Loss: 2.1856 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000302 | Time: 0.1s
+2026-01-28 02:47:27 - INFO - Epoch   7 | Train Loss: 1.5788 | Train Acc: 0.7653 | Dev Loss: 3.5688 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000351 | Time: 0.1s
+2026-01-28 02:47:27 - INFO - Epoch   8 | Train Loss: 0.9142 | Train Acc: 0.8265 | Dev Loss: 2.6857 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000401 | Time: 0.1s
+2026-01-28 02:47:27 - INFO - Epoch   9 | Train Loss: 1.1783 | Train Acc: 0.7653 | Dev Loss: 3.0793 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000450 | Time: 0.1s
+2026-01-28 02:47:27 - INFO - Epoch  10 | Train Loss: 1.4285 | Train Acc: 0.6837 | Dev Loss: 3.4435 | Dev Acc: 0.5556 | Dev F1: 0.5778 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:27 - INFO - Epoch  11 | Train Loss: 1.3680 | Train Acc: 0.6837 | Dev Loss: 2.1328 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:27 - INFO - Epoch  12 | Train Loss: 1.5409 | Train Acc: 0.7551 | Dev Loss: 3.2952 | Dev Acc: 0.5556 | Dev F1: 0.5960 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:27 - INFO - Epoch  13 | Train Loss: 0.9973 | Train Acc: 0.7959 | Dev Loss: 6.3957 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:27 - INFO - Epoch  14 | Train Loss: 1.5417 | Train Acc: 0.6735 | Dev Loss: 3.0141 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:27 - INFO - Epoch  15 | Train Loss: 1.2320 | Train Acc: 0.6837 | Dev Loss: 0.9044 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:27 - INFO - Epoch  16 | Train Loss: 1.2556 | Train Acc: 0.7449 | Dev Loss: 1.4312 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000499 | Time: 0.2s
+2026-01-28 02:47:27 - INFO - Epoch  17 | Train Loss: 1.3982 | Train Acc: 0.6837 | Dev Loss: 0.3578 | Dev Acc: 0.8889 | Dev F1: 0.8918 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:28 - INFO - Epoch  18 | Train Loss: 1.7949 | Train Acc: 0.6633 | Dev Loss: 6.6127 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:28 - INFO - Epoch  19 | Train Loss: 0.9975 | Train Acc: 0.8061 | Dev Loss: 0.5824 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:28 - INFO - Epoch  20 | Train Loss: 0.9201 | Train Acc: 0.7551 | Dev Loss: 1.5686 | Dev Acc: 0.6667 | Dev F1: 0.6667 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:28 - INFO - Epoch  21 | Train Loss: 1.2082 | Train Acc: 0.6837 | Dev Loss: 2.0230 | Dev Acc: 0.5556 | Dev F1: 0.5778 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:47:28 - INFO - Epoch  22 | Train Loss: 0.8086 | Train Acc: 0.7959 | Dev Loss: 2.6813 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:47:28 - INFO - Epoch  23 | Train Loss: 0.8174 | Train Acc: 0.8061 | Dev Loss: 3.1604 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:47:28 - INFO - Epoch  24 | Train Loss: 0.9464 | Train Acc: 0.7551 | Dev Loss: 1.4101 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:47:29 - INFO - Epoch  25 | Train Loss: 1.1331 | Train Acc: 0.7653 | Dev Loss: 2.6334 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:47:29 - INFO - Epoch  26 | Train Loss: 0.7299 | Train Acc: 0.8163 | Dev Loss: 2.1125 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:47:29 - INFO - Epoch  27 | Train Loss: 0.7903 | Train Acc: 0.7959 | Dev Loss: 2.7206 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:47:29 - INFO - Epoch  28 | Train Loss: 0.7625 | Train Acc: 0.7449 | Dev Loss: 2.1281 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:47:29 - INFO - Epoch  29 | Train Loss: 0.9270 | Train Acc: 0.7245 | Dev Loss: 3.7182 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:47:29 - INFO - Epoch  30 | Train Loss: 0.9006 | Train Acc: 0.7041 | Dev Loss: 3.6510 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:47:29 - INFO - Epoch  31 | Train Loss: 0.6877 | Train Acc: 0.6837 | Dev Loss: 3.3506 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:47:29 - INFO - Epoch  32 | Train Loss: 0.9151 | Train Acc: 0.6837 | Dev Loss: 1.4959 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000493 | Time: 0.1s
+2026-01-28 02:47:30 - INFO - Epoch  33 | Train Loss: 0.9019 | Train Acc: 0.7653 | Dev Loss: 2.3157 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:47:30 - INFO - Epoch  34 | Train Loss: 0.9131 | Train Acc: 0.8469 | Dev Loss: 2.0188 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:47:30 - INFO - Epoch  35 | Train Loss: 0.4613 | Train Acc: 0.8061 | Dev Loss: 1.7807 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000491 | Time: 0.1s
+2026-01-28 02:47:30 - INFO - Epoch  36 | Train Loss: 0.5403 | Train Acc: 0.8776 | Dev Loss: 1.6628 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000490 | Time: 0.1s
+2026-01-28 02:47:30 - INFO - Epoch  37 | Train Loss: 0.7824 | Train Acc: 0.7653 | Dev Loss: 0.8247 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:47:30 - INFO - Epoch  38 | Train Loss: 0.7878 | Train Acc: 0.7551 | Dev Loss: 3.4499 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:47:30 - INFO - Epoch  39 | Train Loss: 0.7697 | Train Acc: 0.7245 | Dev Loss: 2.2887 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000488 | Time: 0.1s
+2026-01-28 02:47:31 - INFO - Epoch  40 | Train Loss: 0.7647 | Train Acc: 0.7347 | Dev Loss: 1.4308 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000487 | Time: 0.1s
+2026-01-28 02:47:31 - INFO - Epoch  41 | Train Loss: 0.5180 | Train Acc: 0.7551 | Dev Loss: 1.8898 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000486 | Time: 0.1s
+2026-01-28 02:47:31 - INFO - Epoch  42 | Train Loss: 0.4400 | Train Acc: 0.8878 | Dev Loss: 1.1853 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000485 | Time: 0.1s
+2026-01-28 02:47:31 - INFO - Epoch  43 | Train Loss: 0.6444 | Train Acc: 0.8061 | Dev Loss: 1.7262 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000484 | Time: 0.1s
+2026-01-28 02:47:31 - INFO - Epoch  44 | Train Loss: 0.5032 | Train Acc: 0.7857 | Dev Loss: 2.2939 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000483 | Time: 0.1s
+2026-01-28 02:47:31 - INFO - Epoch  45 | Train Loss: 0.5582 | Train Acc: 0.7551 | Dev Loss: 2.1865 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000482 | Time: 0.1s
+2026-01-28 02:47:31 - INFO - Epoch  46 | Train Loss: 0.6410 | Train Acc: 0.7143 | Dev Loss: 1.4580 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000481 | Time: 0.1s
+2026-01-28 02:47:32 - INFO - Epoch  47 | Train Loss: 0.6251 | Train Acc: 0.7347 | Dev Loss: 1.5934 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000480 | Time: 0.1s
+2026-01-28 02:47:32 - INFO - Epoch  48 | Train Loss: 0.6114 | Train Acc: 0.7653 | Dev Loss: 0.8567 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000479 | Time: 0.2s
+2026-01-28 02:47:32 - INFO - Epoch  49 | Train Loss: 0.5883 | Train Acc: 0.8163 | Dev Loss: 1.6249 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000478 | Time: 0.2s
+2026-01-28 02:47:32 - INFO - Epoch  50 | Train Loss: 0.7840 | Train Acc: 0.7551 | Dev Loss: 1.6245 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000477 | Time: 0.1s
+2026-01-28 02:47:32 - INFO - Epoch  51 | Train Loss: 0.5140 | Train Acc: 0.7857 | Dev Loss: 1.5046 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000476 | Time: 0.1s
+2026-01-28 02:47:32 - INFO - Epoch  52 | Train Loss: 0.4333 | Train Acc: 0.8265 | Dev Loss: 1.1265 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000475 | Time: 0.2s
+2026-01-28 02:47:32 - INFO - Epoch  53 | Train Loss: 0.4595 | Train Acc: 0.7347 | Dev Loss: 1.0185 | Dev Acc: 0.6667 | Dev F1: 0.5333 | LR: 0.000473 | Time: 0.2s
+2026-01-28 02:47:33 - INFO - Epoch  54 | Train Loss: 0.4508 | Train Acc: 0.7857 | Dev Loss: 2.0174 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000472 | Time: 0.2s
+2026-01-28 02:47:33 - INFO - Epoch  55 | Train Loss: 0.4824 | Train Acc: 0.8571 | Dev Loss: 1.4704 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000471 | Time: 0.1s
+2026-01-28 02:47:33 - INFO - Epoch  56 | Train Loss: 0.4311 | Train Acc: 0.8571 | Dev Loss: 1.2864 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000470 | Time: 0.1s
+2026-01-28 02:47:33 - INFO - Epoch  57 | Train Loss: 0.6774 | Train Acc: 0.7245 | Dev Loss: 2.5673 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000468 | Time: 0.2s
+2026-01-28 02:47:33 - INFO - Epoch  58 | Train Loss: 0.6470 | Train Acc: 0.7959 | Dev Loss: 2.8984 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000467 | Time: 0.1s
+2026-01-28 02:47:33 - INFO - Epoch  59 | Train Loss: 0.5531 | Train Acc: 0.8265 | Dev Loss: 1.6390 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000466 | Time: 0.1s
+2026-01-28 02:47:33 - INFO - Epoch  60 | Train Loss: 0.3958 | Train Acc: 0.8367 | Dev Loss: 1.6869 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000464 | Time: 0.1s
+2026-01-28 02:47:34 - INFO - Epoch  61 | Train Loss: 0.3718 | Train Acc: 0.8878 | Dev Loss: 1.6891 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000463 | Time: 0.1s
+2026-01-28 02:47:34 - INFO - Epoch  62 | Train Loss: 0.6095 | Train Acc: 0.7041 | Dev Loss: 1.4057 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000461 | Time: 0.1s
+2026-01-28 02:47:34 - INFO - Epoch  63 | Train Loss: 0.4648 | Train Acc: 0.7959 | Dev Loss: 2.0635 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000460 | Time: 0.1s
+2026-01-28 02:47:34 - INFO - Epoch  64 | Train Loss: 0.4946 | Train Acc: 0.7857 | Dev Loss: 0.8295 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000459 | Time: 0.1s
+2026-01-28 02:47:34 - INFO - Epoch  65 | Train Loss: 0.4006 | Train Acc: 0.7551 | Dev Loss: 0.7084 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000457 | Time: 0.1s
+2026-01-28 02:47:34 - INFO - Epoch  66 | Train Loss: 0.5283 | Train Acc: 0.8265 | Dev Loss: 1.5513 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000455 | Time: 0.1s
+2026-01-28 02:47:34 - INFO - Epoch  67 | Train Loss: 0.5044 | Train Acc: 0.7653 | Dev Loss: 0.9421 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000454 | Time: 0.2s
+2026-01-28 02:47:34 - INFO - Early Stopped at epoch 67. Best epoch: 17, Best Dev F1: 0.8918
+2026-01-28 02:47:34 - INFO - Training finished. Best epoch: 17, Best Dev Acc: 0.8889, Best Dev F1: 0.8918
+2026-01-28 02:47:34 - INFO - 
+Fold 1 Results:
+2026-01-28 02:47:34 - INFO - Single Acc: 0.6000 | Single F1: 0.5682
+2026-01-28 02:47:34 - INFO - Ensemble Acc: 0.6000 | Ensemble F1: 0.5682
+2026-01-28 02:47:34 - INFO - Kappa: 0.0000 | F1 Macro: 0.4886
+2026-01-28 02:47:34 - INFO - 
+----------------------------------------
+2026-01-28 02:47:34 - INFO - Fold 2/5 (Seed 2030)
+2026-01-28 02:47:34 - INFO - ----------------------------------------
+2026-01-28 02:47:35 - INFO - Epoch   1 | Train Loss: 7.7995 | Train Acc: 0.1837 | Dev Loss: 8.3156 | Dev Acc: 0.2222 | Dev F1: 0.2963 | LR: 0.000054 | Time: 0.1s
+2026-01-28 02:47:35 - INFO - Epoch   2 | Train Loss: 6.1811 | Train Acc: 0.2041 | Dev Loss: 7.5796 | Dev Acc: 0.1111 | Dev F1: 0.1905 | LR: 0.000104 | Time: 0.1s
+2026-01-28 02:47:35 - INFO - Epoch   3 | Train Loss: 5.1541 | Train Acc: 0.2245 | Dev Loss: 6.4637 | Dev Acc: 0.1111 | Dev F1: 0.1905 | LR: 0.000153 | Time: 0.1s
+2026-01-28 02:47:35 - INFO - Epoch   4 | Train Loss: 4.1552 | Train Acc: 0.3571 | Dev Loss: 7.0897 | Dev Acc: 0.2222 | Dev F1: 0.3333 | LR: 0.000203 | Time: 0.1s
+2026-01-28 02:47:35 - INFO - Epoch   5 | Train Loss: 4.7496 | Train Acc: 0.3571 | Dev Loss: 5.5293 | Dev Acc: 0.2222 | Dev F1: 0.2963 | LR: 0.000252 | Time: 0.1s
+2026-01-28 02:47:35 - INFO - Epoch   6 | Train Loss: 3.4087 | Train Acc: 0.5000 | Dev Loss: 3.1324 | Dev Acc: 0.3333 | Dev F1: 0.3636 | LR: 0.000302 | Time: 0.1s
+2026-01-28 02:47:35 - INFO - Epoch   7 | Train Loss: 2.4014 | Train Acc: 0.5408 | Dev Loss: 3.4963 | Dev Acc: 0.3333 | Dev F1: 0.4000 | LR: 0.000351 | Time: 0.2s
+2026-01-28 02:47:36 - INFO - Epoch   8 | Train Loss: 2.6766 | Train Acc: 0.6429 | Dev Loss: 4.7589 | Dev Acc: 0.5556 | Dev F1: 0.6182 | LR: 0.000401 | Time: 0.1s
+2026-01-28 02:47:36 - INFO - Epoch   9 | Train Loss: 1.9780 | Train Acc: 0.6939 | Dev Loss: 6.4485 | Dev Acc: 0.4444 | Dev F1: 0.5778 | LR: 0.000450 | Time: 0.1s
+2026-01-28 02:47:36 - INFO - Epoch  10 | Train Loss: 2.4817 | Train Acc: 0.6531 | Dev Loss: 2.1771 | Dev Acc: 0.5556 | Dev F1: 0.6222 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:36 - INFO - Epoch  11 | Train Loss: 2.3007 | Train Acc: 0.6429 | Dev Loss: 3.5121 | Dev Acc: 0.6667 | Dev F1: 0.6889 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:36 - INFO - Epoch  12 | Train Loss: 3.1181 | Train Acc: 0.6327 | Dev Loss: 2.4247 | Dev Acc: 0.7778 | Dev F1: 0.8222 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:36 - INFO - Epoch  13 | Train Loss: 1.8615 | Train Acc: 0.6224 | Dev Loss: 5.5554 | Dev Acc: 0.6667 | Dev F1: 0.6889 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:36 - INFO - Epoch  14 | Train Loss: 1.6088 | Train Acc: 0.7959 | Dev Loss: 5.0946 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:37 - INFO - Epoch  15 | Train Loss: 1.4844 | Train Acc: 0.6837 | Dev Loss: 3.7036 | Dev Acc: 0.2222 | Dev F1: 0.1212 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:37 - INFO - Epoch  16 | Train Loss: 1.6801 | Train Acc: 0.7653 | Dev Loss: 2.3892 | Dev Acc: 0.7778 | Dev F1: 0.8283 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:37 - INFO - Epoch  17 | Train Loss: 1.5664 | Train Acc: 0.7041 | Dev Loss: 1.8274 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:37 - INFO - Epoch  18 | Train Loss: 1.2392 | Train Acc: 0.6224 | Dev Loss: 3.8065 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:37 - INFO - Epoch  19 | Train Loss: 1.2135 | Train Acc: 0.7755 | Dev Loss: 1.6116 | Dev Acc: 0.5556 | Dev F1: 0.5778 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:37 - INFO - Epoch  20 | Train Loss: 1.2082 | Train Acc: 0.8367 | Dev Loss: 3.3357 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:37 - INFO - Epoch  21 | Train Loss: 1.5696 | Train Acc: 0.7143 | Dev Loss: 2.7309 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:47:37 - INFO - Epoch  22 | Train Loss: 1.1353 | Train Acc: 0.7449 | Dev Loss: 1.3391 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:47:38 - INFO - Epoch  23 | Train Loss: 0.7087 | Train Acc: 0.8061 | Dev Loss: 2.6219 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:47:38 - INFO - Epoch  24 | Train Loss: 0.6790 | Train Acc: 0.7857 | Dev Loss: 2.0329 | Dev Acc: 0.6667 | Dev F1: 0.5333 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:47:38 - INFO - Epoch  25 | Train Loss: 0.7667 | Train Acc: 0.7653 | Dev Loss: 1.4364 | Dev Acc: 0.6667 | Dev F1: 0.5333 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:47:38 - INFO - Epoch  26 | Train Loss: 0.6740 | Train Acc: 0.7959 | Dev Loss: 2.4427 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000496 | Time: 0.2s
+2026-01-28 02:47:38 - INFO - Epoch  27 | Train Loss: 0.8406 | Train Acc: 0.8469 | Dev Loss: 0.7387 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:47:38 - INFO - Epoch  28 | Train Loss: 0.7300 | Train Acc: 0.7959 | Dev Loss: 1.6995 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000495 | Time: 0.2s
+2026-01-28 02:47:38 - INFO - Epoch  29 | Train Loss: 0.8376 | Train Acc: 0.6939 | Dev Loss: 0.5054 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:47:39 - INFO - Epoch  30 | Train Loss: 1.0167 | Train Acc: 0.7041 | Dev Loss: 0.3808 | Dev Acc: 0.8889 | Dev F1: 0.8821 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:47:39 - INFO - Epoch  31 | Train Loss: 0.5069 | Train Acc: 0.8163 | Dev Loss: 0.8420 | Dev Acc: 0.8889 | Dev F1: 0.8821 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:47:39 - INFO - Epoch  32 | Train Loss: 0.7624 | Train Acc: 0.7551 | Dev Loss: 0.9102 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000493 | Time: 0.1s
+2026-01-28 02:47:39 - INFO - Epoch  33 | Train Loss: 0.6671 | Train Acc: 0.7551 | Dev Loss: 0.0972 | Dev Acc: 0.8889 | Dev F1: 0.8918 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:47:39 - INFO - Epoch  34 | Train Loss: 0.9261 | Train Acc: 0.7653 | Dev Loss: 0.3787 | Dev Acc: 0.7778 | Dev F1: 0.7778 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:47:39 - INFO - Epoch  35 | Train Loss: 0.7772 | Train Acc: 0.7959 | Dev Loss: 1.6729 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000491 | Time: 0.1s
+2026-01-28 02:47:39 - INFO - Epoch  36 | Train Loss: 0.7200 | Train Acc: 0.7755 | Dev Loss: 1.3889 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000490 | Time: 0.1s
+2026-01-28 02:47:40 - INFO - Epoch  37 | Train Loss: 0.5835 | Train Acc: 0.7653 | Dev Loss: 1.5995 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:47:40 - INFO - Epoch  38 | Train Loss: 0.6234 | Train Acc: 0.8061 | Dev Loss: 0.5608 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:47:40 - INFO - Epoch  39 | Train Loss: 0.8140 | Train Acc: 0.7653 | Dev Loss: 0.4941 | Dev Acc: 0.6667 | Dev F1: 0.6667 | LR: 0.000488 | Time: 0.1s
+2026-01-28 02:47:40 - INFO - Epoch  40 | Train Loss: 0.5891 | Train Acc: 0.7653 | Dev Loss: 0.0750 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000487 | Time: 0.1s
+2026-01-28 02:47:40 - INFO - Epoch  41 | Train Loss: 0.5465 | Train Acc: 0.8265 | Dev Loss: 0.5790 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000486 | Time: 0.1s
+2026-01-28 02:47:40 - INFO - Epoch  42 | Train Loss: 0.4834 | Train Acc: 0.7755 | Dev Loss: 0.2682 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000485 | Time: 0.1s
+2026-01-28 02:47:40 - INFO - Epoch  43 | Train Loss: 0.5795 | Train Acc: 0.7551 | Dev Loss: 0.9825 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000484 | Time: 0.1s
+2026-01-28 02:47:40 - INFO - Epoch  44 | Train Loss: 0.3835 | Train Acc: 0.8061 | Dev Loss: 0.2335 | Dev Acc: 0.7778 | Dev F1: 0.7833 | LR: 0.000483 | Time: 0.1s
+2026-01-28 02:47:41 - INFO - Epoch  45 | Train Loss: 0.4484 | Train Acc: 0.8367 | Dev Loss: 0.2590 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000482 | Time: 0.1s
+2026-01-28 02:47:41 - INFO - Epoch  46 | Train Loss: 0.5126 | Train Acc: 0.8265 | Dev Loss: 1.0452 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000481 | Time: 0.1s
+2026-01-28 02:47:41 - INFO - Epoch  47 | Train Loss: 0.4354 | Train Acc: 0.7755 | Dev Loss: 1.2643 | Dev Acc: 0.7778 | Dev F1: 0.7778 | LR: 0.000480 | Time: 0.1s
+2026-01-28 02:47:41 - INFO - Epoch  48 | Train Loss: 0.2349 | Train Acc: 0.8163 | Dev Loss: 1.0221 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000479 | Time: 0.1s
+2026-01-28 02:47:41 - INFO - Epoch  49 | Train Loss: 0.4493 | Train Acc: 0.8061 | Dev Loss: 0.4894 | Dev Acc: 0.6667 | Dev F1: 0.5333 | LR: 0.000478 | Time: 0.1s
+2026-01-28 02:47:41 - INFO - Epoch  50 | Train Loss: 0.5053 | Train Acc: 0.8571 | Dev Loss: 0.8455 | Dev Acc: 0.2222 | Dev F1: 0.2222 | LR: 0.000477 | Time: 0.1s
+2026-01-28 02:47:41 - INFO - Epoch  51 | Train Loss: 0.6237 | Train Acc: 0.7143 | Dev Loss: 0.9666 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000476 | Time: 0.1s
+2026-01-28 02:47:42 - INFO - Epoch  52 | Train Loss: 0.6039 | Train Acc: 0.7959 | Dev Loss: 0.6167 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000475 | Time: 0.2s
+2026-01-28 02:47:42 - INFO - Epoch  53 | Train Loss: 0.4797 | Train Acc: 0.8163 | Dev Loss: 1.0149 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000473 | Time: 0.1s
+2026-01-28 02:47:42 - INFO - Epoch  54 | Train Loss: 0.3153 | Train Acc: 0.8163 | Dev Loss: 0.6549 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000472 | Time: 0.1s
+2026-01-28 02:47:42 - INFO - Epoch  55 | Train Loss: 0.4624 | Train Acc: 0.8163 | Dev Loss: 0.7487 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000471 | Time: 0.1s
+2026-01-28 02:47:42 - INFO - Epoch  56 | Train Loss: 0.4640 | Train Acc: 0.7755 | Dev Loss: 0.7393 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000470 | Time: 0.1s
+2026-01-28 02:47:42 - INFO - Epoch  57 | Train Loss: 0.3623 | Train Acc: 0.8163 | Dev Loss: 0.5612 | Dev Acc: 0.7778 | Dev F1: 0.7778 | LR: 0.000468 | Time: 0.1s
+2026-01-28 02:47:42 - INFO - Epoch  58 | Train Loss: 0.5058 | Train Acc: 0.7857 | Dev Loss: 0.9023 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000467 | Time: 0.1s
+2026-01-28 02:47:42 - INFO - Epoch  59 | Train Loss: 0.4161 | Train Acc: 0.7959 | Dev Loss: 0.7915 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000466 | Time: 0.1s
+2026-01-28 02:47:43 - INFO - Epoch  60 | Train Loss: 0.4171 | Train Acc: 0.8878 | Dev Loss: 0.8712 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000464 | Time: 0.1s
+2026-01-28 02:47:43 - INFO - Epoch  61 | Train Loss: 0.4743 | Train Acc: 0.8163 | Dev Loss: 1.4217 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000463 | Time: 0.1s
+2026-01-28 02:47:43 - INFO - Epoch  62 | Train Loss: 0.3882 | Train Acc: 0.8163 | Dev Loss: 0.8297 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000461 | Time: 0.2s
+2026-01-28 02:47:43 - INFO - Epoch  63 | Train Loss: 0.4547 | Train Acc: 0.8163 | Dev Loss: 1.0827 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000460 | Time: 0.2s
+2026-01-28 02:47:43 - INFO - Epoch  64 | Train Loss: 0.3833 | Train Acc: 0.8163 | Dev Loss: 1.4872 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000459 | Time: 0.1s
+2026-01-28 02:47:43 - INFO - Epoch  65 | Train Loss: 0.3760 | Train Acc: 0.8367 | Dev Loss: 0.6190 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000457 | Time: 0.2s
+2026-01-28 02:47:44 - INFO - Epoch  66 | Train Loss: 0.5817 | Train Acc: 0.8367 | Dev Loss: 1.1136 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000455 | Time: 0.2s
+2026-01-28 02:47:44 - INFO - Epoch  67 | Train Loss: 0.3980 | Train Acc: 0.7755 | Dev Loss: 1.4414 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000454 | Time: 0.1s
+2026-01-28 02:47:44 - INFO - Epoch  68 | Train Loss: 0.3981 | Train Acc: 0.8571 | Dev Loss: 1.1144 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000452 | Time: 0.1s
+2026-01-28 02:47:44 - INFO - Epoch  69 | Train Loss: 0.3414 | Train Acc: 0.8673 | Dev Loss: 0.9266 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000451 | Time: 0.1s
+2026-01-28 02:47:44 - INFO - Epoch  70 | Train Loss: 0.4268 | Train Acc: 0.7551 | Dev Loss: 1.2706 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000449 | Time: 0.2s
+2026-01-28 02:47:44 - INFO - Epoch  71 | Train Loss: 0.3438 | Train Acc: 0.8469 | Dev Loss: 1.2179 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000447 | Time: 0.1s
+2026-01-28 02:47:44 - INFO - Epoch  72 | Train Loss: 0.2066 | Train Acc: 0.9286 | Dev Loss: 0.9071 | Dev Acc: 0.7778 | Dev F1: 0.7381 | LR: 0.000446 | Time: 0.1s
+2026-01-28 02:47:44 - INFO - Epoch  73 | Train Loss: 0.2581 | Train Acc: 0.8878 | Dev Loss: 0.8050 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000444 | Time: 0.1s
+2026-01-28 02:47:45 - INFO - Epoch  74 | Train Loss: 0.2373 | Train Acc: 0.8673 | Dev Loss: 0.7954 | Dev Acc: 0.7778 | Dev F1: 0.7778 | LR: 0.000442 | Time: 0.2s
+2026-01-28 02:47:45 - INFO - Epoch  75 | Train Loss: 0.3545 | Train Acc: 0.9388 | Dev Loss: 1.1609 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000441 | Time: 0.1s
+2026-01-28 02:47:45 - INFO - Epoch  76 | Train Loss: 0.3523 | Train Acc: 0.8469 | Dev Loss: 1.2097 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000439 | Time: 0.1s
+2026-01-28 02:47:45 - INFO - Epoch  77 | Train Loss: 0.2537 | Train Acc: 0.8061 | Dev Loss: 0.7513 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000437 | Time: 0.1s
+2026-01-28 02:47:45 - INFO - Epoch  78 | Train Loss: 0.3836 | Train Acc: 0.7755 | Dev Loss: 1.0182 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000435 | Time: 0.1s
+2026-01-28 02:47:45 - INFO - Epoch  79 | Train Loss: 0.4068 | Train Acc: 0.8776 | Dev Loss: 1.4490 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000433 | Time: 0.1s
+2026-01-28 02:47:45 - INFO - Epoch  80 | Train Loss: 0.3995 | Train Acc: 0.8571 | Dev Loss: 1.5011 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000432 | Time: 0.1s
+2026-01-28 02:47:46 - INFO - Epoch  81 | Train Loss: 0.4010 | Train Acc: 0.8265 | Dev Loss: 0.9718 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000430 | Time: 0.1s
+2026-01-28 02:47:46 - INFO - Epoch  82 | Train Loss: 0.3679 | Train Acc: 0.8265 | Dev Loss: 0.9840 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000428 | Time: 0.1s
+2026-01-28 02:47:46 - INFO - Epoch  83 | Train Loss: 0.3903 | Train Acc: 0.8571 | Dev Loss: 1.1727 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000426 | Time: 0.1s
+2026-01-28 02:47:46 - INFO - Early Stopped at epoch 83. Best epoch: 33, Best Dev F1: 0.8918
+2026-01-28 02:47:46 - INFO - Training finished. Best epoch: 33, Best Dev Acc: 0.8889, Best Dev F1: 0.8918
+2026-01-28 02:47:46 - INFO - 
+Fold 2 Results:
+2026-01-28 02:47:46 - INFO - Single Acc: 0.4667 | Single F1: 0.4667
+2026-01-28 02:47:46 - INFO - Ensemble Acc: 0.4667 | Ensemble F1: 0.4667
+2026-01-28 02:47:46 - INFO - Kappa: -0.2000 | F1 Macro: 0.4000
+2026-01-28 02:47:46 - INFO - 
+----------------------------------------
+2026-01-28 02:47:46 - INFO - Fold 3/5 (Seed 2030)
+2026-01-28 02:47:46 - INFO - ----------------------------------------
+2026-01-28 02:47:46 - INFO - Epoch   1 | Train Loss: 3.4011 | Train Acc: 0.3469 | Dev Loss: 3.3372 | Dev Acc: 0.6667 | Dev F1: 0.5333 | LR: 0.000054 | Time: 0.1s
+2026-01-28 02:47:46 - INFO - Epoch   2 | Train Loss: 2.8312 | Train Acc: 0.4388 | Dev Loss: 2.8547 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000104 | Time: 0.1s
+2026-01-28 02:47:46 - INFO - Epoch   3 | Train Loss: 1.6815 | Train Acc: 0.6327 | Dev Loss: 2.7388 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000153 | Time: 0.1s
+2026-01-28 02:47:46 - INFO - Epoch   4 | Train Loss: 1.7672 | Train Acc: 0.6735 | Dev Loss: 3.2259 | Dev Acc: 0.6667 | Dev F1: 0.6795 | LR: 0.000203 | Time: 0.1s
+2026-01-28 02:47:47 - INFO - Epoch   5 | Train Loss: 1.4796 | Train Acc: 0.7041 | Dev Loss: 1.7784 | Dev Acc: 0.6667 | Dev F1: 0.6795 | LR: 0.000252 | Time: 0.1s
+2026-01-28 02:47:47 - INFO - Epoch   6 | Train Loss: 1.3129 | Train Acc: 0.7449 | Dev Loss: 3.7968 | Dev Acc: 0.5556 | Dev F1: 0.6182 | LR: 0.000302 | Time: 0.1s
+2026-01-28 02:47:47 - INFO - Epoch   7 | Train Loss: 2.1073 | Train Acc: 0.6837 | Dev Loss: 3.5615 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000351 | Time: 0.1s
+2026-01-28 02:47:47 - INFO - Epoch   8 | Train Loss: 1.4801 | Train Acc: 0.6939 | Dev Loss: 2.1628 | Dev Acc: 0.6667 | Dev F1: 0.7071 | LR: 0.000401 | Time: 0.1s
+2026-01-28 02:47:47 - INFO - Epoch   9 | Train Loss: 1.8563 | Train Acc: 0.6939 | Dev Loss: 2.0990 | Dev Acc: 0.6667 | Dev F1: 0.7071 | LR: 0.000450 | Time: 0.1s
+2026-01-28 02:47:47 - INFO - Epoch  10 | Train Loss: 1.2960 | Train Acc: 0.6735 | Dev Loss: 3.3304 | Dev Acc: 0.4444 | Dev F1: 0.4747 | LR: 0.000500 | Time: 0.2s
+2026-01-28 02:47:47 - INFO - Epoch  11 | Train Loss: 1.8909 | Train Acc: 0.6837 | Dev Loss: 2.1532 | Dev Acc: 0.3333 | Dev F1: 0.3619 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:48 - INFO - Epoch  12 | Train Loss: 1.4159 | Train Acc: 0.7245 | Dev Loss: 0.8994 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:48 - INFO - Epoch  13 | Train Loss: 1.9503 | Train Acc: 0.6122 | Dev Loss: 1.2216 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:48 - INFO - Epoch  14 | Train Loss: 0.9612 | Train Acc: 0.7449 | Dev Loss: 3.3467 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:48 - INFO - Epoch  15 | Train Loss: 1.3718 | Train Acc: 0.6735 | Dev Loss: 3.2916 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:48 - INFO - Epoch  16 | Train Loss: 1.6734 | Train Acc: 0.7653 | Dev Loss: 2.7223 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:48 - INFO - Epoch  17 | Train Loss: 1.1430 | Train Acc: 0.7959 | Dev Loss: 2.4402 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:48 - INFO - Epoch  18 | Train Loss: 0.9937 | Train Acc: 0.7857 | Dev Loss: 1.2940 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:49 - INFO - Epoch  19 | Train Loss: 1.1909 | Train Acc: 0.6735 | Dev Loss: 1.4123 | Dev Acc: 0.3333 | Dev F1: 0.3148 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:49 - INFO - Epoch  20 | Train Loss: 1.0337 | Train Acc: 0.7347 | Dev Loss: 1.9474 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:49 - INFO - Epoch  21 | Train Loss: 1.3659 | Train Acc: 0.6939 | Dev Loss: 1.5865 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:47:49 - INFO - Epoch  22 | Train Loss: 0.9579 | Train Acc: 0.8061 | Dev Loss: 1.9250 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:47:49 - INFO - Epoch  23 | Train Loss: 1.2842 | Train Acc: 0.7245 | Dev Loss: 1.8451 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:47:49 - INFO - Epoch  24 | Train Loss: 0.5651 | Train Acc: 0.7857 | Dev Loss: 1.4800 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:47:49 - INFO - Epoch  25 | Train Loss: 0.8622 | Train Acc: 0.7857 | Dev Loss: 0.6291 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000497 | Time: 0.2s
+2026-01-28 02:47:50 - INFO - Epoch  26 | Train Loss: 1.0572 | Train Acc: 0.7653 | Dev Loss: 1.1772 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:47:50 - INFO - Epoch  27 | Train Loss: 0.8456 | Train Acc: 0.7449 | Dev Loss: 1.3320 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:47:50 - INFO - Epoch  28 | Train Loss: 1.0537 | Train Acc: 0.7449 | Dev Loss: 0.8215 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:47:50 - INFO - Epoch  29 | Train Loss: 0.6922 | Train Acc: 0.8673 | Dev Loss: 1.0623 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:47:50 - INFO - Epoch  30 | Train Loss: 0.4424 | Train Acc: 0.8061 | Dev Loss: 0.9854 | Dev Acc: 0.7778 | Dev F1: 0.7778 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:47:50 - INFO - Epoch  31 | Train Loss: 0.8146 | Train Acc: 0.7347 | Dev Loss: 1.6562 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:47:50 - INFO - Epoch  32 | Train Loss: 0.8643 | Train Acc: 0.7041 | Dev Loss: 1.6823 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000493 | Time: 0.1s
+2026-01-28 02:47:50 - INFO - Epoch  33 | Train Loss: 0.9494 | Train Acc: 0.7551 | Dev Loss: 2.2824 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:47:51 - INFO - Epoch  34 | Train Loss: 0.8509 | Train Acc: 0.7449 | Dev Loss: 1.0562 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:47:51 - INFO - Epoch  35 | Train Loss: 0.7669 | Train Acc: 0.7551 | Dev Loss: 1.3054 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000491 | Time: 0.1s
+2026-01-28 02:47:51 - INFO - Epoch  36 | Train Loss: 0.9360 | Train Acc: 0.6735 | Dev Loss: 1.5056 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000490 | Time: 0.1s
+2026-01-28 02:47:51 - INFO - Epoch  37 | Train Loss: 0.8676 | Train Acc: 0.7755 | Dev Loss: 2.4443 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:47:51 - INFO - Epoch  38 | Train Loss: 0.4879 | Train Acc: 0.8163 | Dev Loss: 2.4225 | Dev Acc: 0.5556 | Dev F1: 0.5778 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:47:51 - INFO - Epoch  39 | Train Loss: 0.6170 | Train Acc: 0.7245 | Dev Loss: 2.4289 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000488 | Time: 0.1s
+2026-01-28 02:47:51 - INFO - Epoch  40 | Train Loss: 0.3854 | Train Acc: 0.8673 | Dev Loss: 1.9926 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000487 | Time: 0.1s
+2026-01-28 02:47:52 - INFO - Epoch  41 | Train Loss: 0.4440 | Train Acc: 0.8265 | Dev Loss: 1.8766 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000486 | Time: 0.1s
+2026-01-28 02:47:52 - INFO - Epoch  42 | Train Loss: 0.3943 | Train Acc: 0.7959 | Dev Loss: 1.4447 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000485 | Time: 0.1s
+2026-01-28 02:47:52 - INFO - Epoch  43 | Train Loss: 0.6095 | Train Acc: 0.7959 | Dev Loss: 1.8541 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000484 | Time: 0.1s
+2026-01-28 02:47:52 - INFO - Epoch  44 | Train Loss: 0.5560 | Train Acc: 0.7959 | Dev Loss: 1.9933 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000483 | Time: 0.1s
+2026-01-28 02:47:52 - INFO - Epoch  45 | Train Loss: 0.5845 | Train Acc: 0.7653 | Dev Loss: 1.1201 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000482 | Time: 0.1s
+2026-01-28 02:47:52 - INFO - Epoch  46 | Train Loss: 0.5393 | Train Acc: 0.8163 | Dev Loss: 2.0543 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000481 | Time: 0.1s
+2026-01-28 02:47:52 - INFO - Epoch  47 | Train Loss: 0.5838 | Train Acc: 0.7755 | Dev Loss: 1.0698 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000480 | Time: 0.1s
+2026-01-28 02:47:52 - INFO - Epoch  48 | Train Loss: 0.4316 | Train Acc: 0.8571 | Dev Loss: 0.4521 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000479 | Time: 0.1s
+2026-01-28 02:47:53 - INFO - Epoch  49 | Train Loss: 0.5333 | Train Acc: 0.7245 | Dev Loss: 1.2885 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000478 | Time: 0.1s
+2026-01-28 02:47:53 - INFO - Epoch  50 | Train Loss: 0.5886 | Train Acc: 0.7755 | Dev Loss: 1.0370 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000477 | Time: 0.1s
+2026-01-28 02:47:53 - INFO - Epoch  51 | Train Loss: 0.4340 | Train Acc: 0.8776 | Dev Loss: 0.5929 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000476 | Time: 0.1s
+2026-01-28 02:47:53 - INFO - Epoch  52 | Train Loss: 0.6125 | Train Acc: 0.7245 | Dev Loss: 1.0447 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000475 | Time: 0.1s
+2026-01-28 02:47:53 - INFO - Epoch  53 | Train Loss: 0.4487 | Train Acc: 0.7959 | Dev Loss: 0.5755 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000473 | Time: 0.1s
+2026-01-28 02:47:53 - INFO - Epoch  54 | Train Loss: 0.3202 | Train Acc: 0.8980 | Dev Loss: 0.5392 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000472 | Time: 0.1s
+2026-01-28 02:47:53 - INFO - Epoch  55 | Train Loss: 0.3444 | Train Acc: 0.8571 | Dev Loss: 0.9592 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000471 | Time: 0.1s
+2026-01-28 02:47:54 - INFO - Epoch  56 | Train Loss: 0.6338 | Train Acc: 0.7755 | Dev Loss: 0.7451 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000470 | Time: 0.1s
+2026-01-28 02:47:54 - INFO - Epoch  57 | Train Loss: 0.3068 | Train Acc: 0.8265 | Dev Loss: 1.2600 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000468 | Time: 0.1s
+2026-01-28 02:47:54 - INFO - Epoch  58 | Train Loss: 0.5650 | Train Acc: 0.7755 | Dev Loss: 1.0825 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000467 | Time: 0.1s
+2026-01-28 02:47:54 - INFO - Epoch  59 | Train Loss: 0.5000 | Train Acc: 0.8061 | Dev Loss: 1.3847 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000466 | Time: 0.1s
+2026-01-28 02:47:54 - INFO - Epoch  60 | Train Loss: 0.5403 | Train Acc: 0.7755 | Dev Loss: 1.0770 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000464 | Time: 0.2s
+2026-01-28 02:47:54 - INFO - Epoch  61 | Train Loss: 0.4334 | Train Acc: 0.8673 | Dev Loss: 1.0736 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000463 | Time: 0.1s
+2026-01-28 02:47:54 - INFO - Epoch  62 | Train Loss: 0.4433 | Train Acc: 0.7755 | Dev Loss: 0.8234 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000461 | Time: 0.1s
+2026-01-28 02:47:54 - INFO - Epoch  63 | Train Loss: 0.3198 | Train Acc: 0.8061 | Dev Loss: 0.8984 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000460 | Time: 0.1s
+2026-01-28 02:47:55 - INFO - Epoch  64 | Train Loss: 0.4437 | Train Acc: 0.7755 | Dev Loss: 1.3224 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000459 | Time: 0.1s
+2026-01-28 02:47:55 - INFO - Epoch  65 | Train Loss: 0.5158 | Train Acc: 0.7653 | Dev Loss: 0.9211 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000457 | Time: 0.1s
+2026-01-28 02:47:55 - INFO - Epoch  66 | Train Loss: 0.4113 | Train Acc: 0.7551 | Dev Loss: 1.0099 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000455 | Time: 0.1s
+2026-01-28 02:47:55 - INFO - Epoch  67 | Train Loss: 0.6027 | Train Acc: 0.7959 | Dev Loss: 1.0476 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000454 | Time: 0.1s
+2026-01-28 02:47:55 - INFO - Epoch  68 | Train Loss: 0.2937 | Train Acc: 0.8673 | Dev Loss: 1.2333 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000452 | Time: 0.1s
+2026-01-28 02:47:55 - INFO - Epoch  69 | Train Loss: 0.4081 | Train Acc: 0.8469 | Dev Loss: 1.2156 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000451 | Time: 0.1s
+2026-01-28 02:47:55 - INFO - Epoch  70 | Train Loss: 0.3692 | Train Acc: 0.8163 | Dev Loss: 0.7780 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000449 | Time: 0.1s
+2026-01-28 02:47:55 - INFO - Epoch  71 | Train Loss: 0.3989 | Train Acc: 0.6939 | Dev Loss: 0.4802 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000447 | Time: 0.1s
+2026-01-28 02:47:55 - INFO - Epoch  72 | Train Loss: 0.3404 | Train Acc: 0.7959 | Dev Loss: 1.0744 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000446 | Time: 0.1s
+2026-01-28 02:47:55 - INFO - Epoch  73 | Train Loss: 0.2784 | Train Acc: 0.8367 | Dev Loss: 1.2516 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000444 | Time: 0.1s
+2026-01-28 02:47:55 - INFO - Epoch  74 | Train Loss: 0.4119 | Train Acc: 0.8469 | Dev Loss: 1.3818 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000442 | Time: 0.1s
+2026-01-28 02:47:55 - INFO - Epoch  75 | Train Loss: 0.3799 | Train Acc: 0.8673 | Dev Loss: 1.4191 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000441 | Time: 0.1s
+2026-01-28 02:47:56 - INFO - Epoch  76 | Train Loss: 0.4022 | Train Acc: 0.8469 | Dev Loss: 1.3334 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000439 | Time: 0.1s
+2026-01-28 02:47:56 - INFO - Epoch  77 | Train Loss: 0.5085 | Train Acc: 0.7959 | Dev Loss: 1.1183 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000437 | Time: 0.1s
+2026-01-28 02:47:56 - INFO - Epoch  78 | Train Loss: 0.4476 | Train Acc: 0.8061 | Dev Loss: 0.7911 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000435 | Time: 0.1s
+2026-01-28 02:47:56 - INFO - Epoch  79 | Train Loss: 0.4364 | Train Acc: 0.8265 | Dev Loss: 0.9268 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000433 | Time: 0.1s
+2026-01-28 02:47:56 - INFO - Epoch  80 | Train Loss: 0.3340 | Train Acc: 0.8367 | Dev Loss: 0.6590 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000432 | Time: 0.1s
+2026-01-28 02:47:56 - INFO - Early Stopped at epoch 80. Best epoch: 30, Best Dev F1: 0.7778
+2026-01-28 02:47:56 - INFO - Training finished. Best epoch: 30, Best Dev Acc: 0.7778, Best Dev F1: 0.7778
+2026-01-28 02:47:56 - INFO - 
+Fold 3 Results:
+2026-01-28 02:47:56 - INFO - Single Acc: 0.4667 | Single F1: 0.4667
+2026-01-28 02:47:56 - INFO - Ensemble Acc: 0.8000 | Ensemble F1: 0.7962
+2026-01-28 02:47:56 - INFO - Kappa: 0.5714 | F1 Macro: 0.7847
+2026-01-28 02:47:56 - INFO - 
+----------------------------------------
+2026-01-28 02:47:56 - INFO - Fold 4/5 (Seed 2030)
+2026-01-28 02:47:56 - INFO - ----------------------------------------
+2026-01-28 02:47:56 - INFO - Epoch   1 | Train Loss: 3.7078 | Train Acc: 0.3200 | Dev Loss: 6.1626 | Dev Acc: 0.0000 | Dev F1: 0.0000 | LR: 0.000054 | Time: 0.1s
+2026-01-28 02:47:56 - INFO - Epoch   2 | Train Loss: 3.4556 | Train Acc: 0.3300 | Dev Loss: 4.3481 | Dev Acc: 0.1111 | Dev F1: 0.0952 | LR: 0.000104 | Time: 0.1s
+2026-01-28 02:47:56 - INFO - Epoch   3 | Train Loss: 2.7334 | Train Acc: 0.4000 | Dev Loss: 2.4384 | Dev Acc: 0.3333 | Dev F1: 0.4000 | LR: 0.000153 | Time: 0.1s
+2026-01-28 02:47:57 - INFO - Epoch   4 | Train Loss: 2.8863 | Train Acc: 0.4400 | Dev Loss: 4.1356 | Dev Acc: 0.3333 | Dev F1: 0.3636 | LR: 0.000203 | Time: 0.2s
+2026-01-28 02:47:57 - INFO - Epoch   5 | Train Loss: 2.5950 | Train Acc: 0.5400 | Dev Loss: 3.6878 | Dev Acc: 0.6667 | Dev F1: 0.7222 | LR: 0.000252 | Time: 0.1s
+2026-01-28 02:47:57 - INFO - Epoch   6 | Train Loss: 1.6732 | Train Acc: 0.6100 | Dev Loss: 1.7721 | Dev Acc: 0.4444 | Dev F1: 0.5111 | LR: 0.000302 | Time: 0.1s
+2026-01-28 02:47:57 - INFO - Epoch   7 | Train Loss: 1.9337 | Train Acc: 0.6600 | Dev Loss: 3.8075 | Dev Acc: 0.5556 | Dev F1: 0.5833 | LR: 0.000351 | Time: 0.1s
+2026-01-28 02:47:57 - INFO - Epoch   8 | Train Loss: 1.9291 | Train Acc: 0.5600 | Dev Loss: 2.4997 | Dev Acc: 0.4444 | Dev F1: 0.3905 | LR: 0.000401 | Time: 0.1s
+2026-01-28 02:47:57 - INFO - Epoch   9 | Train Loss: 1.9588 | Train Acc: 0.5700 | Dev Loss: 3.5574 | Dev Acc: 0.4444 | Dev F1: 0.3905 | LR: 0.000450 | Time: 0.1s
+2026-01-28 02:47:57 - INFO - Epoch  10 | Train Loss: 1.8594 | Train Acc: 0.6000 | Dev Loss: 2.3836 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:57 - INFO - Epoch  11 | Train Loss: 0.9856 | Train Acc: 0.7400 | Dev Loss: 2.2351 | Dev Acc: 0.3333 | Dev F1: 0.3619 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:57 - INFO - Epoch  12 | Train Loss: 1.2833 | Train Acc: 0.7800 | Dev Loss: 1.7245 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:57 - INFO - Epoch  13 | Train Loss: 1.4090 | Train Acc: 0.6900 | Dev Loss: 0.7774 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:57 - INFO - Epoch  14 | Train Loss: 1.0899 | Train Acc: 0.7200 | Dev Loss: 2.9009 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:57 - INFO - Epoch  15 | Train Loss: 0.9301 | Train Acc: 0.7700 | Dev Loss: 4.2130 | Dev Acc: 0.1111 | Dev F1: 0.1333 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:47:57 - INFO - Epoch  16 | Train Loss: 1.5920 | Train Acc: 0.6600 | Dev Loss: 5.1204 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:58 - INFO - Epoch  17 | Train Loss: 0.8741 | Train Acc: 0.8000 | Dev Loss: 2.5424 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:58 - INFO - Epoch  18 | Train Loss: 1.0983 | Train Acc: 0.6700 | Dev Loss: 1.6107 | Dev Acc: 0.3333 | Dev F1: 0.3619 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:58 - INFO - Epoch  19 | Train Loss: 1.2140 | Train Acc: 0.7400 | Dev Loss: 3.1387 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:58 - INFO - Epoch  20 | Train Loss: 1.2454 | Train Acc: 0.7200 | Dev Loss: 1.4376 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:47:58 - INFO - Epoch  21 | Train Loss: 1.1769 | Train Acc: 0.6800 | Dev Loss: 1.7706 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:47:58 - INFO - Epoch  22 | Train Loss: 1.0098 | Train Acc: 0.6400 | Dev Loss: 1.9798 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:47:58 - INFO - Epoch  23 | Train Loss: 0.5936 | Train Acc: 0.8200 | Dev Loss: 1.6701 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:47:58 - INFO - Epoch  24 | Train Loss: 0.8046 | Train Acc: 0.7100 | Dev Loss: 1.2544 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:47:58 - INFO - Epoch  25 | Train Loss: 0.8805 | Train Acc: 0.7600 | Dev Loss: 1.4284 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:47:58 - INFO - Epoch  26 | Train Loss: 0.7861 | Train Acc: 0.7700 | Dev Loss: 2.5895 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:47:58 - INFO - Epoch  27 | Train Loss: 0.7352 | Train Acc: 0.7900 | Dev Loss: 0.9054 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:47:58 - INFO - Epoch  28 | Train Loss: 0.6466 | Train Acc: 0.7600 | Dev Loss: 0.9242 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:47:58 - INFO - Epoch  29 | Train Loss: 1.0721 | Train Acc: 0.7300 | Dev Loss: 0.8764 | Dev Acc: 0.5556 | Dev F1: 0.5905 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:47:58 - INFO - Epoch  30 | Train Loss: 0.8559 | Train Acc: 0.6800 | Dev Loss: 1.4915 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:47:59 - INFO - Epoch  31 | Train Loss: 0.6494 | Train Acc: 0.7500 | Dev Loss: 1.0622 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:47:59 - INFO - Epoch  32 | Train Loss: 0.5012 | Train Acc: 0.8200 | Dev Loss: 1.1778 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000493 | Time: 0.1s
+2026-01-28 02:47:59 - INFO - Epoch  33 | Train Loss: 0.9861 | Train Acc: 0.7700 | Dev Loss: 1.2505 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:47:59 - INFO - Epoch  34 | Train Loss: 0.4705 | Train Acc: 0.8400 | Dev Loss: 1.3030 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:47:59 - INFO - Epoch  35 | Train Loss: 0.5316 | Train Acc: 0.8100 | Dev Loss: 0.6351 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000491 | Time: 0.1s
+2026-01-28 02:47:59 - INFO - Epoch  36 | Train Loss: 0.8276 | Train Acc: 0.6600 | Dev Loss: 3.1441 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000490 | Time: 0.1s
+2026-01-28 02:47:59 - INFO - Epoch  37 | Train Loss: 0.6009 | Train Acc: 0.7500 | Dev Loss: 1.5591 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:47:59 - INFO - Epoch  38 | Train Loss: 0.7763 | Train Acc: 0.6700 | Dev Loss: 2.1915 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:47:59 - INFO - Epoch  39 | Train Loss: 0.5034 | Train Acc: 0.7600 | Dev Loss: 0.7064 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000488 | Time: 0.1s
+2026-01-28 02:47:59 - INFO - Epoch  40 | Train Loss: 0.4711 | Train Acc: 0.7600 | Dev Loss: 0.8341 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000487 | Time: 0.1s
+2026-01-28 02:47:59 - INFO - Epoch  41 | Train Loss: 0.7507 | Train Acc: 0.7800 | Dev Loss: 1.3722 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000486 | Time: 0.1s
+2026-01-28 02:47:59 - INFO - Epoch  42 | Train Loss: 0.6730 | Train Acc: 0.7600 | Dev Loss: 0.7919 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000485 | Time: 0.1s
+2026-01-28 02:47:59 - INFO - Epoch  43 | Train Loss: 0.5444 | Train Acc: 0.7600 | Dev Loss: 0.7276 | Dev Acc: 0.4444 | Dev F1: 0.3723 | LR: 0.000484 | Time: 0.1s
+2026-01-28 02:47:59 - INFO - Epoch  44 | Train Loss: 0.5111 | Train Acc: 0.7900 | Dev Loss: 0.8661 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000483 | Time: 0.1s
+2026-01-28 02:47:59 - INFO - Epoch  45 | Train Loss: 0.5327 | Train Acc: 0.7800 | Dev Loss: 0.8024 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000482 | Time: 0.1s
+2026-01-28 02:48:00 - INFO - Epoch  46 | Train Loss: 0.5487 | Train Acc: 0.7900 | Dev Loss: 1.3632 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000481 | Time: 0.1s
+2026-01-28 02:48:00 - INFO - Epoch  47 | Train Loss: 0.6525 | Train Acc: 0.7100 | Dev Loss: 0.7535 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000480 | Time: 0.1s
+2026-01-28 02:48:00 - INFO - Epoch  48 | Train Loss: 0.3192 | Train Acc: 0.8000 | Dev Loss: 0.3793 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000479 | Time: 0.1s
+2026-01-28 02:48:00 - INFO - Epoch  49 | Train Loss: 0.6424 | Train Acc: 0.7500 | Dev Loss: 0.7127 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000478 | Time: 0.1s
+2026-01-28 02:48:00 - INFO - Epoch  50 | Train Loss: 0.4836 | Train Acc: 0.7600 | Dev Loss: 0.6005 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000477 | Time: 0.1s
+2026-01-28 02:48:00 - INFO - Epoch  51 | Train Loss: 0.4675 | Train Acc: 0.8200 | Dev Loss: 0.5258 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000476 | Time: 0.1s
+2026-01-28 02:48:00 - INFO - Epoch  52 | Train Loss: 0.4982 | Train Acc: 0.8100 | Dev Loss: 1.3072 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000475 | Time: 0.1s
+2026-01-28 02:48:00 - INFO - Epoch  53 | Train Loss: 0.4514 | Train Acc: 0.8000 | Dev Loss: 0.9325 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000473 | Time: 0.1s
+2026-01-28 02:48:00 - INFO - Epoch  54 | Train Loss: 0.3366 | Train Acc: 0.8000 | Dev Loss: 0.8855 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000472 | Time: 0.1s
+2026-01-28 02:48:00 - INFO - Epoch  55 | Train Loss: 0.5263 | Train Acc: 0.7900 | Dev Loss: 0.6321 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000471 | Time: 0.1s
+2026-01-28 02:48:00 - INFO - Early Stopped at epoch 55. Best epoch: 5, Best Dev F1: 0.7222
+2026-01-28 02:48:00 - INFO - Training finished. Best epoch: 5, Best Dev Acc: 0.6667, Best Dev F1: 0.7222
+2026-01-28 02:48:00 - INFO - 
+Fold 4 Results:
+2026-01-28 02:48:00 - INFO - Single Acc: 0.7143 | Single F1: 0.6929
+2026-01-28 02:48:00 - INFO - Ensemble Acc: 0.8571 | Ensemble F1: 0.8571
+2026-01-28 02:48:00 - INFO - Kappa: 0.6889 | F1 Macro: 0.8444
+2026-01-28 02:48:00 - INFO - 
+----------------------------------------
+2026-01-28 02:48:00 - INFO - Fold 5/5 (Seed 2030)
+2026-01-28 02:48:00 - INFO - ----------------------------------------
+2026-01-28 02:48:00 - INFO - Epoch   1 | Train Loss: 3.7916 | Train Acc: 0.3900 | Dev Loss: 4.6146 | Dev Acc: 0.0000 | Dev F1: 0.0000 | LR: 0.000054 | Time: 0.1s
+2026-01-28 02:48:00 - INFO - Epoch   2 | Train Loss: 3.2034 | Train Acc: 0.4100 | Dev Loss: 3.2577 | Dev Acc: 0.2222 | Dev F1: 0.3000 | LR: 0.000104 | Time: 0.1s
+2026-01-28 02:48:00 - INFO - Epoch   3 | Train Loss: 2.5625 | Train Acc: 0.5200 | Dev Loss: 3.3593 | Dev Acc: 0.2222 | Dev F1: 0.2815 | LR: 0.000153 | Time: 0.1s
+2026-01-28 02:48:01 - INFO - Epoch   4 | Train Loss: 2.6497 | Train Acc: 0.5500 | Dev Loss: 3.4528 | Dev Acc: 0.3333 | Dev F1: 0.3636 | LR: 0.000203 | Time: 0.1s
+2026-01-28 02:48:01 - INFO - Epoch   5 | Train Loss: 2.5487 | Train Acc: 0.5900 | Dev Loss: 4.2153 | Dev Acc: 0.3333 | Dev F1: 0.4074 | LR: 0.000252 | Time: 0.1s
+2026-01-28 02:48:01 - INFO - Epoch   6 | Train Loss: 2.2206 | Train Acc: 0.6100 | Dev Loss: 3.5305 | Dev Acc: 0.4444 | Dev F1: 0.4970 | LR: 0.000302 | Time: 0.1s
+2026-01-28 02:48:01 - INFO - Epoch   7 | Train Loss: 2.6672 | Train Acc: 0.5700 | Dev Loss: 2.3402 | Dev Acc: 0.6667 | Dev F1: 0.6462 | LR: 0.000351 | Time: 0.1s
+2026-01-28 02:48:01 - INFO - Epoch   8 | Train Loss: 1.6697 | Train Acc: 0.7500 | Dev Loss: 2.3220 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000401 | Time: 0.1s
+2026-01-28 02:48:01 - INFO - Epoch   9 | Train Loss: 2.0759 | Train Acc: 0.6400 | Dev Loss: 0.7440 | Dev Acc: 0.7778 | Dev F1: 0.8283 | LR: 0.000450 | Time: 0.1s
+2026-01-28 02:48:01 - INFO - Epoch  10 | Train Loss: 1.4808 | Train Acc: 0.6600 | Dev Loss: 2.1165 | Dev Acc: 0.5556 | Dev F1: 0.5905 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:48:01 - INFO - Epoch  11 | Train Loss: 1.2773 | Train Acc: 0.7100 | Dev Loss: 2.1049 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:48:01 - INFO - Epoch  12 | Train Loss: 1.9653 | Train Acc: 0.7100 | Dev Loss: 0.6683 | Dev Acc: 0.8889 | Dev F1: 0.8821 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:48:01 - INFO - Epoch  13 | Train Loss: 1.6966 | Train Acc: 0.7000 | Dev Loss: 1.5759 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:48:01 - INFO - Epoch  14 | Train Loss: 1.6397 | Train Acc: 0.7100 | Dev Loss: 4.3669 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:48:01 - INFO - Epoch  15 | Train Loss: 2.4045 | Train Acc: 0.5900 | Dev Loss: 3.3051 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000500 | Time: 0.1s
+2026-01-28 02:48:01 - INFO - Epoch  16 | Train Loss: 1.3806 | Train Acc: 0.7300 | Dev Loss: 2.0540 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:48:01 - INFO - Epoch  17 | Train Loss: 1.3365 | Train Acc: 0.6600 | Dev Loss: 3.3797 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:48:01 - INFO - Epoch  18 | Train Loss: 1.2894 | Train Acc: 0.7100 | Dev Loss: 1.7424 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:48:02 - INFO - Epoch  19 | Train Loss: 0.9840 | Train Acc: 0.7500 | Dev Loss: 3.2891 | Dev Acc: 0.1111 | Dev F1: 0.1333 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:48:02 - INFO - Epoch  20 | Train Loss: 1.1140 | Train Acc: 0.6700 | Dev Loss: 2.9813 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000499 | Time: 0.1s
+2026-01-28 02:48:02 - INFO - Epoch  21 | Train Loss: 1.3925 | Train Acc: 0.6500 | Dev Loss: 1.9205 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:48:02 - INFO - Epoch  22 | Train Loss: 0.9574 | Train Acc: 0.6900 | Dev Loss: 2.1136 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:48:02 - INFO - Epoch  23 | Train Loss: 1.2628 | Train Acc: 0.7000 | Dev Loss: 1.3538 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000498 | Time: 0.1s
+2026-01-28 02:48:02 - INFO - Epoch  24 | Train Loss: 1.2612 | Train Acc: 0.7100 | Dev Loss: 2.2725 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:48:02 - INFO - Epoch  25 | Train Loss: 0.7982 | Train Acc: 0.7900 | Dev Loss: 1.5481 | Dev Acc: 0.5556 | Dev F1: 0.4762 | LR: 0.000497 | Time: 0.1s
+2026-01-28 02:48:02 - INFO - Epoch  26 | Train Loss: 0.8221 | Train Acc: 0.8000 | Dev Loss: 1.3618 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:48:02 - INFO - Epoch  27 | Train Loss: 0.8079 | Train Acc: 0.7500 | Dev Loss: 0.8827 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000496 | Time: 0.1s
+2026-01-28 02:48:02 - INFO - Epoch  28 | Train Loss: 0.7721 | Train Acc: 0.7600 | Dev Loss: 0.9645 | Dev Acc: 0.5556 | Dev F1: 0.5667 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:48:02 - INFO - Epoch  29 | Train Loss: 1.2293 | Train Acc: 0.6900 | Dev Loss: 2.2446 | Dev Acc: 0.2222 | Dev F1: 0.2222 | LR: 0.000495 | Time: 0.1s
+2026-01-28 02:48:02 - INFO - Epoch  30 | Train Loss: 0.4114 | Train Acc: 0.7900 | Dev Loss: 1.9276 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:48:02 - INFO - Epoch  31 | Train Loss: 0.8636 | Train Acc: 0.8500 | Dev Loss: 1.2847 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000494 | Time: 0.1s
+2026-01-28 02:48:02 - INFO - Epoch  32 | Train Loss: 0.6170 | Train Acc: 0.8000 | Dev Loss: 1.2084 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000493 | Time: 0.1s
+2026-01-28 02:48:03 - INFO - Epoch  33 | Train Loss: 0.5475 | Train Acc: 0.7100 | Dev Loss: 1.5204 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:48:03 - INFO - Epoch  34 | Train Loss: 0.7015 | Train Acc: 0.7700 | Dev Loss: 1.4738 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000492 | Time: 0.1s
+2026-01-28 02:48:03 - INFO - Epoch  35 | Train Loss: 0.7671 | Train Acc: 0.7200 | Dev Loss: 0.6133 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000491 | Time: 0.1s
+2026-01-28 02:48:03 - INFO - Epoch  36 | Train Loss: 0.4190 | Train Acc: 0.8100 | Dev Loss: 0.2007 | Dev Acc: 0.7778 | Dev F1: 0.7778 | LR: 0.000490 | Time: 0.1s
+2026-01-28 02:48:03 - INFO - Epoch  37 | Train Loss: 0.8992 | Train Acc: 0.7400 | Dev Loss: 0.8874 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:48:03 - INFO - Epoch  38 | Train Loss: 0.4350 | Train Acc: 0.8000 | Dev Loss: 1.8413 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000489 | Time: 0.1s
+2026-01-28 02:48:03 - INFO - Epoch  39 | Train Loss: 0.7821 | Train Acc: 0.7700 | Dev Loss: 0.7012 | Dev Acc: 0.7778 | Dev F1: 0.7381 | LR: 0.000488 | Time: 0.1s
+2026-01-28 02:48:03 - INFO - Epoch  40 | Train Loss: 0.7456 | Train Acc: 0.8100 | Dev Loss: 0.6974 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000487 | Time: 0.1s
+2026-01-28 02:48:03 - INFO - Epoch  41 | Train Loss: 0.4375 | Train Acc: 0.8400 | Dev Loss: 1.1797 | Dev Acc: 0.5556 | Dev F1: 0.5556 | LR: 0.000486 | Time: 0.1s
+2026-01-28 02:48:03 - INFO - Epoch  42 | Train Loss: 0.4650 | Train Acc: 0.7800 | Dev Loss: 1.1654 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000485 | Time: 0.1s
+2026-01-28 02:48:03 - INFO - Epoch  43 | Train Loss: 0.8874 | Train Acc: 0.7100 | Dev Loss: 1.4852 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000484 | Time: 0.1s
+2026-01-28 02:48:03 - INFO - Epoch  44 | Train Loss: 0.4411 | Train Acc: 0.8200 | Dev Loss: 1.0898 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000483 | Time: 0.1s
+2026-01-28 02:48:03 - INFO - Epoch  45 | Train Loss: 0.5268 | Train Acc: 0.7800 | Dev Loss: 0.7749 | Dev Acc: 0.6667 | Dev F1: 0.6753 | LR: 0.000482 | Time: 0.1s
+2026-01-28 02:48:03 - INFO - Epoch  46 | Train Loss: 0.6801 | Train Acc: 0.7400 | Dev Loss: 0.2808 | Dev Acc: 0.6667 | Dev F1: 0.6667 | LR: 0.000481 | Time: 0.1s
+2026-01-28 02:48:03 - INFO - Epoch  47 | Train Loss: 0.5673 | Train Acc: 0.7200 | Dev Loss: 1.4103 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000480 | Time: 0.1s
+2026-01-28 02:48:04 - INFO - Epoch  48 | Train Loss: 0.7312 | Train Acc: 0.7500 | Dev Loss: 0.5188 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000479 | Time: 0.1s
+2026-01-28 02:48:04 - INFO - Epoch  49 | Train Loss: 0.5299 | Train Acc: 0.8300 | Dev Loss: 1.0700 | Dev Acc: 0.6667 | Dev F1: 0.6667 | LR: 0.000478 | Time: 0.1s
+2026-01-28 02:48:04 - INFO - Epoch  50 | Train Loss: 0.5924 | Train Acc: 0.8200 | Dev Loss: 1.2639 | Dev Acc: 0.6667 | Dev F1: 0.6667 | LR: 0.000477 | Time: 0.1s
+2026-01-28 02:48:04 - INFO - Epoch  51 | Train Loss: 0.7772 | Train Acc: 0.7200 | Dev Loss: 0.5894 | Dev Acc: 0.4444 | Dev F1: 0.4103 | LR: 0.000476 | Time: 0.1s
+2026-01-28 02:48:04 - INFO - Epoch  52 | Train Loss: 0.4365 | Train Acc: 0.8000 | Dev Loss: 0.4975 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000475 | Time: 0.1s
+2026-01-28 02:48:04 - INFO - Epoch  53 | Train Loss: 0.4451 | Train Acc: 0.7900 | Dev Loss: 0.4958 | Dev Acc: 0.3333 | Dev F1: 0.3333 | LR: 0.000473 | Time: 0.1s
+2026-01-28 02:48:04 - INFO - Epoch  54 | Train Loss: 0.4302 | Train Acc: 0.8300 | Dev Loss: 0.8567 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000472 | Time: 0.1s
+2026-01-28 02:48:04 - INFO - Epoch  55 | Train Loss: 0.2641 | Train Acc: 0.8500 | Dev Loss: 0.9420 | Dev Acc: 0.2222 | Dev F1: 0.2424 | LR: 0.000471 | Time: 0.1s
+2026-01-28 02:48:04 - INFO - Epoch  56 | Train Loss: 0.5383 | Train Acc: 0.8100 | Dev Loss: 0.5968 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000470 | Time: 0.1s
+2026-01-28 02:48:04 - INFO - Epoch  57 | Train Loss: 0.4678 | Train Acc: 0.7800 | Dev Loss: 1.0307 | Dev Acc: 0.4444 | Dev F1: 0.3723 | LR: 0.000468 | Time: 0.1s
+2026-01-28 02:48:04 - INFO - Epoch  58 | Train Loss: 0.5170 | Train Acc: 0.8000 | Dev Loss: 0.5188 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000467 | Time: 0.1s
+2026-01-28 02:48:04 - INFO - Epoch  59 | Train Loss: 0.5637 | Train Acc: 0.7500 | Dev Loss: 0.7573 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000466 | Time: 0.1s
+2026-01-28 02:48:04 - INFO - Epoch  60 | Train Loss: 0.4022 | Train Acc: 0.8400 | Dev Loss: 0.7877 | Dev Acc: 0.3333 | Dev F1: 0.3500 | LR: 0.000464 | Time: 0.1s
+2026-01-28 02:48:05 - INFO - Epoch  61 | Train Loss: 0.4484 | Train Acc: 0.7700 | Dev Loss: 0.6710 | Dev Acc: 0.4444 | Dev F1: 0.4444 | LR: 0.000463 | Time: 0.1s
+2026-01-28 02:48:05 - INFO - Epoch  62 | Train Loss: 0.4883 | Train Acc: 0.8200 | Dev Loss: 0.7095 | Dev Acc: 0.4444 | Dev F1: 0.4589 | LR: 0.000461 | Time: 0.1s
+2026-01-28 02:48:05 - INFO - Early Stopped at epoch 62. Best epoch: 12, Best Dev F1: 0.8821
+2026-01-28 02:48:05 - INFO - Training finished. Best epoch: 12, Best Dev Acc: 0.8889, Best Dev F1: 0.8821
+2026-01-28 02:48:05 - INFO - 
+Fold 5 Results:
+2026-01-28 02:48:05 - INFO - Single Acc: 0.5000 | Single F1: 0.4854
+2026-01-28 02:48:05 - INFO - Ensemble Acc: 0.9286 | Ensemble F1: 0.9265
+2026-01-28 02:48:05 - INFO - Kappa: 0.8372 | F1 Macro: 0.9181
+2026-01-28 02:48:05 - INFO - 
+========================================
+2026-01-28 02:48:05 - INFO - Seed 2030 Summary:
+2026-01-28 02:48:05 - INFO - Average Single Acc: 0.5495
+2026-01-28 02:48:05 - INFO - Average Single F1: 0.5360
+2026-01-28 02:48:05 - INFO - Average Ensemble Acc: 0.7305
+2026-01-28 02:48:05 - INFO - Average Ensemble F1: 0.7229
+2026-01-28 02:48:05 - INFO - Average Kappa: 0.3795
+2026-01-28 02:48:05 - INFO - ========================================
+2026-01-28 02:48:05 - INFO - 
+============================================================
+2026-01-28 02:48:05 - INFO - Final Results for closeup:
+2026-01-28 02:48:05 - INFO - Average Ensemble Accuracy: 0.7164
+2026-01-28 02:48:05 - INFO - Average Ensemble F1 Score: 0.7129
+2026-01-28 02:48:05 - INFO - ============================================================
+2026-01-28 02:48:05 - INFO - 
+所有实验完成！结果已保存到: /home/zhangxiaohan/Picture/vit-transformer/guizhou/ratated0/closeup_improved_result.csv

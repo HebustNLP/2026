@@ -1,0 +1,34 @@
+2025-12-24 05:34:41,358 - root - 
+==================== Start Training (ratated0, seed=2027) ====================
+2025-12-24 05:34:41,358 - root - 
+----- ratated0 Seed 2027 Fold 1 -----
+2025-12-24 05:34:41,363 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,365 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,366 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,366 - root - ratated0 Seed 2027 Fold 1 数据集加载失败: num_samples should be a positive integer value, but got num_samples=0
+2025-12-24 05:34:41,366 - root - 
+----- ratated0 Seed 2027 Fold 2 -----
+2025-12-24 05:34:41,372 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,373 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,374 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,374 - root - ratated0 Seed 2027 Fold 2 数据集加载失败: num_samples should be a positive integer value, but got num_samples=0
+2025-12-24 05:34:41,374 - root - 
+----- ratated0 Seed 2027 Fold 3 -----
+2025-12-24 05:34:41,380 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,381 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,382 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,382 - root - ratated0 Seed 2027 Fold 3 数据集加载失败: num_samples should be a positive integer value, but got num_samples=0
+2025-12-24 05:34:41,383 - root - 
+----- ratated0 Seed 2027 Fold 4 -----
+2025-12-24 05:34:41,388 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,389 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,391 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,391 - root - ratated0 Seed 2027 Fold 4 数据集加载失败: num_samples should be a positive integer value, but got num_samples=0
+2025-12-24 05:34:41,391 - root - 
+----- ratated0 Seed 2027 Fold 5 -----
+2025-12-24 05:34:41,396 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,398 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,399 - root - ratated0 无有效样本！
+2025-12-24 05:34:41,399 - root - ratated0 Seed 2027 Fold 5 数据集加载失败: num_samples should be a positive integer value, but got num_samples=0
+2025-12-24 05:34:41,399 - root - 
+所有实验完成！ratated0 结果已保存到: /home/zhouqianrui/zhangxiaohan/Bone/Picture/fracture/ratated0/ratated0_result.csv

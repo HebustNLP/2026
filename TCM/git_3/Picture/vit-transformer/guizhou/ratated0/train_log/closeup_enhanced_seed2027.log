@@ -1,0 +1,260 @@
+2026-01-27 09:16:04,516 - root - 
+==================== Start Enhanced Training (closeup, seed=2027) ====================
+2026-01-27 09:16:04,516 - root - 
+----- closeup Seed 2027 Fold 1 -----
+2026-01-27 09:16:04,566 - root - 训练失败: randn_like(): argument 'input' (position 1) must be Tensor, not numpy.ndarray
+2026-01-27 09:16:04,566 - root - 
+----- closeup Seed 2027 Fold 2 -----
+2026-01-27 09:16:04,615 - root - 训练失败: randn_like(): argument 'input' (position 1) must be Tensor, not numpy.ndarray
+2026-01-27 09:16:04,616 - root - 
+----- closeup Seed 2027 Fold 3 -----
+2026-01-27 09:16:04,665 - root - 训练失败: randn_like(): argument 'input' (position 1) must be Tensor, not numpy.ndarray
+2026-01-27 09:16:04,665 - root - 
+----- closeup Seed 2027 Fold 4 -----
+2026-01-27 09:16:04,714 - root - 训练失败: randn_like(): argument 'input' (position 1) must be Tensor, not numpy.ndarray
+2026-01-27 09:16:04,714 - root - 
+----- closeup Seed 2027 Fold 5 -----
+2026-01-27 09:16:04,763 - root - 训练失败: randn_like(): argument 'input' (position 1) must be Tensor, not numpy.ndarray
+2026-01-27 09:16:04,763 - root - 
+所有实验完成！结果已保存到: /home/zhangxiaohan/Picture/vit-transformer/guizhou/ratated0/closeup_enhanced_result.csv
+2026-01-27 09:22:59,584 - root - 
+==================== Start Enhanced Training (closeup, seed=2027) ====================
+2026-01-27 09:22:59,584 - root - 
+----- closeup Seed 2027 Fold 1 -----
+2026-01-27 09:22:59,639 - root - 训练失败: indices should be either on cpu or on the same device as the indexed tensor (cpu)
+2026-01-27 09:22:59,639 - root - 
+----- closeup Seed 2027 Fold 2 -----
+2026-01-27 09:22:59,695 - root - 训练失败: indices should be either on cpu or on the same device as the indexed tensor (cpu)
+2026-01-27 09:22:59,695 - root - 
+----- closeup Seed 2027 Fold 3 -----
+2026-01-27 09:22:59,751 - root - 训练失败: indices should be either on cpu or on the same device as the indexed tensor (cpu)
+2026-01-27 09:22:59,752 - root - 
+----- closeup Seed 2027 Fold 4 -----
+2026-01-27 09:22:59,807 - root - 训练失败: indices should be either on cpu or on the same device as the indexed tensor (cpu)
+2026-01-27 09:22:59,807 - root - 
+----- closeup Seed 2027 Fold 5 -----
+2026-01-27 09:22:59,862 - root - 训练失败: indices should be either on cpu or on the same device as the indexed tensor (cpu)
+2026-01-27 09:22:59,862 - root - 
+所有实验完成！结果已保存到: /home/zhangxiaohan/Picture/vit-transformer/guizhou/ratated0/closeup_enhanced_result.csv
+2026-01-27 09:32:42,457 - root - 
+==================== Start Enhanced Training (closeup, seed=2027) ====================
+2026-01-27 09:32:42,457 - root - 
+----- closeup Seed 2027 Fold 1 -----
+2026-01-27 09:32:42,563 - root - Epoch 1: train_loss: 0.0801, train_acc: 0.2885, dev_loss: 0.0484, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:42,618 - root - Epoch 2: train_loss: 0.0546, train_acc: 0.4231, dev_loss: 0.0345, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:42,672 - root - Epoch 3: train_loss: 0.0444, train_acc: 0.5000, dev_loss: 0.0288, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:42,727 - root - Epoch 4: train_loss: 0.0423, train_acc: 0.4808, dev_loss: 0.0307, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:42,781 - root - Epoch 5: train_loss: 0.0412, train_acc: 0.5192, dev_loss: 0.0282, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:42,837 - root - Epoch 6: train_loss: 0.0440, train_acc: 0.5577, dev_loss: 0.0307, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:42,892 - root - Epoch 7: train_loss: 0.0360, train_acc: 0.5192, dev_loss: 0.0382, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:42,946 - root - Epoch 8: train_loss: 0.0453, train_acc: 0.5000, dev_loss: 0.0288, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:43,000 - root - Epoch 9: train_loss: 0.0355, train_acc: 0.5577, dev_loss: 0.0288, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:43,055 - root - Epoch 10: train_loss: 0.0392, train_acc: 0.5000, dev_loss: 0.0271, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:43,109 - root - Epoch 11: train_loss: 0.0386, train_acc: 0.5192, dev_loss: 0.0275, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:43,163 - root - Epoch 12: train_loss: 0.0396, train_acc: 0.4615, dev_loss: 0.0284, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:43,218 - root - Epoch 13: train_loss: 0.0461, train_acc: 0.5385, dev_loss: 0.0336, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:43,273 - root - Epoch 14: train_loss: 0.0418, train_acc: 0.5192, dev_loss: 0.0359, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:43,328 - root - Epoch 15: train_loss: 0.0326, train_acc: 0.4808, dev_loss: 0.0335, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:43,382 - root - Epoch 16: train_loss: 0.0347, train_acc: 0.5000, dev_loss: 0.0316, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:43,436 - root - Epoch 17: train_loss: 0.0439, train_acc: 0.5962, dev_loss: 0.0323, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:43,490 - root - Epoch 18: train_loss: 0.0425, train_acc: 0.3846, dev_loss: 0.0294, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:43,543 - root - Epoch 19: train_loss: 0.0380, train_acc: 0.4615, dev_loss: 0.0310, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:43,597 - root - Epoch 20: train_loss: 0.0404, train_acc: 0.4615, dev_loss: 0.0306, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:43,652 - root - Epoch 21: train_loss: 0.0359, train_acc: 0.5962, dev_loss: 0.0301, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:43,707 - root - Epoch 22: train_loss: 0.0340, train_acc: 0.4808, dev_loss: 0.0305, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:43,760 - root - Epoch 23: train_loss: 0.0346, train_acc: 0.5192, dev_loss: 0.0307, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:43,815 - root - Epoch 24: train_loss: 0.0385, train_acc: 0.4808, dev_loss: 0.0306, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:43,869 - root - Epoch 25: train_loss: 0.0364, train_acc: 0.4615, dev_loss: 0.0298, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:43,923 - root - Epoch 26: train_loss: 0.0363, train_acc: 0.5385, dev_loss: 0.0299, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:43,977 - root - Epoch 27: train_loss: 0.0367, train_acc: 0.5385, dev_loss: 0.0309, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:44,032 - root - Epoch 28: train_loss: 0.0445, train_acc: 0.3846, dev_loss: 0.0310, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:44,085 - root - Epoch 29: train_loss: 0.0380, train_acc: 0.5000, dev_loss: 0.0307, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:44,140 - root - Epoch 30: train_loss: 0.0359, train_acc: 0.5385, dev_loss: 0.0305, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:44,193 - root - Epoch 31: train_loss: 0.0334, train_acc: 0.5192, dev_loss: 0.0304, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:44,248 - root - Epoch 32: train_loss: 0.0409, train_acc: 0.4231, dev_loss: 0.0304, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:44,302 - root - Epoch 33: train_loss: 0.0357, train_acc: 0.5000, dev_loss: 0.0305, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:44,357 - root - Epoch 34: train_loss: 0.0361, train_acc: 0.5192, dev_loss: 0.0304, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:44,410 - root - Epoch 35: train_loss: 0.0341, train_acc: 0.6346, dev_loss: 0.0303, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:44,465 - root - Epoch 36: train_loss: 0.0346, train_acc: 0.4615, dev_loss: 0.0304, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:44,518 - root - Epoch 37: train_loss: 0.0319, train_acc: 0.5769, dev_loss: 0.0302, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:44,572 - root - Epoch 38: train_loss: 0.0360, train_acc: 0.5000, dev_loss: 0.0303, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:44,626 - root - Epoch 39: train_loss: 0.0364, train_acc: 0.4038, dev_loss: 0.0304, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:44,680 - root - Epoch 40: train_loss: 0.0306, train_acc: 0.6154, dev_loss: 0.0304, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:44,680 - root - Early Stopped. best_epoch: 10, best_dev_acc: 0.6667
+2026-01-27 09:32:44,680 - root - Training finished. best_epoch: 10, best_dev_acc: 0.6667
+2026-01-27 09:32:44,690 - root - Fold 1 Results - Single Acc: 0.3333, Ensemble Acc: 0.3333
+2026-01-27 09:32:44,690 - root - F1 Weighted: 0.1667, Kappa: 0.0000
+2026-01-27 09:32:44,690 - root - 
+----- closeup Seed 2027 Fold 2 -----
+2026-01-27 09:32:44,795 - root - Epoch 1: train_loss: 0.0630, train_acc: 0.4038, dev_loss: 0.0393, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:44,850 - root - Epoch 2: train_loss: 0.0646, train_acc: 0.3654, dev_loss: 0.0337, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:44,905 - root - Epoch 3: train_loss: 0.0520, train_acc: 0.4615, dev_loss: 0.0331, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:44,959 - root - Epoch 4: train_loss: 0.0485, train_acc: 0.5000, dev_loss: 0.0326, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:45,013 - root - Epoch 5: train_loss: 0.0517, train_acc: 0.5385, dev_loss: 0.0246, dev_acc: 0.8333, time: 0.1
+2026-01-27 09:32:45,105 - root - Epoch 6: train_loss: 0.0408, train_acc: 0.6538, dev_loss: 0.0255, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:45,173 - root - Epoch 7: train_loss: 0.0449, train_acc: 0.5192, dev_loss: 0.0242, dev_acc: 0.8333, time: 0.1
+2026-01-27 09:32:45,228 - root - Epoch 8: train_loss: 0.0428, train_acc: 0.5577, dev_loss: 0.0268, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:45,283 - root - Epoch 9: train_loss: 0.0370, train_acc: 0.5192, dev_loss: 0.0265, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:45,338 - root - Epoch 10: train_loss: 0.0450, train_acc: 0.4423, dev_loss: 0.0259, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:45,392 - root - Epoch 11: train_loss: 0.0412, train_acc: 0.5192, dev_loss: 0.0277, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:45,446 - root - Epoch 12: train_loss: 0.0402, train_acc: 0.5192, dev_loss: 0.0268, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:45,500 - root - Epoch 13: train_loss: 0.0452, train_acc: 0.4231, dev_loss: 0.0292, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:45,555 - root - Epoch 14: train_loss: 0.0462, train_acc: 0.4423, dev_loss: 0.0334, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:45,610 - root - Epoch 15: train_loss: 0.0379, train_acc: 0.5385, dev_loss: 0.0285, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:45,665 - root - Epoch 16: train_loss: 0.0436, train_acc: 0.5192, dev_loss: 0.0264, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:45,720 - root - Epoch 17: train_loss: 0.0444, train_acc: 0.5192, dev_loss: 0.0267, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:45,774 - root - Epoch 18: train_loss: 0.0380, train_acc: 0.4808, dev_loss: 0.0272, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:45,829 - root - Epoch 19: train_loss: 0.0419, train_acc: 0.5000, dev_loss: 0.0268, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:45,882 - root - Epoch 20: train_loss: 0.0365, train_acc: 0.4808, dev_loss: 0.0267, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:45,937 - root - Epoch 21: train_loss: 0.0365, train_acc: 0.5962, dev_loss: 0.0267, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:45,992 - root - Epoch 22: train_loss: 0.0451, train_acc: 0.5192, dev_loss: 0.0269, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:46,047 - root - Epoch 23: train_loss: 0.0373, train_acc: 0.5577, dev_loss: 0.0273, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:46,102 - root - Epoch 24: train_loss: 0.0407, train_acc: 0.4231, dev_loss: 0.0277, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:46,157 - root - Epoch 25: train_loss: 0.0340, train_acc: 0.5000, dev_loss: 0.0271, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:46,211 - root - Epoch 26: train_loss: 0.0363, train_acc: 0.5962, dev_loss: 0.0272, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:46,266 - root - Epoch 27: train_loss: 0.0409, train_acc: 0.4808, dev_loss: 0.0275, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:46,320 - root - Epoch 28: train_loss: 0.0427, train_acc: 0.4615, dev_loss: 0.0277, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:46,375 - root - Epoch 29: train_loss: 0.0374, train_acc: 0.5577, dev_loss: 0.0280, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:46,429 - root - Epoch 30: train_loss: 0.0366, train_acc: 0.4808, dev_loss: 0.0278, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:46,484 - root - Epoch 31: train_loss: 0.0397, train_acc: 0.4615, dev_loss: 0.0278, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:46,538 - root - Epoch 32: train_loss: 0.0355, train_acc: 0.4423, dev_loss: 0.0279, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:46,592 - root - Epoch 33: train_loss: 0.0394, train_acc: 0.5385, dev_loss: 0.0280, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:46,646 - root - Epoch 34: train_loss: 0.0389, train_acc: 0.4615, dev_loss: 0.0280, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:46,702 - root - Epoch 35: train_loss: 0.0405, train_acc: 0.5000, dev_loss: 0.0279, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:46,702 - root - Early Stopped. best_epoch: 5, best_dev_acc: 0.8333
+2026-01-27 09:32:46,702 - root - Training finished. best_epoch: 5, best_dev_acc: 0.8333
+2026-01-27 09:32:46,712 - root - Fold 2 Results - Single Acc: 0.3333, Ensemble Acc: 0.3333
+2026-01-27 09:32:46,712 - root - F1 Weighted: 0.1667, Kappa: 0.0000
+2026-01-27 09:32:46,712 - root - 
+----- closeup Seed 2027 Fold 3 -----
+2026-01-27 09:32:46,821 - root - Epoch 1: train_loss: 0.0687, train_acc: 0.5385, dev_loss: 0.0250, dev_acc: 0.8333, time: 0.1
+2026-01-27 09:32:46,876 - root - Epoch 2: train_loss: 0.0589, train_acc: 0.4615, dev_loss: 0.0330, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:46,930 - root - Epoch 3: train_loss: 0.0493, train_acc: 0.6731, dev_loss: 0.0277, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:46,985 - root - Epoch 4: train_loss: 0.0641, train_acc: 0.5192, dev_loss: 0.0276, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:47,041 - root - Epoch 5: train_loss: 0.0423, train_acc: 0.5385, dev_loss: 0.0279, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:47,096 - root - Epoch 6: train_loss: 0.0419, train_acc: 0.4615, dev_loss: 0.0290, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:47,150 - root - Epoch 7: train_loss: 0.0456, train_acc: 0.4423, dev_loss: 0.0285, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:47,205 - root - Epoch 8: train_loss: 0.0341, train_acc: 0.6154, dev_loss: 0.0286, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:47,260 - root - Epoch 9: train_loss: 0.0333, train_acc: 0.5577, dev_loss: 0.0277, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:47,315 - root - Epoch 10: train_loss: 0.0471, train_acc: 0.3846, dev_loss: 0.0281, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:47,370 - root - Epoch 11: train_loss: 0.0375, train_acc: 0.6346, dev_loss: 0.0278, dev_acc: 0.1667, time: 0.1
+2026-01-27 09:32:47,425 - root - Epoch 12: train_loss: 0.0383, train_acc: 0.5577, dev_loss: 0.0279, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:47,479 - root - Epoch 13: train_loss: 0.0410, train_acc: 0.5769, dev_loss: 0.0274, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:47,533 - root - Epoch 14: train_loss: 0.0303, train_acc: 0.5769, dev_loss: 0.0282, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:47,587 - root - Epoch 15: train_loss: 0.0440, train_acc: 0.4231, dev_loss: 0.0284, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:47,642 - root - Epoch 16: train_loss: 0.0382, train_acc: 0.5000, dev_loss: 0.0281, dev_acc: 0.1667, time: 0.1
+2026-01-27 09:32:47,696 - root - Epoch 17: train_loss: 0.0340, train_acc: 0.5577, dev_loss: 0.0284, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:47,751 - root - Epoch 18: train_loss: 0.0410, train_acc: 0.5000, dev_loss: 0.0277, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:47,806 - root - Epoch 19: train_loss: 0.0365, train_acc: 0.4423, dev_loss: 0.0273, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:47,862 - root - Epoch 20: train_loss: 0.0342, train_acc: 0.5385, dev_loss: 0.0279, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:47,917 - root - Epoch 21: train_loss: 0.0372, train_acc: 0.5192, dev_loss: 0.0281, dev_acc: 0.1667, time: 0.1
+2026-01-27 09:32:47,972 - root - Epoch 22: train_loss: 0.0365, train_acc: 0.4808, dev_loss: 0.0299, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:48,028 - root - Epoch 23: train_loss: 0.0282, train_acc: 0.5962, dev_loss: 0.0308, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:48,082 - root - Epoch 24: train_loss: 0.0290, train_acc: 0.7115, dev_loss: 0.0292, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:48,136 - root - Epoch 25: train_loss: 0.0379, train_acc: 0.4808, dev_loss: 0.0292, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:48,190 - root - Epoch 26: train_loss: 0.0340, train_acc: 0.4615, dev_loss: 0.0286, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:48,245 - root - Epoch 27: train_loss: 0.0319, train_acc: 0.4038, dev_loss: 0.0290, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:48,299 - root - Epoch 28: train_loss: 0.0340, train_acc: 0.5769, dev_loss: 0.0294, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:48,354 - root - Epoch 29: train_loss: 0.0311, train_acc: 0.5577, dev_loss: 0.0296, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:48,408 - root - Epoch 30: train_loss: 0.0396, train_acc: 0.4808, dev_loss: 0.0293, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:48,462 - root - Epoch 31: train_loss: 0.0352, train_acc: 0.5577, dev_loss: 0.0287, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:48,462 - root - Early Stopped. best_epoch: 1, best_dev_acc: 0.8333
+2026-01-27 09:32:48,463 - root - Training finished. best_epoch: 1, best_dev_acc: 0.8333
+2026-01-27 09:32:48,485 - root - Fold 3 Results - Single Acc: 0.5333, Ensemble Acc: 0.4000
+2026-01-27 09:32:48,486 - root - F1 Weighted: 0.2286, Kappa: 0.0000
+2026-01-27 09:32:48,486 - root - 
+----- closeup Seed 2027 Fold 4 -----
+2026-01-27 09:32:48,591 - root - Epoch 1: train_loss: 0.0612, train_acc: 0.3654, dev_loss: 0.0296, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:48,646 - root - Epoch 2: train_loss: 0.0413, train_acc: 0.5000, dev_loss: 0.0259, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:48,701 - root - Epoch 3: train_loss: 0.0382, train_acc: 0.5769, dev_loss: 0.0264, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:48,756 - root - Epoch 4: train_loss: 0.0492, train_acc: 0.4808, dev_loss: 0.0275, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:48,810 - root - Epoch 5: train_loss: 0.0385, train_acc: 0.6538, dev_loss: 0.0358, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:48,864 - root - Epoch 6: train_loss: 0.0508, train_acc: 0.5577, dev_loss: 0.0331, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:48,918 - root - Epoch 7: train_loss: 0.0418, train_acc: 0.5577, dev_loss: 0.0285, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:48,974 - root - Epoch 8: train_loss: 0.0412, train_acc: 0.5962, dev_loss: 0.0305, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:49,028 - root - Epoch 9: train_loss: 0.0426, train_acc: 0.5385, dev_loss: 0.0298, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:49,082 - root - Epoch 10: train_loss: 0.0403, train_acc: 0.5769, dev_loss: 0.0282, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:49,137 - root - Epoch 11: train_loss: 0.0409, train_acc: 0.5192, dev_loss: 0.0304, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:49,192 - root - Epoch 12: train_loss: 0.0383, train_acc: 0.5385, dev_loss: 0.0270, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:49,246 - root - Epoch 13: train_loss: 0.0324, train_acc: 0.5385, dev_loss: 0.0297, dev_acc: 0.6667, time: 0.1
+2026-01-27 09:32:49,301 - root - Epoch 14: train_loss: 0.0394, train_acc: 0.4423, dev_loss: 0.0276, dev_acc: 0.8333, time: 0.1
+2026-01-27 09:32:49,355 - root - Epoch 15: train_loss: 0.0365, train_acc: 0.5577, dev_loss: 0.0259, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:49,410 - root - Epoch 16: train_loss: 0.0420, train_acc: 0.5192, dev_loss: 0.0291, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:49,463 - root - Epoch 17: train_loss: 0.0318, train_acc: 0.4808, dev_loss: 0.0274, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:49,518 - root - Epoch 18: train_loss: 0.0321, train_acc: 0.5962, dev_loss: 0.0277, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:49,573 - root - Epoch 19: train_loss: 0.0369, train_acc: 0.4615, dev_loss: 0.0279, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:49,627 - root - Epoch 20: train_loss: 0.0351, train_acc: 0.5192, dev_loss: 0.0272, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:49,682 - root - Epoch 21: train_loss: 0.0354, train_acc: 0.5192, dev_loss: 0.0276, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:49,736 - root - Epoch 22: train_loss: 0.0364, train_acc: 0.5962, dev_loss: 0.0284, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:49,791 - root - Epoch 23: train_loss: 0.0373, train_acc: 0.5000, dev_loss: 0.0291, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:49,845 - root - Epoch 24: train_loss: 0.0278, train_acc: 0.5962, dev_loss: 0.0288, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:49,900 - root - Epoch 25: train_loss: 0.0316, train_acc: 0.6346, dev_loss: 0.0287, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:49,955 - root - Epoch 26: train_loss: 0.0375, train_acc: 0.4808, dev_loss: 0.0284, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,009 - root - Epoch 27: train_loss: 0.0304, train_acc: 0.5962, dev_loss: 0.0280, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,064 - root - Epoch 28: train_loss: 0.0314, train_acc: 0.5000, dev_loss: 0.0278, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,119 - root - Epoch 29: train_loss: 0.0339, train_acc: 0.5000, dev_loss: 0.0280, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,173 - root - Epoch 30: train_loss: 0.0334, train_acc: 0.5769, dev_loss: 0.0286, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,228 - root - Epoch 31: train_loss: 0.0278, train_acc: 0.6538, dev_loss: 0.0294, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,284 - root - Epoch 32: train_loss: 0.0344, train_acc: 0.5577, dev_loss: 0.0294, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,339 - root - Epoch 33: train_loss: 0.0364, train_acc: 0.4423, dev_loss: 0.0282, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,394 - root - Epoch 34: train_loss: 0.0308, train_acc: 0.4808, dev_loss: 0.0282, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,449 - root - Epoch 35: train_loss: 0.0327, train_acc: 0.5385, dev_loss: 0.0286, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,502 - root - Epoch 36: train_loss: 0.0316, train_acc: 0.5192, dev_loss: 0.0286, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,557 - root - Epoch 37: train_loss: 0.0319, train_acc: 0.5769, dev_loss: 0.0284, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,612 - root - Epoch 38: train_loss: 0.0334, train_acc: 0.5192, dev_loss: 0.0283, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,666 - root - Epoch 39: train_loss: 0.0388, train_acc: 0.5577, dev_loss: 0.0283, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,723 - root - Epoch 40: train_loss: 0.0341, train_acc: 0.4808, dev_loss: 0.0282, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,777 - root - Epoch 41: train_loss: 0.0330, train_acc: 0.4615, dev_loss: 0.0280, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,832 - root - Epoch 42: train_loss: 0.0346, train_acc: 0.5192, dev_loss: 0.0279, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,887 - root - Epoch 43: train_loss: 0.0346, train_acc: 0.5000, dev_loss: 0.0278, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,941 - root - Epoch 44: train_loss: 0.0433, train_acc: 0.4038, dev_loss: 0.0278, dev_acc: 0.5000, time: 0.1
+2026-01-27 09:32:50,941 - root - Early Stopped. best_epoch: 14, best_dev_acc: 0.8333
+2026-01-27 09:32:50,942 - root - Training finished. best_epoch: 14, best_dev_acc: 0.8333
+2026-01-27 09:32:50,964 - root - Fold 4 Results - Single Acc: 0.3571, Ensemble Acc: 0.4286
+2026-01-27 09:32:50,964 - root - F1 Weighted: 0.4286, Kappa: -0.0566
+2026-01-27 09:32:50,964 - root - 
+----- closeup Seed 2027 Fold 5 -----
+2026-01-27 09:32:51,069 - root - Epoch 1: train_loss: 0.0640, train_acc: 0.3846, dev_loss: 0.0359, dev_acc: 0.1667, time: 0.1
+2026-01-27 09:32:51,124 - root - Epoch 2: train_loss: 0.0538, train_acc: 0.4808, dev_loss: 0.0318, dev_acc: 0.1667, time: 0.1
+2026-01-27 09:32:51,178 - root - Epoch 3: train_loss: 0.0409, train_acc: 0.5192, dev_loss: 0.0350, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:51,233 - root - Epoch 4: train_loss: 0.0407, train_acc: 0.5769, dev_loss: 0.0319, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:51,288 - root - Epoch 5: train_loss: 0.0419, train_acc: 0.4615, dev_loss: 0.0282, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:51,343 - root - Epoch 6: train_loss: 0.0410, train_acc: 0.5000, dev_loss: 0.0294, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:51,397 - root - Epoch 7: train_loss: 0.0357, train_acc: 0.5577, dev_loss: 0.0311, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:51,452 - root - Epoch 8: train_loss: 0.0427, train_acc: 0.5385, dev_loss: 0.0297, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:51,506 - root - Epoch 9: train_loss: 0.0363, train_acc: 0.5385, dev_loss: 0.0281, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:51,561 - root - Epoch 10: train_loss: 0.0370, train_acc: 0.5000, dev_loss: 0.0285, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:51,615 - root - Epoch 11: train_loss: 0.0401, train_acc: 0.5192, dev_loss: 0.0291, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:51,669 - root - Epoch 12: train_loss: 0.0347, train_acc: 0.5577, dev_loss: 0.0299, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:51,724 - root - Epoch 13: train_loss: 0.0296, train_acc: 0.4423, dev_loss: 0.0300, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:51,780 - root - Epoch 14: train_loss: 0.0335, train_acc: 0.6154, dev_loss: 0.0313, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:51,845 - root - Epoch 15: train_loss: 0.0323, train_acc: 0.5962, dev_loss: 0.0364, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:51,977 - root - Epoch 16: train_loss: 0.0310, train_acc: 0.5192, dev_loss: 0.0337, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:52,126 - root - Epoch 17: train_loss: 0.0353, train_acc: 0.5769, dev_loss: 0.0315, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:52,279 - root - Epoch 18: train_loss: 0.0354, train_acc: 0.5385, dev_loss: 0.0307, dev_acc: 0.3333, time: 0.2
+2026-01-27 09:32:52,436 - root - Epoch 19: train_loss: 0.0339, train_acc: 0.5769, dev_loss: 0.0321, dev_acc: 0.3333, time: 0.2
+2026-01-27 09:32:52,583 - root - Epoch 20: train_loss: 0.0357, train_acc: 0.4038, dev_loss: 0.0323, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:52,723 - root - Epoch 21: train_loss: 0.0367, train_acc: 0.5577, dev_loss: 0.0316, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:52,872 - root - Epoch 22: train_loss: 0.0379, train_acc: 0.5385, dev_loss: 0.0332, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:53,015 - root - Epoch 23: train_loss: 0.0323, train_acc: 0.5192, dev_loss: 0.0335, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:53,157 - root - Epoch 24: train_loss: 0.0363, train_acc: 0.5385, dev_loss: 0.0351, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:53,300 - root - Epoch 25: train_loss: 0.0396, train_acc: 0.3654, dev_loss: 0.0358, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:53,443 - root - Epoch 26: train_loss: 0.0391, train_acc: 0.5000, dev_loss: 0.0346, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:53,588 - root - Epoch 27: train_loss: 0.0380, train_acc: 0.4808, dev_loss: 0.0336, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:53,734 - root - Epoch 28: train_loss: 0.0346, train_acc: 0.5192, dev_loss: 0.0331, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:53,894 - root - Epoch 29: train_loss: 0.0342, train_acc: 0.5385, dev_loss: 0.0330, dev_acc: 0.3333, time: 0.2
+2026-01-27 09:32:54,040 - root - Epoch 30: train_loss: 0.0326, train_acc: 0.5385, dev_loss: 0.0328, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:54,184 - root - Epoch 31: train_loss: 0.0303, train_acc: 0.5769, dev_loss: 0.0328, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:54,328 - root - Epoch 32: train_loss: 0.0326, train_acc: 0.6346, dev_loss: 0.0328, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:54,476 - root - Epoch 33: train_loss: 0.0372, train_acc: 0.4615, dev_loss: 0.0328, dev_acc: 0.3333, time: 0.1
+2026-01-27 09:32:54,476 - root - Early Stopped. best_epoch: 3, best_dev_acc: 0.3333
+2026-01-27 09:32:54,477 - root - Training finished. best_epoch: 3, best_dev_acc: 0.3333
+2026-01-27 09:32:54,510 - root - Fold 5 Results - Single Acc: 0.3571, Ensemble Acc: 0.5000
+2026-01-27 09:32:54,510 - root - F1 Weighted: 0.4872, Kappa: 0.1091
+2026-01-27 09:32:54,510 - root - 
+===== Seed 2027 Summary =====
+2026-01-27 09:32:54,510 - root - Average Single Acc: 0.3829
+2026-01-27 09:32:54,510 - root - Average Ensemble Acc: 0.3990
+2026-01-27 09:32:54,510 - root - Average F1 Weighted: 0.2955
+2026-01-27 09:32:54,510 - root - 
+所有实验完成！结果已保存到: /home/zhangxiaohan/Picture/vit-transformer/guizhou/ratated0/closeup_enhanced_result.csv
